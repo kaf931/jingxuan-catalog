@@ -113,6 +113,106 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "科普",
+      "title": "【毕导】打个赌，你说不出第二种蓝色的水果！为什么蓝莓是蓝色的？",
+      "url": "https://www.bilibili.com/video/BV1mT421Y7mE",
+      "author": "毕导",
+      "description": "从一种水果的颜色追问光学与植物色素，毕导式实验把日常疑问讲得又好笑又透彻。",
+      "cover": "https://i1.hdslb.com/bfs/archive/7e03d737ef799e6643b03e6f798c6e6722fd6468.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "【亮记生物鉴定】网络热传生物鉴定38",
+      "url": "https://www.bilibili.com/video/BV1bR4y1V7QJ",
+      "author": "无穷小亮的科普日常",
+      "description": "小亮逐个鉴定网络热传生物视频，辟谣之余顺手普及物种知识，节奏明快。",
+      "cover": "https://i1.hdslb.com/bfs/archive/7965a00e7277812239d7d675ccada6552af1886e.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "无伤理解欧拉角中的“万向死锁”现象",
+      "url": "https://www.bilibili.com/video/BV1Nr4y1j7kn",
+      "author": "Ele实验室",
+      "description": "用直观演示拆解欧拉角的万向死锁，做3D和游戏开发的人都值得一看。",
+      "cover": "https://i0.hdslb.com/bfs/archive/ab45fad351d0a590992c0a6c3c00ea045a17cd2a.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "【鬼谷说】奇虾：初代霸主的故事",
+      "url": "https://www.bilibili.com/video/BV1wb41127jT",
+      "author": "芳斯塔芙",
+      "description": "鬼谷说讲述寒武纪初代霸主奇虾的兴衰，古生物也能讲得热血中二。",
+      "cover": "https://i0.hdslb.com/bfs/archive/c854cca10a79fcf2e778fcb7403d64fe797cbf81.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "火柴人 VS 数学(Math)",
+      "url": "https://www.bilibili.com/video/BV1ph4y1g75E",
+      "author": "火柴人AlanBecker",
+      "description": "火柴人与数学符号打成一团，从四则运算一路打到高等数学，创意拉满。",
+      "cover": "https://i2.hdslb.com/bfs/archive/2191d0f448b0bcbeef08e686acc942698cb69150.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "【漫士】数学不存在了！同一个事件居然有三种概率？",
+      "url": "https://www.bilibili.com/video/BV1Vkz4YqEC9",
+      "author": "漫士沉思录",
+      "description": "同一事件算出三种概率，漫士带你看清概率定义背后的样本空间陷阱。",
+      "cover": "https://i1.hdslb.com/bfs/archive/c0ebc444593b50a6cbc3c034075ef4c6d0b8471c.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "我们的上一秒去哪了？从狭义相对论到广义相对论，理解时间究竟是什么",
+      "url": "https://www.bilibili.com/video/BV1oC4y1k7iT",
+      "author": "想象研究所",
+      "description": "从狭义到广义相对论追问时间的本质，25分钟把硬核物理讲得引人入胜。",
+      "cover": "https://i0.hdslb.com/bfs/archive/7a4b7b715f4f2650d4b0a4ed5759979b905238f9.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "混知科学史 | 如果把地球46亿年历史压缩成一天…",
+      "url": "https://www.bilibili.com/video/BV1Sy4y1S7T5",
+      "author": "混知",
+      "description": "把46亿年压缩成一天，混知用说唱快闪带你速览地球与生命演化史。",
+      "cover": "https://i2.hdslb.com/bfs/archive/083dcaff8669e2025c019bf961e9883364b23b7d.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "锟斤拷�⊠是怎样炼成的——中文显示“⼊”门指南【柴知道】",
+      "url": "https://www.bilibili.com/video/BV1cB4y177QR",
+      "author": "柴知道",
+      "description": "乱码到底怎么来的？从编码到字体，一期讲清中文在电脑里的显示原理。",
+      "cover": "https://i0.hdslb.com/bfs/archive/95d3c1239ff3a3216e2b1bad6f280a530105078d.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "【官方双语/合集】微积分的本质 - 系列合集",
+      "url": "https://www.bilibili.com/video/BV1qW411N7FU",
+      "author": "3Blue1Brown",
+      "description": "3Blue1Brown官方双语合集，用几何直观重建微积分，数学爱好者必刷。",
+      "cover": "https://i0.hdslb.com/bfs/archive/8bd673f27eb8b8b9a348dc2809e296d8d37bd30b.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "数码",
       "title": "有多快？5G在日常使用中的真实体验",
       "url": "https://www.bilibili.com/video/BV1f4411M7QC",
@@ -209,6 +309,106 @@
       "author": "小白测评",
       "description": "数据库式全面横测，性能、续航、影像数据齐全，适合购机前快速查结论与短板。",
       "cover": "https://i1.hdslb.com/bfs/archive/ea3501f3a0f26c8d1dc8cbeb3c5bf9d9c4102941.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "【何同学】80年代的电脑能做什么？苹果麦金塔深度体验",
+      "url": "https://www.bilibili.com/video/BV1cy4y1k7A2",
+      "author": "老师好我叫何同学",
+      "description": "给1984年的麦金塔联网上网，何同学用一台老电脑讲透个人电脑的浪漫。",
+      "cover": "https://i1.hdslb.com/bfs/archive/81584c757a6b4c71dc93170664745167b175dd72.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "全网首拆！麒麟 5G 确认回归 | 华为 Mate 60 Pro",
+      "url": "https://www.bilibili.com/video/BV11p4y1N7pt",
+      "author": "先看评测",
+      "description": "全网首拆验证麒麟与5G回归，拆机画面记录了国产芯片的重要时刻。",
+      "cover": "https://i2.hdslb.com/bfs/archive/ba5ee869d3eb1271eb031e107aa7c45f7bb2e51f.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "华为 Mate60 Pro 评测：太阳照常升起",
+      "url": "https://www.bilibili.com/video/BV1Sk4y1c7X6",
+      "author": "钟文泽",
+      "description": "太阳照常升起，钟文泽冷静克制地评测Mate60 Pro的影像与日常体验。",
+      "cover": "https://i2.hdslb.com/bfs/archive/74f971c9a0c9487e9b94831ef575135fad20cb2a.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "1200元组装神机！能干翻2万元冤种游戏本吗？",
+      "url": "https://www.bilibili.com/video/BV1ka4y117Fj",
+      "author": "极客湾Geekerwan",
+      "description": "极客湾招牌神机系列，1200元组装机实测挑战两万元游戏本，极致性价比。",
+      "cover": "https://i1.hdslb.com/bfs/archive/842a2bee5cac882aebd70fda48dc3319e5315d4e.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "【装机教程】全网最好的装机教程，没有之一",
+      "url": "https://www.bilibili.com/video/BV1BG4y137mG",
+      "author": "硬件茶谈",
+      "description": "全三维动画装机教程，硬件茶谈把每个接口都讲透，新手照着装不翻车。",
+      "cover": "https://i2.hdslb.com/bfs/archive/ba2106a667d05ecd17081868af5e20b389325207.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "【建议收藏】平板这么多，还能怎么选？iPad并非唯一选择！安卓平板横评选购推荐",
+      "url": "https://www.bilibili.com/video/BV1dM4m127a1",
+      "author": "大狸子切切里",
+      "description": "多品牌安卓平板与配件横评，帮你判断iPad之外还有哪些靠谱选择。",
+      "cover": "https://i0.hdslb.com/bfs/archive/53bf380736e44778432a3fdeb3faf0cbd13564a8.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "【享拆】你们要的华为 nova 11 SE 拆解来了~",
+      "url": "https://www.bilibili.com/video/BV1Uu4y1V7jY",
+      "author": "微机分WekiHome",
+      "description": "微机分拆开nova 11 SE看结构用料，买手机前先看看里面到底有什么。",
+      "cover": "https://i1.hdslb.com/bfs/archive/efcae7742a2c7977ba8b0b75454e6c3a3e3f885b.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "300天4万公里传遍中国，漂流相机终于回来了！",
+      "url": "https://www.bilibili.com/video/BV1gF41117fN",
+      "author": "-LKs-",
+      "description": "一台相机在陌生人手中漂流全国300天，数码产品也能承载人文温度。",
+      "cover": "https://i1.hdslb.com/bfs/archive/569ce57b7df5b88f47a7a9293b756eb806ec08c2.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "【自制】技术宅UP耗时三个月，自制B站最强小电视！【硬核】【3分钟从草图到实物】",
+      "url": "https://www.bilibili.com/video/BV1jE41137eu",
+      "author": "稚晖君",
+      "description": "稚晖君耗时三个月自制迷你Linux小电视，硬核DIY的入站必刷名作。",
+      "cover": "https://i0.hdslb.com/bfs/archive/e45dcea884e87613b327a5ec34a16ce962309327.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "【差评君】我不懂你们为什么都想上暗网",
+      "url": "https://www.bilibili.com/video/BV19T4y1j7YG",
+      "author": "差评君",
+      "description": "差评君拆解暗网的真实面貌，破除猎奇滤镜，讲清互联网的另一面。",
+      "cover": "https://i2.hdslb.com/bfs/archive/916ca178e8a0de4d77ee97c25e9cfa8ff2eafa5b.jpg"
     },
     {
       "platform": "bilibili",
@@ -313,6 +513,106 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "摄影",
+      "title": "【何同学】我拍了一张600万人的合影...",
+      "url": "https://www.bilibili.com/video/BV1Nt4y1D7pW",
+      "author": "老师好我叫何同学",
+      "description": "入站必刷经典，用全景摄影把600万粉丝的名字拼进一张合影，技术与情怀兼具。",
+      "cover": "https://i2.hdslb.com/bfs/archive/3c1a8b5f76251adffd3a5aa78967bd672a009703.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "【星球4K】我们一起，看遍中国！",
+      "url": "https://www.bilibili.com/video/BV1uZ4y1o7C1",
+      "author": "星球研究所",
+      "description": "星球研究所4K航拍短片，四分钟掠过山河湖海，看遍中国壮阔风景。",
+      "cover": "https://i0.hdslb.com/bfs/archive/466b40f65ae9a1acbc7ef7206f48cabe4839da9e.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "【纪录片】航拍中国 第一季 01 新疆",
+      "url": "https://www.bilibili.com/video/BV15K4y1x7da",
+      "author": "哔哩哔哩纪录片",
+      "description": "央视航拍纪录片开篇之作，空中视角俯瞰新疆的雪山、草原与峡谷，影像极具冲击力。",
+      "cover": "https://i0.hdslb.com/bfs/archive/229bf957c248d535f68a60fb9d902bbbbc1539bb.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "6分钟让你学会构图，拍照萌新变摄影大师！（手机摄影和相机摄影构图技巧）",
+      "url": "https://www.bilibili.com/video/BV1Q64y1T7ox",
+      "author": "取景框看世界",
+      "description": "六分钟讲清十四种常用构图，手机相机通用，是摄影新手收藏率极高的入门课。",
+      "cover": "https://i0.hdslb.com/bfs/archive/90f250e0dcd89ee83bfdf89f91cfb827391f7eb1.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "「超干货」学习构图的底层方法论【从零学摄影07期】",
+      "url": "https://www.bilibili.com/video/BV1cB4y1u7Ta",
+      "author": "摄影师泰罗",
+      "description": "不背构图口诀，讲清如何真正学会构图，摆脱一看就会、一用就废。",
+      "cover": "https://i1.hdslb.com/bfs/archive/f4a7ebe22d7a0ad19384e51f75236177b2a7534d.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "【看电影学摄影】电影的构图、色彩与光影（综述）",
+      "url": "https://www.bilibili.com/video/BV17W411L7t1",
+      "author": "Terry-F",
+      "description": "从电影画面里拆解构图、色彩与光影，帮摄影爱好者建立更高级的审美框架。",
+      "cover": "https://i1.hdslb.com/bfs/archive/054e85f20e1873ca7cc72594bd80f330cbd70e2d.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "5个分镜思路，把生活旅行拍出“电影感”",
+      "url": "https://www.bilibili.com/video/BV15u4y1R7qY",
+      "author": "夸利亚Qualia",
+      "description": "每周必看作品，五个分镜思路让手机旅拍告别流水账，拍出电影感。",
+      "cover": "https://i2.hdslb.com/bfs/archive/a868892b39c55aca18fd9096fcdc07d1de290fc7.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "【国庆特辑】67位摄影师88个镜头，邀你一起漫游中国ChinaOnline【4K双语】",
+      "url": "https://www.bilibili.com/video/BV1LVHVzqEyX",
+      "author": "8KRAW",
+      "description": "67位摄影师88个镜头拼成的漫游中国，4K双语版带你看遍各地美景。",
+      "cover": "https://i0.hdslb.com/bfs/archive/81919421020518f9fe6fc0924694917424c19539.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "中国国家地理 | 出发吧，让我们在路上发现大美中国",
+      "url": "https://www.bilibili.com/video/BV1cm4y1T7Gg",
+      "author": "中国国家地理景观",
+      "description": "中国国家地理官方影像，山川、海洋、洞穴与河西走廊一镜看尽大美中国。",
+      "cover": "https://i2.hdslb.com/bfs/archive/674441890cd367a621b5885a3b6f2a5c70401413.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "怎么把女朋友拍好看？4分钟搞懂6种人像光位！",
+      "url": "https://www.bilibili.com/video/BV14w4m1U7QN",
+      "author": "六斤Libra",
+      "description": "四分钟讲清六种人像光位，顺光、侧光、逆光怎么用，拍人立刻上一个档次。",
+      "cover": "https://i0.hdslb.com/bfs/archive/a7a9be925fbc52a6f0905d6a7d1b3c85fd8d3ada.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "动画",
       "title": "原创动画短片 雾山五行",
       "url": "https://www.bilibili.com/video/BV1Fs411Y7aW",
@@ -409,6 +709,106 @@
       "author": "sssamee",
       "description": "女孩在父亲变成螃蟹的奇想里理解了父母，童年视角的家庭故事，荒诞中透着酸涩温情。",
       "cover": "https://i2.hdslb.com/bfs/archive/afb49c3bbb09d11690f78b7210d0bb7f1d21e555.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "《Stay》国际获奖刺绣实验动画｜伦敦艺术大学毕设【第五届寻光小宇宙奖】｜INFJ 原生家庭",
+      "url": "https://www.bilibili.com/video/BV1Rh4y1r75x",
+      "author": "不开酸与快乐梅",
+      "description": "手工刺绣与数字绘画结合的获奖实验动画，针线缝补父女之间难以言说的情感。",
+      "cover": "https://i2.hdslb.com/bfs/archive/f54cca0847c0f87a520ca6f6674dbb81d87c62f3.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【第五届寻光小宇宙奖】2023届天津美术学院动画毕设《奶奶的秘密》",
+      "url": "https://www.bilibili.com/video/BV1WP411v7AF",
+      "author": "粥和舟舟",
+      "description": "孙女误会奶奶后解开的心结，天美毕设把亲情细节拍得温暖又克制。",
+      "cover": "https://i0.hdslb.com/bfs/archive/7ce25fd35b05581877fb95e192b905ceba565e1a.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【2022小宇宙计划】毕设动画《08年的梦》",
+      "url": "https://www.bilibili.com/video/BV1i3411M7X1",
+      "author": "模式莫斯",
+      "description": "小宇宙计划毕设，忘不掉的记忆与习惯永远存在，怀旧情绪拉满的短片。",
+      "cover": "https://i1.hdslb.com/bfs/archive/360a72c51f68f9cd39342678561ca6f7f72d24d5.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【第六届寻光小宇宙银奖作品】《空山》历时三百天尝试的水墨废土！！要画死了！|“一场水墨之下的末世历程”|21级北京电影学院动画联合二维手绘动画",
+      "url": "https://www.bilibili.com/video/BV1UMaee7EcQ",
+      "author": "我要冬眠啊啊啊啊啊啊",
+      "description": "北电手绘水墨废土，机器人女孩与被污染小鸟相互救赎，寻光银奖作品。",
+      "cover": "https://i2.hdslb.com/bfs/archive/f7b265751a02b503e2914237962ca12a0157064f.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "《泥莲渡》动画短片-广美2025届动画专业毕设作品",
+      "url": "https://www.bilibili.com/video/BV1vGimBjEYS",
+      "author": "广州美术学院动画专业",
+      "description": "广美官方毕设，小和尚抱泥菩萨渡风暴，寓言感强，画面与立意俱佳。",
+      "cover": "https://i0.hdslb.com/bfs/archive/3fa7a50e27488eac99e1b40675ed62fc621bacbd.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【第五届寻光小宇宙奖】毕设动画短片《鱼鳞小镇》",
+      "url": "https://www.bilibili.com/video/BV1ih4y1X7Cu",
+      "author": "外星球小鱼",
+      "description": "以儿时经历为灵感，从儿童视角看家人变化带来的困惑与恐惧，奇幻又真实。",
+      "cover": "https://i2.hdslb.com/bfs/archive/9501497367e614c2d68d8ae5f31877b5416cdfc3.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【第六届寻光小宇宙奖】治愈系动画短片《SAVE》女孩与小猫相互救赎，一个月爆肝2025张画面",
+      "url": "https://www.bilibili.com/video/BV1Ww41147Vf",
+      "author": "葡萄淘子",
+      "description": "女孩与小猫相互拯救的治愈短片，一个月画完2025张画面，真诚动人。",
+      "cover": "https://i1.hdslb.com/bfs/archive/bb263e559c3c61e130fac5674da27d3ca6cf546b.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【第七届寻光小宇宙奖】中国美院2025动画毕设《冢》",
+      "url": "https://www.bilibili.com/video/BV1EDGgzGEo6",
+      "author": "楠子official",
+      "description": "国美2025毕设，抛下被砸碎的亲情能否逃离伤痛，情感冲击力很强。",
+      "cover": "https://i1.hdslb.com/bfs/archive/b2590303c4fc0502caeb64f08d515f9d8dcc3a5a.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【毕业设计｜动画短片】2021届动画毕设｜中国风动画《子归》",
+      "url": "https://www.bilibili.com/video/BV17f4y1b7Zz",
+      "author": "吃瓣儿梨冷静冷静",
+      "description": "中国风毕设，被掠夺的女孩漂洋过海百年终归故乡，借物喻史、意蕴深长。",
+      "cover": "https://i1.hdslb.com/bfs/archive/8e84bba28e2cd1ab87c7fa9c87439c943fc7c5a3.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【独家】中国古诗词动漫《咏梅》【1月国创】",
+      "url": "https://www.bilibili.com/video/BV1nY41187Qc",
+      "author": "哔哩哔哩国创",
+      "description": "国创古诗词动漫，刻竹匠人与梅娘的故事，遥知不是雪、为有暗香来。",
+      "cover": "https://i0.hdslb.com/bfs/archive/6642428fe95b1fe96eb5d292c08a89aedaa83ed5.jpg"
     },
     {
       "platform": "bilibili",
@@ -513,6 +913,106 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "美食",
+      "title": "这就是史上最棒的炸鸡！如果不是，我倒想试试你的",
+      "url": "https://www.bilibili.com/video/BV13E411p7pu",
+      "author": "绵羊料理",
+      "description": "耗时数日打磨的炸鸡配方，酥脆多汁，堪称家庭炸鸡天花板。",
+      "cover": "https://i2.hdslb.com/bfs/archive/57eb1ce42959938347ac1aec0e5b09e610e94336.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "揭秘！吃一顿国宴是什么体验？",
+      "url": "https://www.bilibili.com/video/BV114EezqEm2",
+      "author": "特厨隋坡",
+      "description": "特厨带你走进国宴餐桌，揭秘国宴菜品的规格与讲究。",
+      "cover": "https://i1.hdslb.com/bfs/archive/484baf613f271f510d8b4c1e3837e96adaf70e3d.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "【小高姐】羊肉水饺",
+      "url": "https://www.bilibili.com/video/BV1TA411g7pL",
+      "author": "小高姐的魔法调料",
+      "description": "羊肉水饺的详细配方与调馅技巧，附完整用量，新手也能照做。",
+      "cover": "https://i1.hdslb.com/bfs/archive/5bf0fac2c59ff23cad526e2345b12ebdbbc4475a.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "从小吃到大的油焖大虾居然是假的？泰斗级大师带你还原真·味道",
+      "url": "https://www.bilibili.com/video/BV17f4y1W7z9",
+      "author": "老饭骨",
+      "description": "鲁菜泰斗刘建民亲授正宗油焖大虾，还原经典鲁菜的真味道。",
+      "cover": "https://i1.hdslb.com/bfs/archive/eabaccfecafb4cac6d41e8970b2ba0375b178394.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "今天我斥巨资请大家吃席。",
+      "url": "https://www.bilibili.com/video/BV1ArSsBKEZ8",
+      "author": "日食记",
+      "description": "凌晨买菜、亲自操办一桌宴席，记录汕头吃席的人情与仪式。",
+      "cover": "https://i0.hdslb.com/bfs/archive/5156c6873867a02ea7e447a6a64ec1f855e57cde.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "天津：早点的神！碳基生物的天堂！！",
+      "url": "https://www.bilibili.com/video/BV1wrx16AEKU",
+      "author": "元气八眉菌",
+      "description": "逛吃天津早点江湖，煎饼果子、锅巴菜等碳水快乐一网打尽。",
+      "cover": "https://i2.hdslb.com/bfs/archive/7a3ac4f5aecfa3238acb0a81ff7f92c186d07c48.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "探秘全球排名第一餐厅！提前180天预定，到底有多好吃？？",
+      "url": "https://www.bilibili.com/video/BV1U8ycz2E1n",
+      "author": "Meetfood觅食",
+      "description": "提前半年预订秘鲁全球第一餐厅，实地品尝到底值不值得。",
+      "cover": "https://i2.hdslb.com/bfs/archive/8e252b06d22357fda08e24003d4943017380da28.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "在西安吃20元一碗的「泡馍」～直呼美美美",
+      "url": "https://www.bilibili.com/video/BV1BF4i6AEcy",
+      "author": "特别乌啦啦",
+      "description": "在西安吃一碗20元的羊肉泡馍，掰馍喝汤，西北风味拉满。",
+      "cover": "https://i1.hdslb.com/bfs/archive/d1dc24d2ebd8fb0427d2f6b2e33a9a3ba272cbd7.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "北京最贵牛排店！人均价格1000块！值不值得吃？",
+      "url": "https://www.bilibili.com/video/BV1hJ411N79i",
+      "author": "食贫道",
+      "description": "探店北京人均千元的牛排馆，看看这顿贵饭到底值不值。",
+      "cover": "https://i2.hdslb.com/bfs/archive/e14c9cd4370fc071f6bca32bab09073a8d08d6cd.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "3元一个！咬开才知道，这东西为什么火爆南方街头！",
+      "url": "https://www.bilibili.com/video/BV14v411M7Pj",
+      "author": "盗月社食遇记",
+      "description": "衢州街头3元一个的烤饼，咬开才懂它火爆南方的原因。",
+      "cover": "https://i0.hdslb.com/bfs/archive/eab349631468b8389d11024f848803484d863b97.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "游戏",
       "title": "【老番茄】史上最骚杀手(第五集)",
       "url": "https://www.bilibili.com/video/BV1ab411G7Rs",
@@ -609,6 +1109,106 @@
       "author": "老番茄",
       "description": "老番茄与朋友玩HEAVE HO!，合作秒变互坑，B站游戏区经久不衰的欢乐经典。",
       "cover": "https://i0.hdslb.com/bfs/archive/4dceb6a4e206c99b1788b3c6fcca08b7e4f29d05.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "【老番茄】史上最骚杀手(第八集)",
+      "url": "https://www.bilibili.com/video/BV18E411G7y4",
+      "author": "老番茄",
+      "description": "杀手系列第八集，老E客串配音，骚操作与笑点齐飞。",
+      "cover": "https://i0.hdslb.com/bfs/archive/d4cdb70b5740bfe1c45e56aa37b45d4fea578b19.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Party Panic丨友尽的游戏！",
+      "url": "https://www.bilibili.com/video/BV1Us41187Zt",
+      "author": "中国BOY超级大猩猩",
+      "description": "经典友尽派对游戏实况，朋友之间互相坑害的欢乐现场。",
+      "cover": "https://i0.hdslb.com/bfs/archive/bcc62f89045b8c8e1d39c75ece92ee34670788d7.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "二十年前的诡异广告，为何又在如今播出？",
+      "url": "https://www.bilibili.com/video/BV1sBRvB1EzB",
+      "author": "某幻君",
+      "description": "网页解谜游戏《诡异广告》实况，悬念层层推进的长篇体验。",
+      "cover": "https://i2.hdslb.com/bfs/archive/eda9ef60510336f6edf70d9d45b2a981e07d255c.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "王老菊教你推币仙人",
+      "url": "https://www.bilibili.com/video/BV16dkSBjEDk",
+      "author": "怕上火暴王老菊",
+      "description": "《浣熊推币机》实况，王老菊教你如何推币推成仙。",
+      "cover": "https://i0.hdslb.com/bfs/archive/11cf76bb49cb761174ca41d2ad4a797bf6f45127.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "童年超难动作解谜游戏 大部分人只见过第一关！",
+      "url": "https://www.bilibili.com/video/BV14S4y1D7yV",
+      "author": "敖厂长",
+      "description": "重温童年超难动作解谜《淘金者》，大部分人只见过第一关。",
+      "cover": "https://i2.hdslb.com/bfs/archive/bacc009bb93d2d42110f887fbf44269135f1212e.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "【散人】国产悬疑惊悚《三伏》 旧时代三眼神童之谜（完结共6P）",
+      "url": "https://www.bilibili.com/video/BV1M94y1i7ds",
+      "author": "逍遥散人",
+      "description": "国产悬疑游戏《三伏》全流程实况，旧时代三眼神童之谜。",
+      "cover": "https://i0.hdslb.com/bfs/archive/ed2cba8037673df23714b625bb5316a9c6cfa2de.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "油 腻 修 仙",
+      "url": "https://www.bilibili.com/video/BV1VQ4y1m772",
+      "author": "花少北丶",
+      "description": "《言出法随》实况，靠嘴修仙的油腻操作笑点密集。",
+      "cover": "https://i1.hdslb.com/bfs/archive/c8de0c72ad1cf0fea1c621d6af409ab274090ae7.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "【不止游戏】一张被删掉的地图，背后隐藏的神秘文明。",
+      "url": "https://www.bilibili.com/video/BV1q4411d7f9",
+      "author": "森纳映画",
+      "description": "从CS:GO被删地图讲到阿兹特克文明，游戏背后的真实历史。",
+      "cover": "https://i0.hdslb.com/bfs/archive/ad35ac10c8ce6bf98276b5b8ba8e81c77f0807a5.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "【warma】不要被可爱的外表欺骗了！【游戏杂谈/第三期】",
+      "url": "https://www.bilibili.com/video/BV1bj411b7Ds",
+      "author": "Warma",
+      "description": "从《皮克敏4》聊起的游戏杂谈，可爱外表下的硬核与脑洞。",
+      "cover": "https://i0.hdslb.com/bfs/archive/fd343d8b59616ab8fa07fed3a5f9a1cf0e9b6cc8.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "【C菌】凌晨2点，我进入了这家诡异的疗养院…《水银疗养院》全流程实况（完结）",
+      "url": "https://www.bilibili.com/video/BV16GfJYkECR",
+      "author": "渗透之C君",
+      "description": "动物世界悬疑解谜《水银疗养院》全流程实况，剧情上头。",
+      "cover": "https://i2.hdslb.com/bfs/archive/1cf582565a119842e47fae3c81961bfb8ca9056b.jpg"
     },
     {
       "platform": "bilibili",
@@ -713,6 +1313,106 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "生活",
+      "title": "自制不锈钢口罩",
+      "url": "https://www.bilibili.com/video/BV1p7411u7C2",
+      "author": "手工耿",
+      "description": "疫情初期用不锈钢打造口罩，硬核手工里藏着普通人的乐观与巧思。",
+      "cover": "https://i0.hdslb.com/bfs/archive/6ef00fda81b34277c4f33aa0a1b1c71f7186329b.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "紧张！六个好朋友第一次录歌，太好玩了！【青旅团建篇】",
+      "url": "https://www.bilibili.com/video/BV1t5frYDEnk",
+      "author": "宝剑嫂",
+      "description": "六位好友第一次进录音棚合唱，紧张又欢乐，友情团建氛围拉满。",
+      "cover": "https://i2.hdslb.com/bfs/archive/bd4f52f3fcc0437b9cc292499c83f492568d7cc7.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "500美元就能在美国买块地当地主！实拍到底值不值？",
+      "url": "https://www.bilibili.com/video/BV1GP4y1g7yz",
+      "author": "我是郭杰瑞",
+      "description": "实拍美国五百美元一块的土地，看看便宜地皮背后到底值不值。",
+      "cover": "https://i0.hdslb.com/bfs/archive/403047b195ad4a965b6243db6b140d34fa9a4c03.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "【青春旅行团】年夜饭大pk！",
+      "url": "https://www.bilibili.com/video/BV1CkZHBjEEJ",
+      "author": "绵羊料理",
+      "description": "青春旅行团年夜饭厨艺大比拼，热闹团圆里看谁的手艺更胜一筹。",
+      "cover": "https://i2.hdslb.com/bfs/archive/8b58e531cb91bb5a14edad9ed01da2c4c3999032.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "带着一千块去北京北漂！第一天就睡大街了！",
+      "url": "https://www.bilibili.com/video/BV1jD4y1U7vV",
+      "author": "敬汉卿",
+      "description": "揣着一千块北漂的第一天就睡大街，真实记录大城市打拼的开端。",
+      "cover": "https://i2.hdslb.com/bfs/archive/b7e80734250c991eae86df9e5f98e585c69732b4.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "凌晨4点，上百人在这里排队等候……",
+      "url": "https://www.bilibili.com/video/BV1VDKhz3EgH",
+      "author": "凉风Kaze",
+      "description": "通宵拍摄凌晨四点的零工市场，看见城市醒来前为生活奔忙的人。",
+      "cover": "https://i1.hdslb.com/bfs/archive/6aa383540eab9aec93cf6923ef6507bf6645b6fd.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "猫咪闻了螺蛳粉后疯狂刨地！猫：救命！铲屎官要逼我吃屎！@花花与三猫CatLive",
+      "url": "https://www.bilibili.com/video/BV14W411H7Jx",
+      "author": "花花与三猫CatLive",
+      "description": "猫咪闻到螺蛳粉后疯狂刨地，萌宠反应真实又好笑。",
+      "cover": "https://i2.hdslb.com/bfs/archive/3ff7b601734d642dc7ee46279dc21be7a3e38203.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "武汉UP实拍，封城后的24小时，“空城”武汉的物价、交通 、生活状态",
+      "url": "https://www.bilibili.com/video/BV1H7411Y7kG",
+      "author": "林晨同学",
+      "description": "封城后二十四小时实拍武汉，记录物价交通与普通人的生活状态。",
+      "cover": "https://i1.hdslb.com/bfs/archive/d5016a9756a0560b38179b3ee5fc42e60fb05633.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "爱一个人，就陪她走一遍儿时的路",
+      "url": "https://www.bilibili.com/video/BV1454y1z7NE",
+      "author": "拜托了小翔哥",
+      "description": "陪爱人重走儿时的路，把星海与美梦装进一份生日礼物里。",
+      "cover": "https://i1.hdslb.com/bfs/archive/78ff28dfaa1206529958e38115e84b703cd2a694.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "在家自制西瓜冰棒，好吃的停不下来！",
+      "url": "https://www.bilibili.com/video/BV1kB4y177NB",
+      "author": "潘姥姥",
+      "description": "潘姥姥在家自制西瓜冰棒，乡村夏日的清甜简单又治愈。",
+      "cover": "https://i1.hdslb.com/bfs/archive/699f80cabb46e21ca500bd76cb8a4cd310898846.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "人文历史",
       "title": "《三国演义》（全集）",
       "url": "https://www.bilibili.com/video/BV1hx411e7KP",
@@ -809,8 +1509,108 @@
       "author": "混知",
       "description": "少年将军霍去病封狼居胥的热血一生，用混知标志性的幽默漫画风讲得生动过瘾。",
       "cover": "https://i1.hdslb.com/bfs/archive/f4e80922f48661f4ab7842118c2447df00d0ce6b.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "关于“活着”，我们问了问余华",
+      "url": "https://www.bilibili.com/video/BV14XLq64EQf",
+      "author": "影视飓风",
+      "description": "征集十岁到百岁的问题与余华面对面，聊活着与人生。",
+      "cover": "https://i1.hdslb.com/bfs/archive/536e263abce3eb5b034d425c861cf3be92b4d2f9.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "在野史和谣言中，被误读的林徽因的一生【寻找·林徽因】",
+      "url": "https://www.bilibili.com/video/BV1Vu4y1X7KV",
+      "author": "大象放映室",
+      "description": "剥开野史与谣言，重新讲述林徽因真实而完整的一生。",
+      "cover": "https://i1.hdslb.com/bfs/archive/b2439e4e734bcc6c4cda402f1cbbbe78d8337ced.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "【王德峰】我们的观点，真的来自我们自己吗？",
+      "url": "https://www.bilibili.com/video/BV121NxzLEtZ",
+      "author": "王德峰",
+      "description": "王德峰追问观点的来源，短短几分钟谈自由意志与自我。",
+      "cover": "https://i2.hdslb.com/bfs/archive/43988177f4ec28f840a9759e58150cd9717c8bd7.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "娱乐圈最贵的笑话，华谊兄弟溃败史【暗中观察442】IC实验室",
+      "url": "https://www.bilibili.com/video/BV1SvduB1EAr",
+      "author": "IC实验室",
+      "description": "复盘华谊兄弟从影视第一股到悬崖边缘的溃败历程。",
+      "cover": "https://i2.hdslb.com/bfs/archive/4f18b70f8b7f039833712d1d0a244fd1a496cd39.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "一个视频看懂项羽的一生",
+      "url": "https://www.bilibili.com/video/BV15xKnzmEi8",
+      "author": "唠点历史",
+      "description": "一个多小时长讲项羽一生，楚汉风云里看霸王的传奇与结局。",
+      "cover": "https://i0.hdslb.com/bfs/archive/b279092a15df9e899aef6fc2c2f1c512dc904cc5.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "故宫博物院建院100周年｜一百年，正青春！",
+      "url": "https://www.bilibili.com/video/BV1qr47zaEjM",
+      "author": "故宫博物院",
+      "description": "故宫博物院百年宣传片，看古老文明在守护与创新中焕发新生。",
+      "cover": "https://i0.hdslb.com/bfs/archive/92e32f93337504cb612d678a512bc7ee922ede31.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "【卢克文工作室】如何让你的人生做到80分？",
+      "url": "https://www.bilibili.com/video/BV1jw411j7qK",
+      "author": "卢克文工作室",
+      "description": "不追求满分人生，谈普通人如何把日子过到八十分。",
+      "cover": "https://i0.hdslb.com/bfs/archive/01c03ebf70ca22d18c47857b25d48854f968bf2a.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "大方之谈｜对话刘擎：如果不曾好好地爱，这一生该多乏味",
+      "url": "https://www.bilibili.com/video/BV1xBcKzyEKs",
+      "author": "大方之谈",
+      "description": "澎湃新闻对话刘擎，谈成功框架之外被忽略的情感体验。",
+      "cover": "https://i2.hdslb.com/bfs/archive/fe9a55f38c612a293d237c77379c3b40cc6949d7.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "【睡前消息857】实验不能鉴定集采药？先做再说！",
+      "url": "https://www.bilibili.com/video/BV1DFfWYTE1F",
+      "author": "马督工",
+      "description": "把实验室搬进演播室，用实验参与集采药质量的公共讨论。",
+      "cover": "https://i1.hdslb.com/bfs/archive/9723e1f1038085e9020a96bb8144d95b2f5b511a.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "六千年前的一次气候巨变，记录全人类的向死而生【思维实验室】",
+      "url": "https://www.bilibili.com/video/BV1rC411W7Ae",
+      "author": "思维实验室",
+      "description": "从六千年前的气候巨变出发，解释国家与语言的起源。",
+      "cover": "https://i1.hdslb.com/bfs/archive/c80d674b5e7b6e61dbfede52b812a9b017df3560.jpg"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T15:05:08+08:00"
+  "updatedAt": "2026-12-29T16:30:10+08:00"
 }
