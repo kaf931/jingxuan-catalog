@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T17:01:52+08:00",
+  "updatedAt": "2026-12-29T17:26:15+08:00",
   "categories": [
     "美剧",
     "韩剧",
@@ -213,6 +213,106 @@
     {
       "platform": "renren",
       "section": "featured",
+      "category": "美剧",
+      "title": "权力的游戏 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/537",
+      "author": "肖恩·宾/艾米莉亚·克拉克",
+      "description": "《权力的游戏》是一部中世纪史诗奇幻剧情题材的电视连续剧，剧情改编自乔治·R·R·马丁的奇幻小说系列《冰与火之歌》。在20",
+      "cover": "https://img.bwcgee.cn/friday/drama/20230608/o_08ba4178d8344e67afdca9a1624aa5c9.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "纸牌屋 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/266",
+      "author": "凯文·史派西/罗宾·怀特",
+      "description": "经过数轮激烈角逐，新一届美国总统加勒特·沃克诞生，自称水管工的众议院多数党党鞭弗兰西斯·安德伍德在其背后功不可没。然而高",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210407/o_1617791002434.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "西部世界 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/1874",
+      "author": "埃文·蕾切尔·伍德/坦迪·牛顿",
+      "description": "《西部世界》是一部由HBO播出的美国西部科幻电视剧，由乔纳森·诺兰和丽莎·乔伊夫妻共同创作，改编自美国小说家迈克尔·克莱",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210323/o_1616466649043.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "生活大爆炸 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/539",
+      "author": "吉姆·帕森斯/约翰尼·盖尔克奇",
+      "description": "本剧讲述的是四个宅男科学家和一个美女邻居发生的搞笑生活故事。谢尔顿·库珀Sheldon Cooper（吉姆·帕森斯 饰）",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210219/o_1613722389674.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "迷失 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/51",
+      "author": "马修·福克斯/伊万杰琳·莉莉",
+      "description": "《迷失》是由杰弗瑞·利柏、J·J·艾布拉姆斯、达蒙·林德洛夫等创作的一部科幻悬疑类电视剧，作为一部广受好评的流行剧集，《",
+      "cover": "https://img.bwcgee.cn/img/img/20210922/o_e24e2fd0aba4490ea23a5b4b976dc242.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "真探 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/579",
+      "author": "马修·麦康纳/伍迪·哈里森",
+      "description": "马蒂和拉斯特是一对合作多年的搭档，马蒂为人开朗圆滑，在警局的同事里很吃得开，而拉斯特则恰恰相反，他性格孤僻沉默寡言，沉浸",
+      "cover": "https://img.bwcgee.cn/friday/drama/20231212/o_d0f5381224644907bcf820842ad07a9b.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "冰血暴 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/361",
+      "author": "马丁·弗瑞曼/艾莉森·托尔曼",
+      "description": "《冰血暴》是一部黑色幽默犯罪诗选剧，取材自柯恩兄弟1996年执导的同名喜剧罪案电影。2006年，从圣保罗绑架了一名男子的",
+      "cover": "https://img.bwcgee.cn/img/img/20210923/o_5eeeaede25cc4026abdc66b6e6e4ecc0.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "使女的故事 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/4806",
+      "author": "伊丽莎白·莫斯/伊冯娜·斯特拉霍夫斯基",
+      "description": "《使女的故事》是一部美国反乌托邦科幻电视剧，改编自加拿大作家玛格丽特·阿特伍德的同名小说。在一个生育率由于性传播疾病和环",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210421/o_1619001204929.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "黑袍纠察队 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/15471",
+      "author": "卡尔·厄本/杰克·奎德",
+      "description": "《黑袍纠察队》根据盖斯·恩尼斯和德瑞克·罗伯森的同名漫画改编，一经播出就受到观众的热烈追捧，成为IMDb2020年最受欢",
+      "cover": "https://img.bwcgee.cn/img/img/20210917/o_ef2accab738142f7adde3dc7a990a6c0.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "最后生还者 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/39111",
+      "author": "佩德罗·帕斯卡/贝拉·拉姆齐",
+      "description": "3A游戏大作改编。在病毒肆虐之后的美国，被病毒感染的人都变成了可怕的怪物，主角是个性冷漠的走私贩大叔乔尔（Joel）和勇",
+      "cover": "https://img.bwcgee.cn/img/img/20230109/o_7265818b350a4bdc802f1a582eff669a.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
       "category": "韩剧",
       "title": "那年，我们",
       "url": "https://mh.yichengwlkj.com/drama/38217",
@@ -409,6 +509,106 @@
       "author": "朴宝英/朴珍荣",
       "description": "除了脸以外，一切都不同的双胞胎姐妹用改变人生的谎言寻找真爱和人生的浪漫成长电视剧。朴宝英将首次挑战一人分饰两角饰演一",
       "cover": "https://img.bwcgee.cn/friday/drama/20250609/o_d0d1216582934853a724327f7cf0adfe.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "我的大叔",
+      "url": "https://mh.yichengwlkj.com/drama/11874",
+      "author": "李知恩/李善均",
+      "description": "讲述了承担生活重压的40多岁男性遇到和他过着完全不同生活，但也承受着生活重担的20多岁女性，走进彼此人生并相互治愈的内容",
+      "cover": "https://img.bwcgee.cn/friday/drama/20240624/o_7505809973b54299a78505ba04aef25d.jpeg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "机智的医生生活 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/17199",
+      "author": "曹政奭/柳演锡",
+      "description": "《机智的医生生活》是由申源浩执导、李祐汀编剧，曹政奭、柳演锡、郑敬淏、金大明、田美都主演的医疗剧，以医院为背景，讲述了平",
+      "cover": "https://img.bwcgee.cn/img/img/20210918/o_513d2b19dddd4876babe242c312bfd7b.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "机智牢房生活",
+      "url": "https://mh.yichengwlkj.com/drama/11566",
+      "author": "朴海秀/郑敬淏",
+      "description": "此剧以监狱为特殊空间背景，讲述了被监禁的人们与教导官们之间的有趣故事。金济赫（朴海秀 饰）是一位众所瞩目、即将进入美国大",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210226/o_1614303636376.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "奇怪的律师禹英雨",
+      "url": "https://mh.yichengwlkj.com/drama/39499",
+      "author": "朴恩斌/姜泰伍",
+      "description": "讲述了患亚斯伯格症候群的27岁律师禹英雨，虽然智商高，拥有出众的口才能力，但是无法感知别人的感情的左冲右撞的律所适应记故",
+      "cover": "https://img.bwcgee.cn/img/img/20220805/o_d6c37b9694bf4a3fbdae42ddecc614f1.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "匹诺曹",
+      "url": "https://mh.yichengwlkj.com/drama/11188",
+      "author": "李钟硕/朴信惠",
+      "description": "《匹诺曹》由赵秀沅、申承佑导演，朴惠莲编剧，李钟硕、朴信惠、金英光、李侑菲联袂主演。以记者群体的生活为背景，追求真实的年",
+      "cover": "https://img.bwcgee.cn/img/seasonCover/20210514/o_6132dc3ac8c740d2b12bdbc17957ec91.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "听见你的声音",
+      "url": "https://mh.yichengwlkj.com/drama/11254",
+      "author": "李宝英/李钟硕",
+      "description": "朴修夏（李钟硕 饰）是一名看到对方的眼睛便可以读出其内心的少年，但因为说出来会被当作疯子，所以对此一直保密着。十年前遭遇",
+      "cover": "https://img.bwcgee.cn/img/img/20210918/o_757f938b1e2a4d16b7a5081e77026b92.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "王国 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/13702",
+      "author": "朱智勋/裴斗娜",
+      "description": "《王国》改编自作家金银姬与梁庆一的网络漫画《神的国度》，由金成勋执导，金恩熙编剧，朱智勋、裴斗娜、柳承龙主演的韩国丧尸题",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210125/o_1611560345754.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "鱿鱼游戏 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/37104",
+      "author": "李政宰/朴海秀",
+      "description": "《鱿鱼游戏》（又名《第六轮》）本剧由电影《南汉山城》、《熔炉》的导演黄东赫执导和编剧，讲述参与高达韩币465亿元奖金的神",
+      "cover": "https://img.bwcgee.cn/img/img/20210909/o_9aa199fa96fd4b2797dee8741d8753de.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "甜蜜家园 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/34089",
+      "author": "宋江/李是英",
+      "description": "故事背景设定在2020年，因校园暴力伤害而一直躲在房间里的男孩车贤秀（宋江 饰），失去家人后独居，原本打算等想看的动画上",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210112/o_1610419193232.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "我的解放日志",
+      "url": "https://mh.yichengwlkj.com/drama/39044",
+      "author": "李民基/金智媛",
+      "description": "由朴惠英（我的大叔、又吴海英、住在清潭洞）执笔、金锡允（耀眼、法学院）执导，讲述想要从全堵住的“无解”人生中逃走的三兄妹",
+      "cover": "https://img.bwcgee.cn/img/img/20220409/o_a36b261ee1e54a93a26fa048f7f47353.jpg"
     },
     {
       "platform": "renren",
@@ -613,6 +813,106 @@
     {
       "platform": "renren",
       "section": "featured",
+      "category": "日剧",
+      "title": "弥留之国的爱丽丝 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/34085",
+      "author": "山崎贤人/土屋太凤",
+      "description": "《弥留之国的爱丽丝》是佐藤信介执导的悬疑科幻剧，由渡部辰城、仓光泰子、佐藤信介担任编剧，山崎贤人、土屋太凤主演，改编自麻",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210114/o_1610593584570.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "轮到你了",
+      "url": "https://mh.yichengwlkj.com/drama/14428",
+      "author": "田中圭/原田知世",
+      "description": "【温馨提示：1-10集为第1章，另有《轮到你了番外~房门之内》和《轮到你了 特别篇》人人视频站内搜索即可看。11-20集",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210312/o_1615518702968.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "白夜行",
+      "url": "https://mh.yichengwlkj.com/drama/4323",
+      "author": "绫濑遥/田中圭",
+      "description": "年少时，他们有一场美丽的邂逅，可命运却随后扼住这对不幸男女的咽喉，让他们背负着弑父杀母的罪恶在昼夜边缘徘徊…… 14年前",
+      "cover": "https://img.bwcgee.cn/season/20170105/o_1483611337950.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "流星之绊",
+      "url": "https://mh.yichengwlkj.com/drama/3557",
+      "author": "二宫和也/户田惠梨香",
+      "description": "东野圭吾原作 宫藤官九郎剧本二宫和也主演描绘兄妹间羁绊的感动之作！！ 东野圭吾的最新出版的《流星之绊》，是2008年上半",
+      "cover": "https://img.bwcgee.cn/seasonCover/20200901/o_1598947167726.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "最完美的离婚",
+      "url": "https://mh.yichengwlkj.com/drama/4720",
+      "author": "永山瑛太/尾野真千子",
+      "description": "在设置自动贩卖机公司做销售的滨崎光生（瑛太 饰）爱好甜食和小动物，喜欢整洁有序。可偏偏他的妻子结夏（尾野真千子 饰）却是",
+      "cover": "https://img.bwcgee.cn/img/seasonCover/20210506/o_af435b3d00e54fc983d28e983e2ffc38.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "地面师",
+      "url": "https://mh.yichengwlkj.com/drama/49400",
+      "author": "绫野刚/北村一辉",
+      "description": "讲述了一场高风险的房地产欺诈游戏，这个故事揭示了一系列前所未有的罪行，由一群狡猾的土地诈骗犯实施，他们利用房地产销售作为",
+      "cover": "https://img.bwcgee.cn/friday/drama/20240808/o_01a77bdb0e5e4b738541ab1b9ebf2e3c.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "幽游白书",
+      "url": "https://mh.yichengwlkj.com/drama/40493",
+      "author": "北村匠海/志尊淳",
+      "description": "一个犯罪少年被杀死，然后被复活，成为了超自然调查员。",
+      "cover": "https://img.bwcgee.cn/friday/drama/20231214/o_17f5963ba611446cb95cbfda2eb1db79.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "致光之君",
+      "url": "https://mh.yichengwlkj.com/drama/47152",
+      "author": "吉高由里子/柄本佑",
+      "description": "通过与作为原型的平安时代的掌权者藤原道长的身份差的恋爱和作为单亲妈妈的奋斗等，描绘执笔源氏物语的紫式部的人生。",
+      "cover": "https://img.bwcgee.cn/friday/drama/20240112/o_646aa8943efd44d594a736b3c8954754.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "家族游戏",
+      "url": "https://mh.yichengwlkj.com/drama/4662",
+      "author": "樱井翔/神木隆之介",
+      "description": "居住在某高档社区的沼田家拥有令人欣羡的生活，父亲一茂（板尾创路 饰）担任某大型公司人事部主管；母亲佳代子（铃木保奈美 饰",
+      "cover": "https://img.bwcgee.cn/season/20170207/o_1486453035095.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "昼颜",
+      "url": "https://mh.yichengwlkj.com/drama/11929",
+      "author": "上户彩",
+      "description": "婚后生活并不幸福的家庭主妇笹本纱和（上户彩 饰）心中愁绪无人能知，在超市打工之际她意外结识了刚搬到她家附近的泷川利佳子（",
+      "cover": "https://img.bwcgee.cn/album/20180330/o_1522397063396.png"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
       "category": "英剧",
       "title": "好兆头 第一季",
       "url": "https://mh.yichengwlkj.com/drama/14984",
@@ -809,6 +1109,106 @@
       "author": "安-玛莉·杜芙/莎朗·豪根",
       "description": "女主遭到富豪丈夫的百般羞辱，她的妹妹们决定让她老公早点归西，事成之后，一对保险公司员工上门，来调查富豪之死的真相。",
       "cover": "https://img.bwcgee.cn/img/img/20220817/o_15715c062df74fb98597fac36408cc51.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "唐顿庄园 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/12488",
+      "author": "米歇尔·道克瑞/丹·史蒂文斯",
+      "description": "故事时间设定在1910年代英国君主乔治五世在位时，讲述了克劳利家族和他们的仆人们的生活。位于约克郡的唐顿庄园是自信和勇气",
+      "cover": "https://img.bwcgee.cn/img/img/20211123/o_6bc090fd7f904b7895d27307c4cc789b.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "皮囊 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/19051",
+      "author": "尼古拉斯·霍尔特/约瑟夫·戴浦西",
+      "description": "托尼是一个长相帅气、生性叛逆的男生，在朋友圈里处于领导地位。在好朋友希德生日的这天，托尼决定要给他一个大惊喜，让自己的女",
+      "cover": "https://img.bwcgee.cn/friday/drama/20240202/o_c9d83beff3024843bc237b3a33599cf2.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "米兰达 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/11817",
+      "author": "汤姆·艾利斯/米兰达·哈特",
+      "description": "《米兰达》是一部在英国的BBC TWO台播出的情景喜剧，源于一档电台节目“Miranda Hart的玩笑商店”。 Mir",
+      "cover": "https://img.bwcgee.cn/friday/drama/20241101/o_b1fdfacd29194cc48abc952ab00d0739.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "维多利亚 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/1934",
+      "author": "珍娜·科尔曼/汤姆·休斯",
+      "description": "ITV传记历史题材，《神秘博士》的珍娜·科尔曼扮演年轻时代的维多利亚女王，故事主要根据她本人的日记和书信改编，描述她的早",
+      "cover": "https://img.bwcgee.cn/img/img/20220520/o_55ef9e6047914e6cb3e1930404d3e8d5.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "贴身保镖",
+      "url": "https://mh.yichengwlkj.com/drama/13043",
+      "author": "理查德·麦登/基莉·霍斯",
+      "description": "《保镖》是由理查德·麦登、基莉·霍斯、苏菲·兰朵等主演的政治题材迷你剧，于2018年8月26日BBC One首播，成为自",
+      "cover": "https://img.bwcgee.cn/img/seasonCover/20210524/o_efd79396c8d24748a806fce174d9965b.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "伦敦黑帮 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/17599",
+      "author": "乔·科尔/索佩·迪瑞苏",
+      "description": "20 年来，Finn Wallace 一直是伦敦最有权势的罪犯，每年都有数十亿英镑流经他的组织。可是现在他死了，他的对手",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210304/o_1614854915437.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "9号秘事 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/1414",
+      "author": "史蒂夫·佩姆伯顿/里斯·谢尔史密斯",
+      "description": "里斯·谢尔史密斯和史蒂夫·佩姆伯顿再度携手归来，联合BBC推出了这部暗黑喜剧《9号秘事》。每季6集，每一集为一个独立的故",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210304/o_1614854571863.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "古宅老友记 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/14577",
+      "author": "夏洛特·里奇/基尔·史密斯·拜诺",
+      "description": "要说恐怖片最吓人的是什么，那就是突如其来的画面冲击、阴森恐怖的背景音乐，还有一个个造型恐怖神秘莫测的幽灵鬼魂了。如果一部",
+      "cover": "https://img.bwcgee.cn/friday/drama/20241202/o_798e755be5014dcab66179519f1c3d49.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "皇家律师 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/12337",
+      "author": "玛克辛·皮克/鲁伯特·彭利-琼斯",
+      "description": "《皇家律师》是一部关于生命，爱情以及站在刑事法律最前线，面对疑难案件的律师的故事。该剧视角宏大、大胆且快节奏地带领观众洞",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210112/o_1610419429951.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "克拉克森的农场 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/37061",
+      "author": "杰里米·克拉克森/凯勒布·库珀",
+      "description": "走近英国最不像农民的杰雷米·克拉克森，体验紧张、劳碌又充满欢笑的一年生活。和杰雷米以及他的农家伙伴一起，面对糟糕的天气、",
+      "cover": "https://img.bwcgee.cn/friday/drama/20231215/o_c236b74747b24583b32d3d0fb6ca702d.png"
     },
     {
       "platform": "renren",
@@ -1013,6 +1413,106 @@
     {
       "platform": "renren",
       "section": "featured",
+      "category": "泰剧",
+      "title": "天生一对",
+      "url": "https://mh.yichengwlkj.com/drama/57316",
+      "author": "瓦奇拉维·派桑固翁/塔纳朋·乌辛萨",
+      "description": "2026年心外科医生Great，意外灵魂穿越至大城王朝那莱大帝时期，附身于备受排挤的Por Kaew体内。他与冷峻严苛却",
+      "cover": "https://img.bwcgee.cn/friday/drama/20260728/o_09cb5d75d0a24312abbd5d644f730bda.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "吹落的树叶",
+      "url": "https://mh.yichengwlkj.com/drama/14999",
+      "author": "平采娜·乐维瑟派布恩/普提查·克瑟辛",
+      "description": "一个儿子变性美女，为报母仇勾引滥情生父，为爱扑倒帅气姑父的狗血故事！Nira（平采娜·乐维瑟派布恩 饰）是一个心中住着小",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210202/o_1612255347233.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "一诺倾情",
+      "url": "https://mh.yichengwlkj.com/drama/4937",
+      "author": "迪·杰西达邦·福尔迪/泰莎昂·派索克乔纶",
+      "description": "《一诺倾情》是泰国LakornThai制作公司出品的年代爱情剧，由迪·杰西达邦·福尔迪、泰莎昂·派索克乔纶等主演。英俊帅",
+      "cover": "https://img.bwcgee.cn/img/img/20210705/o_b50c266c0dda4ed599807bcfe21c4308.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "假扮女佣",
+      "url": "https://mh.yichengwlkj.com/drama/4962",
+      "author": "普林·苏帕拉",
+      "description": "政府部长千金Amica为写出优秀剧本赢得国外留学的奖学金而乔装成女佣Chaaim，却在进门伊始就遭到酷帅High-So少",
+      "cover": "https://img.bwcgee.cn/friday/drama/20241211/o_b1cf1183e8e04783b34066f5c92e2c15.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "丘比特的圈套",
+      "url": "https://mh.yichengwlkj.com/drama/13294",
+      "author": "纳瓦·君拉纳拉/查亚童·斯金达",
+      "description": "普巴迪（纳瓦·君拉纳拉 Nawat Kulrattanarak 是）的弟弟帕瓦（Chayatorm Sotjinda 饰",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210322/o_1616409684574.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "婉通夫人",
+      "url": "https://mh.yichengwlkj.com/drama/35211",
+      "author": "黛薇卡·霍内/纳瓦·君拉纳拉",
+      "description": "《婉通夫人》改编自泰国文学作品《Khun Chang Khun Phaen》，该作品起源于泰国民间传说，经后人整理，是泰",
+      "cover": "https://img.bwcgee.cn/seasonCover/20210412/o_1618216073202.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "职业替身",
+      "url": "https://mh.yichengwlkj.com/drama/48272",
+      "author": "普里潘·萨帕桑萨瓦特/普姆帕特·伊安查芒",
+      "description": "乔是著名演员童的替身演员，碰巧遇到了明。在建立了深厚的关系后，乔没有意识到明一直把他视为童的替代者。当真相被揭露后，乔不",
+      "cover": "https://img.bwcgee.cn/friday/drama/20240508/o_a59355260d9e47e3b1dda0f366f24589.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "倾心相印",
+      "url": "https://mh.yichengwlkj.com/drama/38036",
+      "author": "帕查拉·苏岸西/蔡辰逸",
+      "description": "“如果我是你的合适人选，那么从今以后，你不能拒绝我。” 从朋友到恋人。当一个人是好人而另一个人是坏孩子时，这种关系将如何",
+      "cover": "https://img.bwcgee.cn/img/img/20211008/o_52776fbcd38b4fa5afa0470010d0683a.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "我们的天空 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/14767",
+      "author": "普利姆·拉达纳让瓦塔那/巴特潘·忽栓",
+      "description": "《我们的天空》是由钟朋·阿卢迪吉朋、巴特潘·忽栓、瓦奇拉维·让维瓦、普利姆·拉达纳让瓦塔那、萨塔布·莱德克、塔纳萨兰·萨",
+      "cover": "https://img.bwcgee.cn/img/img/20211216/o_1c3b7d7509804e5e88254053b7f2f66c.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "爱的被告",
+      "url": "https://mh.yichengwlkj.com/drama/34079",
+      "author": "泰莎昂·派索克乔纶/琳拉妮·斯莉彭",
+      "description": "韩力（阿提查·春那侬 Atichart Chumnanont 饰）的弟弟因为被富家女珊萨妮（Rilanee Sripen",
+      "cover": "https://img.bwcgee.cn/img/img/20220520/o_d47fddb894fa490db06eb821b13b2e78.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
       "category": "电影",
       "title": "关于我和鬼变成家人的那件事",
       "url": "https://mh.yichengwlkj.com/drama/44505",
@@ -1209,6 +1709,106 @@
       "author": "宋康昊/李善均",
       "description": "基宇（崔宇植饰）出生在一个贫穷的家庭之中，和妹妹基婷（朴素丹饰）以及父母在狭窄的地下室里过着相依为命的日子。一天，基",
       "cover": "https://img.bwcgee.cn/cover/20200210/o_1581321614501.webp"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "小丑",
+      "url": "https://mh.yichengwlkj.com/drama/16708",
+      "author": "华金·菲尼克斯/罗伯特·德尼罗",
+      "description": "电影《小丑》以同名DC漫画角色为基础，由华纳兄弟影业公司发行，计划于2019年10月4日上映。本片的故事将独立于DCEU",
+      "cover": "https://img.bwcgee.cn/img/img/20220513/o_2d0ae9c886ed433fb1c060e44999e403.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "钢琴家",
+      "url": "https://mh.yichengwlkj.com/drama/18401",
+      "author": "艾德里安·布洛迪/托马斯·克莱舒曼",
+      "description": "史标曼（艾德里安•布洛迪 Adrien Brody 饰）是波兰一家电台的钢琴师。二战即将爆发之时，他们全家被迫被赶进华沙",
+      "cover": "https://img.bwcgee.cn/seasonCover/20200629/o_1593412484359.png"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "穆赫兰道",
+      "url": "https://mh.yichengwlkj.com/drama/19781",
+      "author": "娜奥米·沃茨/贾斯汀·塞洛克斯",
+      "description": "深夜的穆赫兰道发生一桩车祸，女子丽塔（劳拉·赫利 Laura Harring 饰）在车祸中失了忆。她跌跌撞撞来到一个公寓",
+      "cover": "https://img.bwcgee.cn/seasonCover/20200704/o_1593832028202.webp"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "终结者2：审判日",
+      "url": "https://mh.yichengwlkj.com/drama/19817",
+      "author": "阿诺·施瓦辛格/罗伯特·帕特里克",
+      "description": "上一部中，超级电脑“天网”阻止人类抵抗领袖约翰·康纳诞生的行动失败，时隔13年后，在“审判日”到来之前，“天网”派出了更",
+      "cover": "https://img.bwcgee.cn/seasonCover/20200706/o_1594014211564.png"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "请以你的名字呼唤我",
+      "url": "https://mh.yichengwlkj.com/drama/18337",
+      "author": "蒂莫西·柴勒梅德/艾米·汉莫",
+      "description": "在八十年代的意大利里维埃拉，每年夏天，少年艾力奥都会跟家人一起来此地度假。今年，和他们共享假日时光的，还有来自美国的奥利",
+      "cover": "https://img.bwcgee.cn/seasonCover/20200522/o_1590134372916.png"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "杀人回忆",
+      "url": "https://mh.yichengwlkj.com/drama/34092",
+      "author": "宋康昊/全美善",
+      "description": "1986年，韩国京畿道华城郡，热得发昏的夏天，在田野边发现一具女尸，早已发臭。小镇警察朴探员（宋康昊饰）和汉城来的苏探员",
+      "cover": "https://img.bwcgee.cn/friday/drama/20241202/o_b51bc76a03e74c0b9086ab5ae67fafa9.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "新世界",
+      "url": "https://mh.yichengwlkj.com/drama/34093",
+      "author": "黄政民/李政宰",
+      "description": "金门集团会长、暴力组织在虎派大佬石东出遭遇车祸身亡，该事件在黑白两道引起不小震荡。为了遏制金门集团进一步向合法领域渗透并",
+      "cover": "https://img.bwcgee.cn/seasonCover/20201119/o_1605769473292.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "釜山行",
+      "url": "https://mh.yichengwlkj.com/drama/19891",
+      "author": "孔刘/郑裕美",
+      "description": "证券公司基金管理人石宇（孔侑 饰）光鲜精干，却也是个重利轻义之徒。妻子为此与之决裂，女儿秀安（金秀安 饰）则对如此自私的",
+      "cover": "https://img.bwcgee.cn/seasonCover/20200707/o_1594100376430.png"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "海街日记",
+      "url": "https://mh.yichengwlkj.com/drama/34457",
+      "author": "绫濑遥/广濑铃",
+      "description": "临海古都镰仓，顺山而成的小镇，不起眼的角落里生活着香田家四姐妹。她们的父亲早年和情人离家出走，母亲则干脆将女儿们抛给了外",
+      "cover": "https://img.bwcgee.cn/img/img/20220705/o_15296be218d340099d877f7751af1c48.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "花束般的恋爱",
+      "url": "https://mh.yichengwlkj.com/drama/39724",
+      "author": "菅田将晖/有村架纯",
+      "description": "山音麦 (菅田将晖 饰) 和八谷绢 (有村架纯 饰) 因错过尾班车而相遇，在深夜咖啡馆聊起文学、电影和音乐，喜好竟奇蹟地",
+      "cover": "https://img.bwcgee.cn/img/img/20220906/o_09dcd954b22f40d59263b97ef9907471.jpg"
     }
   ]
 }

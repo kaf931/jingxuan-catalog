@@ -210,6 +210,106 @@
     {
       "platform": "cctv",
       "section": "featured",
+      "category": "新闻",
+      "title": "《面对面》 20261220",
+      "url": "https://tv.cctv.com/2026/12/20/VIDE5DnSU9hH5aAZHGIGSueW261220.shtml",
+      "author": "面对面",
+      "description": "会宁地震救援与素人写作者王计兵的专访。",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2026/12/20/bb2ab360d4b34508895eb0f4fc5f28d8-66270489-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "新闻",
+      "title": "《面对面》 20261213",
+      "url": "https://tv.cctv.com/2026/12/13/VIDEs7z8cXc7HgXTw1Gx6PgE261213.shtml",
+      "author": "面对面",
+      "description": "舰载机飞行员徐英与历史影像收藏者邹德怀。",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2026/12/13/9ee90b118c0c43a8b40966ff5d8b271c-66040565-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "新闻",
+      "title": "《面对面》 20261129",
+      "url": "https://tv.cctv.com/2026/11/29/VIDEXXlb5oc5Cz3EoF0YRgZe261129.shtml",
+      "author": "面对面",
+      "description": "越野跑冠军赵家驹十六年逐梦之路。",
+      "cover": "https://p4.img.cctvpic.com/fmspic/2026/11/29/d0cd2799d6824647b62eea4bf9aa6edd-65468473-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "新闻",
+      "title": "《面对面》 20261206",
+      "url": "https://tv.cctv.com/2026/12/06/VIDE932MCAEjMJ1GcARwVmqL261206.shtml",
+      "author": "面对面",
+      "description": "专访空军试飞员英雄群体，为国试剑。",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2026/12/06/2670bca000a44bc38eaa0cc5295c0f05-65753469-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "新闻",
+      "title": "《面对面》 20261227",
+      "url": "https://tv.cctv.com/2026/12/27/VIDEODKzaEfFiMIC2YnFnN6q261227.shtml",
+      "author": "面对面",
+      "description": "电视剧《伟大的长征》主创专访。",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2026/12/27/1d4e91615d52447cb35c47e15431e612-66482069-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "新闻",
+      "title": "《新闻周刊》 20261121",
+      "url": "https://tv.cctv.com/2026/11/21/VIDEYEE82ldttdDIEZUAwKxh261121.shtml",
+      "author": "新闻周刊",
+      "description": "深圳时刻、本周人物柯文思与昆明家族记忆。",
+      "cover": "https://p4.img.cctvpic.com/fmspic/2026/11/21/c0831b9bf1de42b69f6d63912aa0e7bf-65224523-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "新闻",
+      "title": "《新闻周刊》 20261114",
+      "url": "https://tv.cctv.com/2026/11/14/VIDE02pemS5irpOFWMrsfUiV261114.shtml",
+      "author": "新闻周刊",
+      "description": "创新药改革、陈竺与火流星科学解读。",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2026/11/14/950ebd01b09c45c08fbb50d1697384c5-65001183-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "新闻",
+      "title": "《新闻周刊》 20261017",
+      "url": "https://tv.cctv.com/2026/10/17/VIDEJ0PCszip75YJk12N3b1x261017.shtml",
+      "author": "新闻周刊",
+      "description": "热线里的中国之治与神探崔道植。",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2026/10/17/acf737269ecc4d5fae6e74a5b9742b5a-63973155-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "新闻",
+      "title": "《新闻周刊》 20261010",
+      "url": "https://tv.cctv.com/2026/10/10/VIDENE8HUbCVHuo1JR3SKOt6261010.shtml",
+      "author": "新闻周刊",
+      "description": "职校冷热与歼-16飞行员联训归来。",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2026/10/10/ef85657165f24118b3daee28ef272000-63811919-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "新闻",
+      "title": "《新闻周刊》 20260919",
+      "url": "https://tv.cctv.com/2026/09/19/VIDE29OXSgNQ0qadlU4fwmK7260919.shtml",
+      "author": "新闻周刊",
+      "description": "香港一五之问与康世昌探源冰岩崩。",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2026/09/19/e8cf5b182b5a48368dbc2dc5e0b680ff-63532169-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
       "category": "纪录片",
       "title": "《航拍中国》第三季 第六集：叩开太行山门 感受白陉古道的迂回惊险",
       "url": "https://tv.cctv.com/2020/05/26/VIDECaVUEBFpFo0oJKsvBm8q200526.shtml",
@@ -406,6 +506,106 @@
       "title": "《探索·发现》 20261219 来者止步——古代墓葬的防盗（1）",
       "url": "https://tv.cctv.com/2026/12/19/VIDETjcXxQjfoBgKyneBoIJ8261219.shtml",
       "cover": "https://p4.img.cctvpic.com/fmspic/2026/12/19/fd9116951e4245f693a7602d1ccdcc87-66261901-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "纪录片",
+      "title": "《航拍中国》第四季 第3集 青海",
+      "url": "https://tv.cctv.com/2022/11/18/VIDEFkDkYGf6vE04SeT2IleN221118.shtml",
+      "author": "航拍中国",
+      "description": "空中俯瞰青海高原湖泊与山川地貌。",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2022/11/18/37431d6b9512493ea3fb816c8d04a338-40588407-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "纪录片",
+      "title": "《航拍中国》第四季 第4集 湖北",
+      "url": "https://tv.cctv.com/2022/11/18/VIDE6xrq6HNdKncBLcHCMWTm221118.shtml",
+      "author": "航拍中国",
+      "description": "航拍荆楚大地江河湖泊与城市风貌。",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2022/11/18/3103426157734a5f8082a15b78f5cee7-40588453-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "纪录片",
+      "title": "《航拍中国》第四季 第8集 重庆",
+      "url": "https://tv.cctv.com/2022/11/18/VIDEFvWYnRnKhMpfrk1xmnFq221118.shtml",
+      "author": "航拍中国",
+      "description": "山城重庆的江峡地貌与立体城市景观。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2022/11/18/c58641c099814e1e8de76ca4b0f7eb9b-40588659-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "纪录片",
+      "title": "《航拍中国》第四季 第2集 广西",
+      "url": "https://tv.cctv.com/2022/11/18/VIDE4SpKYeeGApFa1BiUUH5M221118.shtml",
+      "author": "航拍中国",
+      "description": "喀斯特山水与八桂大地的空中全景。",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2022/11/18/cd46b00273dc40b99f8071799fb81403-40587675-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "纪录片",
+      "title": "《超级工程 曙光8000》 第1集 破 重关",
+      "url": "https://tv.cctv.com/2026/09/25/VIDExntSmiV2kRh9yXsVYD0x260925.shtml",
+      "author": "超级工程",
+      "description": "十万国产智能计算芯片组成的AI超集群。",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2026/09/25/2dfb4967654f4d2caf41a68553574f6f-63598559-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "纪录片",
+      "title": "《超级工程 曙光8000》 第3集 立 中枢",
+      "url": "https://tv.cctv.com/2026/09/27/VIDEvqB8s25R8JVQVTkyNiZB260927.shtml",
+      "author": "超级工程",
+      "description": "郑州国家超算互联网核心节点与算力网。",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2026/09/27/46fad663f7c945bebcaa53fe9689af5b-63620153-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "纪录片",
+      "title": "《味道》 20261210 四季风味（92）",
+      "url": "https://tv.cctv.com/2026/12/10/VIDEeJl5h2vObUOGtnPJMD3A261210.shtml",
+      "author": "味道",
+      "description": "大米花样美食与稻米之香里的人生百味。",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2026/12/10/59be126747ea498c897662afae571b40-65910799-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "纪录片",
+      "title": "《大国重器 实业答卷》 20261128 探寻精度密码 以工业母机铸制造根基",
+      "url": "https://tv.cctv.com/2026/11/28/VIDEwL1G3WDVX4Wnx9e9Co5A261128.shtml",
+      "author": "大国重器 实业答卷",
+      "description": "工业母机机床铸就制造根基的精度密码。",
+      "cover": "https://p4.img.cctvpic.com/fmspic/2026/11/28/e3345f360c694b30bcd81ab830026864-65426955-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "纪录片",
+      "title": "《创新中国》 20260919 西安篇",
+      "url": "https://tv.cctv.com/2026/09/19/VIDE9UoXYbBy0XHhMhN8dKBu260919.shtml",
+      "author": "创新中国",
+      "description": "古都西安以硬核科技奔赴未来的创新故事。",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2026/09/19/e6e8e7df5daa4407b5d209cd243d7edc-63531739-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "纪录片",
+      "title": "《记住乡愁》 20260126 门楣之上 白山黑水 碧血丹心",
+      "url": "https://tv.cctv.com/2026/01/26/VIDEpgjmsYFxkvtDUZHzDRIO260126.shtml",
+      "author": "记住乡愁",
+      "description": "东北大地丰收背后不能忘却的抗战记忆。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2026/01/26/a09e89f053b74ad19f105b3a9aed28e0-59009053-2.jpg"
     },
     {
       "platform": "cctv",
@@ -610,6 +810,106 @@
     {
       "platform": "cctv",
       "section": "featured",
+      "category": "综艺",
+      "title": "《你好生活》 20200809 人之美",
+      "url": "https://tv.cctv.com/2020/08/09/VIDEskXlu0NhsxUdYUkfArjX200809.shtml",
+      "author": "你好生活",
+      "description": "故友重逢，在自然中聆听生活感受美好。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2020/08/09/fa5872197b4b42359fe93e6a068e86a3-30157767-1.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "综艺",
+      "title": "《你好生活》 20200304 足迹 竹迹（电视版）",
+      "url": "https://tv.cctv.com/2020/03/04/VIDEhESAuHcnDebIZwOSkQV9200304.shtml",
+      "author": "你好生活",
+      "description": "品茶香悟品格，传承华夏文化匠心。",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2020/03/04/b3befebd1fbb4589a509f8e03011f147-4174.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "综艺",
+      "title": "《黄金100秒》 20231212",
+      "url": "https://tv.cctv.com/2023/12/13/VIDEBK7PmqOUF8z4ps9bUrfc231213.shtml",
+      "author": "黄金100秒",
+      "description": "回顾黄金舞台创意节目与民族文化传承。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2023/12/13/edc2184259d3427bb1f0f0c91465e073-46879665-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "综艺",
+      "title": "《黄金100秒》 20231227",
+      "url": "https://tv.cctv.com/2023/12/27/VIDEJgNKgkxeDcQs7QCK37kJ231227.shtml",
+      "author": "黄金100秒",
+      "description": "回顾黄金舞台唱歌节目与圆梦故事。",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2023/12/27/0317338de59c4ad7920e62ea89551bfc-47035933-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "综艺",
+      "title": "《向幸福出发》 20250602 反正都是爱",
+      "url": "https://tv.cctv.com/2025/06/02/VIDEaA8WquX5rSjWd3YdmQC0250602.shtml",
+      "author": "向幸福出发",
+      "description": "高校青年以爱的辩题展开青春思辨。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2025/06/02/bb69c4e0d04f4c6ea9c4fb00b89e13de-55073045-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "综艺",
+      "title": "《向幸福出发》 20251217",
+      "url": "https://tv.cctv.com/2025/12/17/VIDEuBdpP4IWNUNXLYdJ9fWd251217.shtml",
+      "author": "向幸福出发",
+      "description": "回顾往期心动瞬间与温暖成长集锦。",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2025/12/17/4e17d31ff0a245c0b57d31dce537b31f-58124031-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "综艺",
+      "title": "《向幸福出发》 20250121",
+      "url": "https://tv.cctv.com/2025/01/21/VIDEhNaFcKzFU1HnfaQU6WNl250121.shtml",
+      "author": "向幸福出发",
+      "description": "六位年轻人在盐城寻找真爱之旅。",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2025/01/21/5fd28b593c7f4dea8d2e7fe8d31cda18-52751563-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "综艺",
+      "title": "《综艺盛典》 20250518 康宝的营养王国",
+      "url": "https://tv.cctv.com/2025/05/18/VIDEmSdvXXHTFaActmj4qD96250518.shtml",
+      "author": "综艺盛典",
+      "description": "康宝进入食物营养王国学习营养知识。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2025/05/18/1b774ee105ac41559e5d353ed0f6caa2-54873121-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "综艺",
+      "title": "《综艺盛典》 20210902 今晚看你的",
+      "url": "https://tv.cctv.com/2021/09/02/VIDETzp1sApinfhQR1osCUNP210902.shtml",
+      "author": "综艺盛典",
+      "description": "大型直播综艺，名人名作与观众互动。",
+      "cover": "https://p4.img.cctvpic.com/fmspic/2021/09/02/2c14763f09fb4615b49c67d2f3e2ef20-34302975-1.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "综艺",
+      "title": "《百戏入皖之戏韵风华 星耀合肥 中央广播电视总台首届戏曲知音大会盛典》 20261001",
+      "url": "https://tv.cctv.com/2026/10/03/VIDEr6Jx5cHRrV4MOvPMZ9OX261003.shtml",
+      "author": "戏韵风华 星耀合肥",
+      "description": "首届戏曲知音大会盛典，戏曲爱好者竞演舞台。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2026/10/03/cb031041c1d342d7b8d3ded105e04314-63688355-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
       "category": "体育",
       "title": "[天下足球]20261214 埃里克森：非凡斗士",
       "url": "https://tv.cctv.com/2026/12/14/VIDEyrfGz2rnMs5kWBeRAFL2261214.shtml",
@@ -810,6 +1110,106 @@
     {
       "platform": "cctv",
       "section": "featured",
+      "category": "体育",
+      "title": "[天下足球]20261228 2026·足球记忆",
+      "url": "https://tv.cctv.com/2026/12/28/VIDErCjDxNm8qaquxfE5uXSZ261228.shtml",
+      "author": "天下足球",
+      "description": "年度最佳突破与人气球员等足球记忆。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2026/12/28/7e6eb640151a420392ce273d2b3e25d4-66506901-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "体育",
+      "title": "[天下足球]20261221 沃西尼亚：爆火之后",
+      "url": "https://tv.cctv.com/2026/12/21/VIDECQoirudBIwLjw3it7eUf261221.shtml",
+      "author": "天下足球",
+      "description": "沃西尼亚爆火之后的足球故事。",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2026/12/21/89619c5cabee44f4ac812c5867138801-66288767-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "体育",
+      "title": "[篮球公园]篮下人生——邹阳",
+      "url": "https://tv.cctv.com/2026/10/23/VIDELlLg2giQMQSfk86cFMKH261023.shtml",
+      "author": "篮球公园",
+      "description": "CBA新赛季与邹阳的篮下人生。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2026/10/23/4b74a01411944e00b303615c3bc61093-64131233-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "体育",
+      "title": "[篮球公园]20261016 破局新生",
+      "url": "https://tv.cctv.com/2026/10/16/VIDEb3pih46EmTCHgMKg06bE261016.shtml",
+      "author": "篮球公园",
+      "description": "CBA三十一载破局新生与新赛季备战。",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2026/10/16/053a137c24c540fd99ba48ce69f83a1b-63951539-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "体育",
+      "title": "[健身动起来]20261215 普拉提球核心训练",
+      "url": "https://tv.cctv.com/2026/12/15/VIDEkaVJwgSHRh7Y9P3IU5Ws261215.shtml",
+      "author": "健身动起来",
+      "description": "普拉提球核心训练与滑雪技术教学。",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2026/12/15/6a91ffbe268f4fb79475f5cf78b01d6a-66091739-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "体育",
+      "title": "[健身动起来]20261123 亲子健身操",
+      "url": "https://tv.cctv.com/2026/11/23/VIDEp2aGcD2YDCONIAE9r7yT261123.shtml",
+      "author": "健身动起来",
+      "description": "杨威杨云亲子健身操与体态改善练习。",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2026/11/23/c7fa2563b4724fe8af0a0f029fd28aca-65243001-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "体育",
+      "title": "[体育世界]完整版 20261201",
+      "url": "https://tv.cctv.com/2026/12/01/VIDEzKXmPMrKVq4lyEEAoFFJ261201.shtml",
+      "author": "体育世界",
+      "description": "游泳摘牌、中国队胜韩国与丁俊晖晋级。",
+      "cover": "https://p4.img.cctvpic.com/fmspic/2026/12/01/6c9696322732413abf398ead46a62f3a-65554183-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "体育",
+      "title": "[体育新闻]完整版 20261221",
+      "url": "https://tv.cctv.com/2026/12/21/VIDE5ZJXApZCtc0pIX230RsS261221.shtml",
+      "author": "体育新闻",
+      "description": "CBA战况与吴宜泽夺苏格兰公开赛冠军。",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2026/12/21/b230bef1168045ebb13f6d2f1871e7ee-66287397-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "体育",
+      "title": "[体坛晨报]完整版 20261005",
+      "url": "https://tv.cctv.com/2026/10/05/VIDEFxa85cNhipqh54UK7S17261005.shtml",
+      "author": "体坛晨报",
+      "description": "亚运闭幕、中国女排与王曼昱晋级。",
+      "cover": "https://p4.img.cctvpic.com/fmspic/2026/10/05/76ecc39271ed4f038c094a5ea9e6331e-63706355-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "体育",
+      "title": "[运动一起赢]完整版 20260130",
+      "url": "https://tv.cctv.com/2026/01/30/VIDELY4p1mZktP5THR3M1nIG260130.shtml",
+      "author": "运动一起赢",
+      "description": "刁羊大赛、雪仗王与短道速滑青少年赛。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2026/01/30/9f445434071c457db27570a887478acf-59073531-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
       "category": "文化",
       "title": "《百家讲坛》 20261224 遇见最美词牌·声声慢",
       "url": "https://tv.cctv.com/2026/12/24/VIDEU0ik8syZhNGV7SmgwwZN261224.shtml",
@@ -1006,8 +1406,108 @@
       "author": "宗师列传",
       "description": "跟随撒贝宁探寻庄子人生，体悟其逍遥自由的思想要义。",
       "cover": "https://p5.img.cctvpic.com/fmspic/2026/12/18/01b53c460e7841deb68aae5191a9bddb-66253209-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "文化",
+      "title": "《非遗里的中国》 20230722",
+      "url": "https://tv.cctv.com/2023/07/26/VIDE3POninCdTDWXILQF71fL230726.shtml",
+      "author": "非遗里的中国",
+      "description": "走进陕西，感受秦唐文化与非遗技艺。",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2023/07/26/2e8d694640df4412b234184f2a3a9a0a-44833309-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "文化",
+      "title": "《非遗里的中国年》 20250201 江南北国 九江年味",
+      "url": "https://tv.cctv.com/2025/02/01/VIDEL9Llfsy62xJGoVR8qVNx250201.shtml",
+      "author": "非遗里的中国年",
+      "description": "跟随镜头走进九江感受非遗年味。",
+      "cover": "https://p4.img.cctvpic.com/fmspic/2025/02/01/aece8be6cd8947e683781272706619ac-52892443-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "文化",
+      "title": "《中国文艺》 20261209 诗画中国",
+      "url": "https://tv.cctv.com/2026/12/10/VIDEKLV2hok8biMNEj2BvtSm261210.shtml",
+      "author": "中国文艺",
+      "description": "潇湘八景、江南景等诗画歌舞演绎。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2026/12/10/88a8bc954e85435d838afb2c1f453e27-65893273-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "文化",
+      "title": "《中国文艺》 20261210 诗画中国",
+      "url": "https://tv.cctv.com/2026/12/11/VIDE2W2YYoWVXdApRhpaI23O261211.shtml",
+      "author": "中国文艺",
+      "description": "黄河主题诗画作品的舞台演绎。",
+      "cover": "https://p4.img.cctvpic.com/fmspic/2026/12/11/4f8a5e69c08140acbed7851e4fa4849f-65933063-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "文化",
+      "title": "《简牍探中华》 20240526",
+      "url": "https://tv.cctv.com/2024/05/26/VIDE6x6aSOtKwd7i5ErKMPCR240526.shtml",
+      "author": "简牍探中华",
+      "description": "银雀山汉简与古代兵学源流探寻。",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2024/05/26/8598d271269843daae95242e63983d9e-48844925-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "文化",
+      "title": "《简牍探中华》第二季 20250525 马圈湾汉简·上",
+      "url": "https://tv.cctv.com/2025/05/28/VIDE9vYzIZohD4Sgagp1LzJw250528.shtml",
+      "author": "简牍探中华",
+      "description": "马圈湾汉简还原汉代边塞历史风云。",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2025/05/28/7a13dd5616f94c438fd8ba4b2027beb0-55012721-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "文化",
+      "title": "[百家讲坛]遇见最美词牌 6 青玉案 苏轼与《青玉案》",
+      "url": "https://tv.cctv.com/2026/10/06/VIDEvcaakRF1rPU9kSOO9eaq261006.shtml",
+      "author": "百家讲坛",
+      "description": "苏轼青玉案中的梦里归乡与故土惦念。",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2026/10/06/442435be2eee4dea999ed304df5b7333-63725971-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "文化",
+      "title": "[百家讲坛]遇见最美词牌 3 西江月 苏轼与《西江月》",
+      "url": "https://tv.cctv.com/2026/10/03/VIDEf5HNigaPPRdqzjur92cJ261003.shtml",
+      "author": "百家讲坛",
+      "description": "一首西江月与苏轼的人生彻悟。",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2026/10/03/346f7eb566ae4aab8aa0d935f226915e-63685007-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "文化",
+      "title": "《读书》 20261004 林卫辉 《寻味》 书中食事 4",
+      "url": "https://tv.cctv.com/2026/10/04/VIDEl9z7iYqOso3LZ9s6Ots5261004.shtml",
+      "author": "读书",
+      "description": "美食顾问林卫辉寻味各地的饮馔心得。",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2026/10/04/58edae77763a4780b6883e24c73e0cf9-63693831-2.jpg"
+    },
+    {
+      "platform": "cctv",
+      "section": "featured",
+      "category": "文化",
+      "title": "《记住乡愁》 20260406 门楣之上 廉让之间 留有余地",
+      "url": "https://tv.cctv.com/2026/04/06/VIDE9FeM0rFW37FtIFFpHdx5260406.shtml",
+      "author": "记住乡愁",
+      "description": "客家花灯灯联寄托对故土祖先的思念。",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2026/04/06/0deb7bd55c59441eb9a6a4270b0e4151-60507361-2.jpg"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T16:30:10+08:00"
+  "updatedAt": "2026-12-29T17:26:15+08:00"
 }
