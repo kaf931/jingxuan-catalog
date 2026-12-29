@@ -7,7 +7,8 @@
     "美食",
     "游戏",
     "生活",
-    "人文历史"
+    "人文历史",
+    "短剧"
   ],
   "items": [
     {
@@ -6409,8 +6410,58 @@
       "author": "东兴苟十三",
       "description": "总有一天，你会和庄子不期而遇的，或许是某个苍茫时分的蓦然回首，灯下偶然的惊鸿一瞥，半梦半醒之间的惺惺相惜，游离于喧…",
       "cover": "https://i2.hdslb.com/bfs/archive/4f7e657b9666c92a39345b2ec3bb658d6f05890e.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "drama",
+      "category": "短剧",
+      "title": "逃出大英博物馆",
+      "url": "https://www.bilibili.com/video/BV1qm4y1T7qp",
+      "author": "煎饼果仔呀、夏天妹妹",
+      "description": "化为人形的中华缠枝纹薄胎玉壶逃出大英博物馆，踏上归家之路。",
+      "cover": "https://i0.hdslb.com/bfs/archive/c20fc9487bfca22689da7096cc6c0a8d9b5203a4.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "drama",
+      "category": "短剧",
+      "title": "小年兽与捉妖师",
+      "url": "https://www.bilibili.com/video/BV1C4421c7PY",
+      "author": "夏天妹妹、煎饼果仔呀",
+      "description": "年兽年小宝与捉妖师渡季穿越千年，探寻年兽传说的真相。",
+      "cover": "https://i1.hdslb.com/bfs/archive/0913f9e20d6c78e1c4f95210e875c1a42eca8701.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "drama",
+      "category": "短剧",
+      "title": "砚底鸣蝶",
+      "url": "https://www.bilibili.com/video/BV1ReTkzyEEy",
+      "author": "煎饼果仔呀、夏天妹妹",
+      "description": "才女蝶声被囚地牢、诗文被剽窃，与家丁目田联手反抗。",
+      "cover": "https://i1.hdslb.com/bfs/archive/bfc744087ab840eaf95551c6459dc50f10da455f.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "drama",
+      "category": "短剧",
+      "title": "值得前行：狮兄逆袭之路",
+      "url": "https://www.bilibili.com/video/BV1mpkhY2EnK",
+      "author": "星有野",
+      "description": "狮兄踏上求职之路，在挫折中寻找属于自己的方向。",
+      "cover": "https://i0.hdslb.com/bfs/archive/4c2c07dd92cf38177f9363acb747388277643ddb.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "drama",
+      "category": "短剧",
+      "title": "命运的纸条",
+      "url": "https://www.bilibili.com/video/BV1nh411q7X7",
+      "author": "老飘讲故事2021",
+      "description": "一张神秘纸条牵出悬疑故事，命运的走向扑朔迷离。",
+      "cover": "https://i1.hdslb.com/bfs/archive/26a9276d4935a36a5046ec46b5f5dbe2d1f3a027.jpg"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T18:01:54+08:00"
+  "updatedAt": "2026-12-29T20:21:14+08:00"
 }
