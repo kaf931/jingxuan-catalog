@@ -7,7 +7,539 @@
     "治愈",
     "推理"
   ],
-  "items": [],
+  "items": [
+    {
+      "author": "JIN（主笔）+ Brix（编剧）+Daul（原著）",
+      "category": "热血",
+      "description": "猎人世界再起波澜，新一代主角接棒登场，战斗场面依旧燃到拉满。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "我独自升级: 诸神黄昏",
+      "url": "https://www.kuaikanmanhua.com/web/topic/24015/"
+    },
+    {
+      "author": "阅动文化",
+      "category": "热血",
+      "description": "魔法世界里从底层一路逆袭，觉醒、升级、打脸的爽感很足。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "全职法师",
+      "url": "https://www.kuaikanmanhua.com/web/topic/5739/"
+    },
+    {
+      "author": "鲜漫文化",
+      "category": "热血",
+      "description": "武道复苏的时代，少年靠努力和机缘硬闯出一条强者之路。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "全球高武",
+      "url": "https://www.kuaikanmanhua.com/web/topic/6193/"
+    },
+    {
+      "author": "北暮流火&凯特动漫",
+      "category": "热血",
+      "description": "末世重生归来，这次要改写命运，生存与变强双线推进。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "从末世崛起",
+      "url": "https://www.kuaikanmanhua.com/web/topic/10385/"
+    },
+    {
+      "author": "虎岫工作室",
+      "category": "热血",
+      "description": "神魔交锋的乱世里，少年以凡人之躯向神明挥拳。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "噬神纪",
+      "url": "https://www.kuaikanmanhua.com/web/topic/3172/"
+    },
+    {
+      "author": "黑白茶（原著）+奇小怪",
+      "category": "热血",
+      "description": "诡异降临人间，普通人如何在怪谈规则里杀出一条生路。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "全球诡异时代",
+      "url": "https://www.kuaikanmanhua.com/web/topic/12432/"
+    },
+    {
+      "author": "橡皮渣",
+      "category": "热血",
+      "description": "游戏世界里氪金与肝帝的较量，轻松搞笑又不缺热血。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "氪金玩家",
+      "url": "https://www.kuaikanmanhua.com/web/topic/2935/"
+    },
+    {
+      "author": "千亮",
+      "category": "热血",
+      "description": "灵魂层面的对决设定新颖，战斗与悬念一起拉满。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "高等灵魂",
+      "url": "https://www.kuaikanmanhua.com/web/topic/2585/"
+    },
+    {
+      "author": "踏雪动漫",
+      "category": "热血",
+      "description": "修仙体系撞上超能力，两种力量体系的碰撞很有看头。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "修仙者大战超能力",
+      "url": "https://www.kuaikanmanhua.com/web/topic/6853/"
+    },
+    {
+      "author": "常盘勇者（绘制）+乱、宁恩、炉来佛祖（编剧）",
+      "category": "热血",
+      "description": "进化狂潮席卷世界，弱者如何一步步站上食物链顶端。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "超凡进化",
+      "url": "https://www.kuaikanmanhua.com/web/topic/11045/"
+    },
+    {
+      "author": "薄川酒酒子",
+      "category": "冒险",
+      "description": "画风细腻的奇幻冒险，少女与乌鸦的旅途藏着温柔秘密。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "花与隐匿之乌",
+      "url": "https://www.kuaikanmanhua.com/web/topic/3134/"
+    },
+    {
+      "author": "卞丽君",
+      "category": "冒险",
+      "description": "云端之上的世界徐徐展开，一场关于梦想与远方的冒险。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "云天谣",
+      "url": "https://www.kuaikanmanhua.com/web/topic/1191/"
+    },
+    {
+      "author": "温远",
+      "category": "冒险",
+      "description": "古风江湖气息浓厚，少年侠客的成长之路跌宕起伏。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "卷云练",
+      "url": "https://www.kuaikanmanhua.com/web/topic/2164/"
+    },
+    {
+      "author": "阿尧（主笔）+花总（编剧）",
+      "category": "冒险",
+      "description": "把童话世界翻个底朝天，熟悉角色走出不一样的剧情。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "童话奇缘",
+      "url": "https://www.kuaikanmanhua.com/web/topic/1700/"
+    },
+    {
+      "author": "火禾",
+      "category": "冒险",
+      "description": "小镇日常里藏着奇幻色彩，治愈中带着探索的乐趣。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "蓝鲤镇",
+      "url": "https://www.kuaikanmanhua.com/web/topic/2098/"
+    },
+    {
+      "author": "獸獸",
+      "category": "冒险",
+      "description": "阴司使者行走人间，鬼怪故事里透着江湖侠气。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "黑无常",
+      "url": "https://www.kuaikanmanhua.com/web/topic/13612/"
+    },
+    {
+      "author": "精英动漫",
+      "category": "冒险",
+      "description": "魔法世界与现实交织，少女们的冒险华丽又热闹。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "精灵梦叶罗丽",
+      "url": "https://www.kuaikanmanhua.com/web/topic/5268/"
+    },
+    {
+      "author": "颜开",
+      "category": "冒险",
+      "description": "国漫经典，星际镖局的热血征途，守护二字贯穿始终。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "星海镖师",
+      "url": "https://www.kuaikanmanhua.com/web/topic/1283/"
+    },
+    {
+      "author": "一汪空气",
+      "category": "冒险",
+      "description": "神仙妖怪在现代社会讨生活，脑洞大开的日常冒险。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "非人哉",
+      "url": "https://www.kuaikanmanhua.com/web/topic/531/"
+    },
+    {
+      "author": "栗子liz",
+      "category": "冒险",
+      "description": "少女与猫咪的奇妙旅行，猫咪王国的冒险软萌又治愈。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "三颗猫饼干",
+      "url": "https://www.kuaikanmanhua.com/web/topic/781/"
+    },
+    {
+      "author": "※kid岁",
+      "category": "校园",
+      "description": "校园暗恋的经典之作，青涩心动写得真实又动人。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "怦然心动",
+      "url": "https://www.kuaikanmanhua.com/web/topic/766/"
+    },
+    {
+      "author": "犬一",
+      "category": "校园",
+      "description": "如星辰般闪耀的少年少女，青春故事清新治愈。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "星辰于我",
+      "url": "https://www.kuaikanmanhua.com/web/topic/6385/"
+    },
+    {
+      "author": "八月长安（原著）+莉莉君（编绘）",
+      "category": "校园",
+      "description": "振华三部曲之一，长达多年的暗恋终于迎来回响。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "暗恋：橘生淮南",
+      "url": "https://www.kuaikanmanhua.com/web/topic/11077/"
+    },
+    {
+      "author": "灿灿/夏天岛",
+      "category": "校园",
+      "description": "校霸与学霸的反差组合，甜中带笑的校园恋爱。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "当校霸爱上学霸",
+      "url": "https://www.kuaikanmanhua.com/web/topic/991/"
+    },
+    {
+      "author": "葱渣渣（主笔）+不二千月（脚本）",
+      "category": "校园",
+      "description": "真实感拉满的班级群像，少年们的热血与迷茫都在这里。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "拯救我的高一八班",
+      "url": "https://www.kuaikanmanhua.com/web/topic/3550/"
+    },
+    {
+      "author": "莉莉君",
+      "category": "校园",
+      "description": "99次告白的拉锯战，青梅竹马的感情慢慢开花。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "花开未满",
+      "url": "https://www.kuaikanmanhua.com/web/topic/4384/"
+    },
+    {
+      "author": "六柴",
+      "category": "校园",
+      "description": "网聊多年的知心好友竟是同班同学，大学校园甜宠佳作。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "嗨，树洞同学",
+      "url": "https://www.kuaikanmanhua.com/web/topic/9267/"
+    },
+    {
+      "author": "Anjeo",
+      "category": "校园",
+      "description": "带奇幻色彩的校园故事，昼夜之间藏着命运的纠葛。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "昼夜连绵",
+      "url": "https://www.kuaikanmanhua.com/web/topic/3120/"
+    },
+    {
+      "author": "橘枳",
+      "category": "校园",
+      "description": "青梅竹马的心跳距离一点点缩短，细腻又甜。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "渐近的心跳",
+      "url": "https://www.kuaikanmanhua.com/web/topic/2177/"
+    },
+    {
+      "author": "交响町+唐糖",
+      "category": "校园",
+      "description": "被评为最差学生的魔法少女，在学院里逆袭翻盘。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "垫底魔女",
+      "url": "https://www.kuaikanmanhua.com/web/topic/3093/"
+    },
+    {
+      "author": "※kid岁",
+      "category": "恋爱",
+      "description": "细腻画风讲述一段段恋爱小故事，适合睡前慢慢读的温柔短篇集。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "101个恋爱故事",
+      "url": "https://www.kuaikanmanhua.com/web/topic/79/"
+    },
+    {
+      "author": "喵喵",
+      "category": "恋爱",
+      "description": "靠化妆逆袭的少女与藏着伤痛的少年相遇，颜值与真心如何抉择。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "女神降临",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1268"
+    },
+    {
+      "author": "232",
+      "category": "恋爱",
+      "description": "校园恋爱的酸甜日常，笑点与心动齐飞，长篇完结可一口气追完。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "恋爱革命",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=249"
+    },
+    {
+      "author": "MOON NA-YOUNG",
+      "category": "恋爱",
+      "description": "婚礼背后的甜蜜与波折，适合喜欢先婚后爱氛围的读者。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "甜蜜婚礼",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1200"
+    },
+    {
+      "author": "Zigozi9 / Muneki",
+      "category": "恋爱",
+      "description": "与恶魔许愿牵出的危险心动，奇幻设定下爱意步步逼近。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "恶魔的愿望",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=2675"
+    },
+    {
+      "author": "Woo Jihye / Kang Ki",
+      "category": "恋爱",
+      "description": "黎明时分的暧昧拉扯，成年人的心动克制又上头。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "不过是黎明时分",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=2738"
+    },
+    {
+      "author": "HAN SEO",
+      "category": "恋爱",
+      "description": "青春期的成长与初恋交织，清新画风记录少年心事。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "青春启示录",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=2333"
+    },
+    {
+      "author": "Yu Hyemin / kkomak",
+      "category": "恋爱",
+      "description": "知名媒人替人撮合，却被完美新郎反选，贵族社交界的命运抉择。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "彭德尔顿小姐",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=2826"
+    },
+    {
+      "author": "KAN",
+      "category": "恋爱",
+      "description": "能看见他人真心的少女，在初恋的残酷标签前选择反击。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "标签是初恋",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=2873"
+    },
+    {
+      "author": "GOMYANG",
+      "category": "治愈",
+      "description": "孤儿莫利渴望找到妈妈，温暖催泪的寻亲治愈之旅。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "去见妈妈的路上",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=2786"
+    },
+    {
+      "author": "Mojo",
+      "category": "治愈",
+      "description": "宠物狗变成小女孩的日常，软萌又好笑的家庭治愈漫。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "我家妹妹是狗狗",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=2798"
+    },
+    {
+      "author": "亚拉",
+      "category": "治愈",
+      "description": "圆滚滚的咖波日常小剧场，几分钟就能被可爱治愈。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "猫猫虫咖波",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=807"
+    },
+    {
+      "author": "李东建",
+      "category": "治愈",
+      "description": "脑内细胞替柔美操心恋爱与生活，可爱又真实的都市治愈。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "柔美的细胞君",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=465"
+    },
+    {
+      "author": "DanBrave / Dylan",
+      "category": "治愈",
+      "description": "与狗狗相伴的平凡日常，轻松温暖，适合碎片时间翻看。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "米犬日常",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1234"
+    },
+    {
+      "author": "赵石",
+      "category": "治愈",
+      "description": "独行月球的孤独与幽默，在荒诞中透出人情暖意。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "MOONYOU-独行月球",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=697"
+    },
+    {
+      "author": "BaeSeHyuk / Yu",
+      "category": "治愈",
+      "description": "老虎闯入日常的奇妙同居，画风清新、氛围松弛。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "老虎来了",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1852"
+    },
+    {
+      "author": "cho",
+      "category": "治愈",
+      "description": "小猫与老狗的陪伴日常，养宠人看了会心一笑。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "我的小猫和老狗",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1231"
+    },
+    {
+      "author": "Gyobi",
+      "category": "治愈",
+      "description": "一起看星星的温柔时光，适合夜里安静阅读的治愈短篇。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "一起去看星星",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1980"
+    },
+    {
+      "author": "4TATO",
+      "category": "治愈",
+      "description": "狗狗的逃亡冒险又萌又紧张，动物视角的治愈故事。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "狗狗逃亡记",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=2870"
+    },
+    {
+      "author": "Kim YongKi",
+      "category": "推理",
+      "description": "廉价考试院里邻居个个诡异，心理悬疑压迫感拉满。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "他人即地狱",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1462"
+    },
+    {
+      "author": "Maemi / 稀世",
+      "category": "推理",
+      "description": "白天普通职员、夜里网络红人，双重身份牵出连环命案。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "假面女郎",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=649"
+    },
+    {
+      "author": "裴真秀",
+      "category": "推理",
+      "description": "为钱参加生存游戏，人性与算计在密闭空间中对决。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "金钱游戏",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1389"
+    },
+    {
+      "author": "潘志沄",
+      "category": "推理",
+      "description": "光鲜女星背后的操纵与谎言，步步为营的心理博弈。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "亲爱的X",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1461"
+    },
+    {
+      "author": "Kim YongKi",
+      "category": "推理",
+      "description": "山庄迷雾中的失踪与秘密，氛围感十足的悬疑推理。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "迷雾山庄",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1541"
+    },
+    {
+      "author": "正龙 / 金珍石",
+      "category": "推理",
+      "description": "沉睡十五年醒来的天才少年，以侧写揭开死亡真相。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "天才侧写师",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=2828"
+    },
+    {
+      "author": "李宗范",
+      "category": "推理",
+      "description": "心理学教授协助破案，冷静剖析人心与犯罪动机。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "神探佛斯特",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=359"
+    },
+    {
+      "author": "砰 / 曹恩",
+      "category": "推理",
+      "description": "侦探的谎言背后藏着什么，真相反转引人追读。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "侦探的谎言",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1507"
+    },
+    {
+      "author": "Maanchwee",
+      "category": "推理",
+      "description": "能看见气味的少女追查纵火凶手，特殊感官破案。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "看见味道的少女",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1779"
+    },
+    {
+      "author": "金坎比 / 黄英璨",
+      "category": "推理",
+      "description": "末日怪物题材的经典悬疑，人与欲望的边界被反复拷问。",
+      "platform": "comic",
+      "section": "featured",
+      "title": "家",
+      "url": "https://www.dongmanmanhua.cn/episodeList?titleNo=1256"
+    }
+  ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T14:32:04+08:00"
+  "updatedAt": "2026-12-29T14:50:33+08:00"
 }
