@@ -6705,16 +6705,6 @@
       "platform": "bilibili",
       "section": "drama",
       "category": "短剧",
-      "title": "少年歌行",
-      "url": "https://www.bilibili.com/video/BV1Zt411k74N",
-      "author": "中影年年",
-      "description": "首集《初入江湖》：寒水寺高僧圆寂，雪落山庄遇萧瑟，少年江湖热血开篇。",
-      "cover": "https://i1.hdslb.com/bfs/archive/d9766f5293cadf4506af5be4e3ae9f03b0ace5db.jpg"
-    },
-    {
-      "platform": "bilibili",
-      "section": "drama",
-      "category": "短剧",
       "title": "没法只接受想要的，你会怎么选择？",
       "url": "https://www.bilibili.com/video/BV1xv4y1d7Vm",
       "author": "往往老布",
@@ -6733,5 +6723,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T20:39:28+08:00"
+  "updatedAt": "2026-12-29T20:44:44+08:00"
 }
