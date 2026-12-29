@@ -4,7 +4,7 @@
 
 ## 格式
 
-每个平台一个 JSON 文件，放在仓库根目录：`bilibili.json`、`douyin.json`、`books.json`、`xhs.json`、`hongguo.json`、`comic.json`、`cctv.json`。以后增加平台时，先约定文件名和平台标识，再接入读取端。
+每个平台一个 JSON 文件，放在仓库根目录：`bilibili.json`、`douyin.json`、`books.json`、`youtube.json`、`tiktok.json`、`xhs.json`、`hongguo.json`、`comic.json`、`cctv.json`、`zhihu.json`、`ximalaya.json`。以后增加平台时，先约定文件名和平台标识，再接入读取端。
 
 每个文件包含四个顶层字段：`schemaVersion`（固定为 `1`）、`updatedAt`（带时区的 ISO 8601 更新时间）、`categories`（分类名数组，按展示顺序排列）、`items`（作品数组）。
 
