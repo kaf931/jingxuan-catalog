@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T14:41:24+08:00",
+  "updatedAt": "2026-12-29T15:09:11+08:00",
   "categories": [
     "科技",
     "人文",
@@ -9,5 +9,546 @@
     "历史",
     "心理"
   ],
-  "items": []
+  "items": [
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "科技",
+      "title": "五年以后AI会发展到什么程度？",
+      "url": "https://www.zhihu.com/question/1933788075533788491/answer/2069462974092285853",
+      "author": "大尾巴狼",
+      "description": "展望未来五年人工智能的走向，适合想看清技术浪潮的人。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "科技",
+      "title": "从四大发明说起（二）分清科学和技术",
+      "url": "https://zhuanlan.zhihu.com/p/85391334",
+      "author": "袁岚峰",
+      "description": "从四大发明切入辨析科学与技术，科普视角清晰易懂。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "科技",
+      "title": "从芯片到星辰大海",
+      "url": "https://zhuanlan.zhihu.com/p/40143489",
+      "author": "袁岚峰",
+      "description": "由芯片谈到航天梦想，勾勒中国科技的进阶之路。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "科技",
+      "title": "【百万播放】5G的这些应用，让美国极力阻扰中国的发展",
+      "url": "https://zhuanlan.zhihu.com/p/174814005",
+      "author": "袁岚峰",
+      "description": "用具体应用讲清5G为何重要，理解通信竞争的入门篇。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "科技",
+      "title": "自动驾驶，未完待续",
+      "url": "https://zhuanlan.zhihu.com/p/2061096118809895192",
+      "author": "Patrick",
+      "description": "梳理自动驾驶的进展与未解难题，冷静而不失期待。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "科技",
+      "title": "编程的难点在于哪里？是逻辑、数学、算法，还是模块、框架、接口的掌握？",
+      "url": "https://www.zhihu.com/question/658580621/answer/51711922668",
+      "author": "陈然",
+      "description": "编程难在把模糊需求变成方案，程序员看了会点头。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "科技",
+      "title": "为什么会有这么多人不看好新能源汽车？",
+      "url": "https://www.zhihu.com/question/304846220/answer/642217068",
+      "author": "双持旋风AK",
+      "description": "车主视角直言电动车的短板，观点鲜明供参考。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "科技",
+      "title": "有哪些令人拍案叫绝的代码/优化?",
+      "url": "https://www.zhihu.com/question/52726115/answer/1996523377054221112",
+      "author": "跑酱er",
+      "description": "缓存行、布隆过滤器等优化妙招，技术人必看。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "科技",
+      "title": "当我们发现毕生追求的知识在AI面前毫无价值时，如何重建存在的意义？",
+      "url": "https://www.zhihu.com/question/11103435299/answer/95192347662",
+      "author": "俞洋",
+      "description": "AI时代知识贬值怎么办？这篇谈好奇心与提问的价值。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "科技",
+      "title": "你最满意的10款 PC 软件是什么？",
+      "url": "https://www.zhihu.com/question/469450888/answer/1969557524953957726",
+      "author": "Xin Sui",
+      "description": "十余款免费开源PC神器清单，装机照着抄作业。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "人文",
+      "title": "如何评价鲁迅？",
+      "url": "https://www.zhihu.com/question/25072853/answer/397657493",
+      "author": "魔力奥",
+      "description": "重新认识鲁迅的犀利与温情，经典人物评价。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "人文",
+      "title": "如何评价《三体》系列小说？",
+      "url": "https://www.zhihu.com/question/21495117/answer/32334891",
+      "author": "喵仙人",
+      "description": "从科幻迷视角品评三体，聊它为何打动一代人。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "人文",
+      "title": "有哪些电影一定要趁年轻看？",
+      "url": "https://www.zhihu.com/question/25699277/answer/1082246763",
+      "author": "公子重耳",
+      "description": "趁年轻该看的电影清单，错过可能就少了滋味。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "人文",
+      "title": "这短暂的一生如何算有意义呢？",
+      "url": "https://www.zhihu.com/question/306468598/answer/2680163930",
+      "author": "莫也",
+      "description": "关于人生意义的温和回答，适合夜深时慢慢读。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "人文",
+      "title": "你觉得在当下很多年轻人都热衷于网络小说的情况下，以后还会有人读严肃文学吗？",
+      "url": "https://www.zhihu.com/question/1923293240490177269/answer/1923980843761800435",
+      "author": "克苏鲁的召唤",
+      "description": "网文盛行时严肃文学何去何从，讨论颇有见地。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "人文",
+      "title": "你觉得李白和杜甫谁更伟大？",
+      "url": "https://www.zhihu.com/question/597597685/answer/3026225241",
+      "author": "木叶623",
+      "description": "李杜之争再讨论，借名家讲诗看两位诗人的高下。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "人文",
+      "title": "如果各个地方的文学都有代表队，你会Pick 谁？谁是你心目中的 Top 1 ？",
+      "url": "https://www.zhihu.com/question/2106738853461455154/answer/2107613706586681871",
+      "author": "杨梅好了",
+      "description": "各地文学代表队大盘点，一次看遍中国文坛版图。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "人文",
+      "title": "如何评价新一届网文「十二天王」，他们的作品含金量如何？",
+      "url": "https://www.zhihu.com/question/577861458/answer/2838144858",
+      "author": "半盏清茶煮春秋",
+      "description": "拆解网文天王的写法，理解网络小说的门道。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "人文",
+      "title": "只能推荐一部电影，一辈子最值得看的电影是哪一部？",
+      "url": "https://www.zhihu.com/question/398317088/answer/1370525457",
+      "author": "常坤",
+      "description": "只推一部电影选霸王别姬，理由写得动人。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "人文",
+      "title": "如何评价王小波作品《沉默的大多数》？",
+      "url": "https://www.zhihu.com/question/20506778/answer/459368612",
+      "author": "风鹰长啸",
+      "description": "读沉默的大多数的心得，带你走近王小波。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "生活",
+      "title": "旅行的意义是什么？",
+      "url": "https://www.zhihu.com/question/20835631/answer/84461783",
+      "author": "鱼丸",
+      "description": "旅行为什么值得出发，这篇给了动人的答案。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "生活",
+      "title": "有没有哪个你坚持下来的「小习惯」，显著提升了你的生活质量？",
+      "url": "https://www.zhihu.com/question/2035320572951918430/answer/2112498924195952208",
+      "author": "海客谈瀛洲",
+      "description": "三十件长期小习惯清单，照着做生活会变好。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "生活",
+      "title": "什么是你坚持健身之后得出来的结论？",
+      "url": "https://www.zhihu.com/question/512344696/answer/2401749355",
+      "author": "实践出真知",
+      "description": "坚持健身后才懂的道理，真实不贩卖焦虑。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "生活",
+      "title": "减肥有什么冷知识？",
+      "url": "https://www.zhihu.com/question/334673162/answer/1315982902",
+      "author": "肥毛睿",
+      "description": "减肥冷知识大集合，幽默比喻让人记得住。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "生活",
+      "title": "你是怎么样一个人过独居生活的？",
+      "url": "https://www.zhihu.com/question/350934184/answer/2805911105",
+      "author": "田可乐",
+      "description": "独居与猫相伴的日子，写尽独处的自由。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "生活",
+      "title": "为什么很多人认为「做饭不是一种负担，而是一种享受」？",
+      "url": "https://www.zhihu.com/question/653431472/answer/2027369983655651074",
+      "author": "妥爸赵十三",
+      "description": "逛菜市场下厨房的快乐，做饭原来很治愈。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "生活",
+      "title": "你养宠物有多久了？从第一年到现在，体会和经验有什么不同吗？",
+      "url": "https://www.zhihu.com/question/2053082335294371140/answer/2111437516045927133",
+      "author": "猫猫城",
+      "description": "二十多年养猫变迁史，看宠物如何走进人心。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "生活",
+      "title": "有哪些值得长期坚持下去的好习惯？",
+      "url": "https://www.zhihu.com/question/301793024/answer/1178880379",
+      "author": "陈四季",
+      "description": "七年坚持的好习惯清单，平实而有力量。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "生活",
+      "title": "一个人旅行是什么体验？",
+      "url": "https://www.zhihu.com/question/27427250/answer/106487876",
+      "author": "加宁",
+      "description": "独自旅行的成长与安全提醒，出发前值得一读。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "生活",
+      "title": "你坚持过哪些细小的好习惯？",
+      "url": "https://www.zhihu.com/question/26784045/answer/2115561893033153636",
+      "author": "唐宝儿",
+      "description": "十六个细小好习惯，简单易行贵在坚持。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "职场",
+      "title": "工作后，你悟出什么职场道理？",
+      "url": "https://www.zhihu.com/question/30147821/answer/484686553",
+      "author": "贼叔",
+      "description": "工作多年悟出的职场道理，新人少走弯路。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "职场",
+      "title": "你觉得领导喜欢主动汇报的员工，还是闷头干活的员工？",
+      "url": "https://www.zhihu.com/question/1970060593915470147",
+      "author": "一笑了之",
+      "description": "汇报与闷头干活怎么选，讲清领导的真实偏好。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "职场",
+      "title": "工作能力强的人，都有哪些特点?",
+      "url": "https://www.zhihu.com/question/352545541/answer/2797728393",
+      "author": "管理者",
+      "description": "工作能力强的人的共同特点，可对照自省。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "职场",
+      "title": "中层领导在无权的情况下如何让下属信服？",
+      "url": "https://www.zhihu.com/question/618622565/answer/1951930320308925756",
+      "author": "乐说职场",
+      "description": "没实权的中层如何服众，管理者的实用一课。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "职场",
+      "title": "如何看待人民日报发文《倘若加班常态化，可能需反思》？你身边有表演式加班吗？",
+      "url": "https://www.zhihu.com/question/2116813624744461271/answer/2116916609847772410",
+      "author": "弗兰克扬",
+      "description": "表演式加班为何盛行，剖析苦劳文化的成因。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "职场",
+      "title": "你认为职场能交到真心朋友吗？",
+      "url": "https://www.zhihu.com/question/2109690175823652720/answer/2110712830626370666",
+      "author": "大约在冬季",
+      "description": "职场里有没有真朋友，几个故事说透人情。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "职场",
+      "title": "体制内工作中，什么情况下需要主动向领导汇报？",
+      "url": "https://www.zhihu.com/question/2103098769428555598/answer/2107726982649746240",
+      "author": "朝花夕拾",
+      "description": "体制内汇报的尺度拿捏，哪些事必须报。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "职场",
+      "title": "不太会说话，怎样提高说话的技巧？",
+      "url": "https://www.zhihu.com/question/20172593/answer/148269563",
+      "author": "王大脸",
+      "description": "高效沟通两步法，涨薪谈判也能用得上。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "职场",
+      "title": "应届生参加工作，什么事情越早知道越好？",
+      "url": "https://www.zhihu.com/question/407372614/answer/1452154495",
+      "author": "团子",
+      "description": "应届生越早知道越好的事，职业规划与存钱。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "职场",
+      "title": "什么情况下你会毫不犹豫地辞职？",
+      "url": "https://www.zhihu.com/question/50056807/answer/228758310",
+      "author": "清醒的迷失",
+      "description": "新华书店辞职实录，写尽打工人的无奈与决断。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "历史",
+      "title": "中国古代是否真的曾经居世界超前的位置?",
+      "url": "https://www.zhihu.com/question/37301842/answer/109200740687",
+      "author": "悟空孙",
+      "description": "古代中国是否领先世界，理性看待文明高光。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "历史",
+      "title": "姜维北伐和诸葛恪北伐导致怨声载道，而诸葛亮北伐为什么没有这样的问题反而歌功颂德？",
+      "url": "https://www.zhihu.com/question/1943198496313312859/answer/1943717770354234384",
+      "author": "鸡脚芝士",
+      "description": "同是北伐评价迥异，关键在治军与民心。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "历史",
+      "title": "盛衰岂无凭：魏晋南北兴亡论",
+      "url": "https://zhuanlan.zhihu.com/p/21436058",
+      "author": "邹霖",
+      "description": "魏晋南北朝兴亡纵论，乱世格局一文看清。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "历史",
+      "title": "如何评价历史伟人？",
+      "url": "https://www.zhihu.com/question/57114287/answer/2094431262689777447",
+      "author": "solar yy",
+      "description": "评价历史伟人的方法论，避免脸谱化看人。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "历史",
+      "title": "为什么十万国军守不住南京城？",
+      "url": "https://www.zhihu.com/question/360724276/answer/1944932854300672110",
+      "author": "麒麟",
+      "description": "南京保卫战为何失守，复盘那段沉痛历史。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "历史",
+      "title": "秦始皇的主流评价是1978年后才变成正面的吗？",
+      "url": "https://www.zhihu.com/question/1917755787046029202/answer/1918604357332611554",
+      "author": "陈冠同",
+      "description": "历代如何评价秦始皇，数据梳理颠覆印象。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "历史",
+      "title": "曹操比李世民朱元璋刘邦差哪了，为什么不能一统天下？",
+      "url": "https://www.zhihu.com/question/654604705/answer/3488675769",
+      "author": "麒麟",
+      "description": "曹操为何没能统一，与三位开国之君对比。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "历史",
+      "title": "为什么古代打仗，明明守城更省力，很多将领却选择出城野战？？",
+      "url": "https://www.zhihu.com/question/2086456885264257458/answer/2109251614259397573",
+      "author": "鸡脚芝士",
+      "description": "守城为何是下策，古代战争的真实逻辑。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "历史",
+      "title": "以段位做比，正史上的诸葛亮军事水平在哪个段位？",
+      "url": "https://www.zhihu.com/question/450813462/answer/1819318731",
+      "author": "烨北辰",
+      "description": "用段位评诸葛亮军事水平，多维度打分有趣。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "历史",
+      "title": "为什么两宋重税能维持三百年，明朝三十税一却爆发李自成式全国范围的农民战争？",
+      "url": "https://www.zhihu.com/question/2084699534572241332/answer/2085403440159770010",
+      "author": "古道荒城",
+      "description": "宋明税负与民变之谜，财政视角看王朝兴衰。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "心理",
+      "title": "李松蔚×奇葩大会：没有用的心理学",
+      "url": "https://zhuanlan.zhihu.com/p/36505488",
+      "author": "李松蔚",
+      "description": "心理学到底有什么用，李松蔚的通透解读。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "心理",
+      "title": "有哪些可以提升幸福感的心理学技巧？",
+      "url": "https://www.zhihu.com/question/363038659/answer/1039673167",
+      "author": "郭震",
+      "description": "提升幸福感的心理学技巧，科学又可操作。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "心理",
+      "title": "克服拖延症的6个方法",
+      "url": "https://zhuanlan.zhihu.com/p/45841620",
+      "author": "酷炫脑",
+      "description": "六个方法治拖延，附研究依据更可信。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "心理",
+      "title": "如何控制负面情绪？",
+      "url": "https://www.zhihu.com/question/20082759/answer/1982180386739094569",
+      "author": "鲈鱼正美",
+      "description": "负面情绪上头时怎么办，实用调节指南。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "心理",
+      "title": "如何养成习惯性自律？",
+      "url": "https://www.zhihu.com/question/37226968/answer/1094671723",
+      "author": "张三千",
+      "description": "自律靠延迟满足与拆解目标，方法接地气。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "心理",
+      "title": "一个内向不善于社交表达能力差的人在社会上是否会吃亏？",
+      "url": "https://www.zhihu.com/question/26603828/answer/1133372018",
+      "author": "叶见星",
+      "description": "内向不等于社交差，分清性格与技能。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "心理",
+      "title": "如何才能坦然地面对自己因为抑郁症而荒废的五六年时间？",
+      "url": "https://www.zhihu.com/question/38984755/answer/4604904170",
+      "author": "离阿米浪子",
+      "description": "与荒废的岁月和解，放过自己才能向前。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "心理",
+      "title": "人缺乏自信的根本原因是什么？",
+      "url": "https://www.zhihu.com/question/2067887481647805066/answer/2089086457004794864",
+      "author": "鲈鱼正美",
+      "description": "不自信源于完美执念，剖析自我信任崩塌。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "心理",
+      "title": "为什么有的人特别喜欢独处？",
+      "url": "https://www.zhihu.com/question/25415260/answer/162402304",
+      "author": "王蛋蛋",
+      "description": "喜欢独处不是孤僻，短文说尽安静的快乐。"
+    },
+    {
+      "platform": "zhihu",
+      "section": "featured",
+      "category": "心理",
+      "title": "啥样的人生才能叫幸福呢？",
+      "url": "https://www.zhihu.com/question/1949570729/answer/2094182887675401569",
+      "author": "幸运草精灵",
+      "description": "幸福是知足心安，朴素的人生感悟汇编。"
+    }
+  ]
 }

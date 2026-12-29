@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T14:41:24+08:00",
+  "updatedAt": "2026-12-29T15:08:01+08:00",
   "categories": [
     "科普",
     "数码",
@@ -9,5 +9,606 @@
     "生活",
     "影视"
   ],
-  "items": []
+  "items": [
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "The Egg - A Short Story",
+      "url": "https://www.youtube.com/watch?v=h6fcK_fRYaI",
+      "author": "Kurzgesagt – In a Nutshell",
+      "description": "安迪·威尔短篇的动画改编，八分钟讲透轮回与共情，余韵悠长。",
+      "cover": "https://i.ytimg.com/vi/h6fcK_fRYaI/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "World's Roundest Object!",
+      "url": "https://www.youtube.com/watch?v=ZMByI4s-D-Y",
+      "author": "Veritasium",
+      "description": "探访为重新定义千克而造的硅球，计量史讲得生动易懂。",
+      "cover": "https://i.ytimg.com/vi/ZMByI4s-D-Y/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "But what is a neural network? | Deep learning chapter 1",
+      "url": "https://www.youtube.com/watch?v=aircAruvnKk",
+      "author": "3Blue1Brown",
+      "description": "用动画拆解神经网络结构，理解深度学习的最佳入门。",
+      "cover": "https://i.ytimg.com/vi/aircAruvnKk/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "Do schools kill creativity? | Sir Ken Robinson | TED",
+      "url": "https://www.youtube.com/watch?v=iG9CE55wbtY",
+      "author": "TED",
+      "description": "TED经典演讲，幽默而深刻地反思教育与创造力。",
+      "cover": "https://i.ytimg.com/vi/iG9CE55wbtY/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "The Backwards Brain Bicycle - Smarter Every Day 133",
+      "url": "https://www.youtube.com/watch?v=MFzDaBzBlL0",
+      "author": "SmarterEveryDay",
+      "description": "反向自行车实验揭示知识与理解的差距，趣味十足。",
+      "cover": "https://i.ytimg.com/vi/MFzDaBzBlL0/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "Optimistic Nihilism",
+      "url": "https://www.youtube.com/watch?v=MBRqu0YOH14",
+      "author": "Kurzgesagt – In a Nutshell",
+      "description": "直面宇宙的无意义，反而活出自由，治愈系哲学短片。",
+      "cover": "https://i.ytimg.com/vi/MBRqu0YOH14/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "What Is The Speed of Dark?",
+      "url": "https://www.youtube.com/watch?v=JTvcpdfGUtQ",
+      "author": "Vsauce",
+      "description": "从影子超光速聊到无知边界，Vsauce标志性脑洞科普。",
+      "cover": "https://i.ytimg.com/vi/JTvcpdfGUtQ/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "Loneliness",
+      "url": "https://www.youtube.com/watch?v=n3Xv_g3g-mA",
+      "author": "Kurzgesagt – In a Nutshell",
+      "description": "孤独的进化成因与现代困境，温柔而有科学依据。",
+      "cover": "https://i.ytimg.com/vi/n3Xv_g3g-mA/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "The Most Misunderstood Concept in Physics",
+      "url": "https://www.youtube.com/watch?v=DxL2HoqLbyA",
+      "author": "Veritasium",
+      "description": "熵到底是什么？从热机讲到宇宙热寂，讲得透彻。",
+      "cover": "https://i.ytimg.com/vi/DxL2HoqLbyA/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "The Fermi Paradox — Where Are All The Aliens? (1/2)",
+      "url": "https://www.youtube.com/watch?v=sNhhvQGsMEc",
+      "author": "Kurzgesagt – In a Nutshell",
+      "description": "外星文明为何沉默，费米悖论的经典动画讲解。",
+      "cover": "https://i.ytimg.com/vi/sNhhvQGsMEc/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "iPhone 15 Pro Review: The Good, The Bad, & The Ugly!",
+      "url": "https://www.youtube.com/watch?v=cBpGq-vDr2Y",
+      "author": "Marques Brownlee",
+      "description": "MKBHD深度评测钛金属与USB-C的iPhone，观点犀利全面。",
+      "cover": "https://i.ytimg.com/vi/cBpGq-vDr2Y/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Be gentle with Apples new Titanium iPhone 15 Pro Max ... Yikes!",
+      "url": "https://www.youtube.com/watch?v=IS0SItAzEXg",
+      "author": "JerryRigEverything",
+      "description": "标志性耐用性测试，钛金属旗舰的强度一目了然。",
+      "cover": "https://i.ytimg.com/vi/IS0SItAzEXg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "M2 MacBook Air Review - Needs More Air",
+      "url": "https://www.youtube.com/watch?v=gqYaqBVT5vM",
+      "author": "Dave2D",
+      "description": "简洁务实的笔记本评测，散热与性能取舍讲得清楚。",
+      "cover": "https://i.ytimg.com/vi/gqYaqBVT5vM/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "We Found Apple’s Secret iPhone 14 Redesign - iPhone 14 Teardown",
+      "url": "https://www.youtube.com/watch?v=ZQErjW5uR0k",
+      "author": "iFixit",
+      "description": "拆解看内部结构与可维修性，数码爱好者必看。",
+      "cover": "https://i.ytimg.com/vi/ZQErjW5uR0k/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "iPhone 13 Pro Max vs 13 Pro / 13 / 13 Mini / 12 / 11 / SE - Battery Life DRAIN TEST",
+      "url": "https://www.youtube.com/watch?v=IQQCoJiZj8w",
+      "author": "Mrwhosetheboss",
+      "description": "多代iPhone续航同场实测，对比直观有参考价值。",
+      "cover": "https://i.ytimg.com/vi/IQQCoJiZj8w/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Introducing iPhone 15 Pro | Apple",
+      "url": "https://www.youtube.com/watch?v=xqyUdNxWazA",
+      "author": "Apple",
+      "description": "苹果官方介绍片，影像质感与产品叙事的标杆。",
+      "cover": "https://i.ytimg.com/vi/xqyUdNxWazA/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Smartphone Awards 2023!",
+      "url": "https://www.youtube.com/watch?v=JkRXhe3KaPE",
+      "author": "Marques Brownlee",
+      "description": "年度手机大奖盘点，选机思路值得借鉴。",
+      "cover": "https://i.ytimg.com/vi/JkRXhe3KaPE/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How to build a PC, the last guide you'll ever need!",
+      "url": "https://www.youtube.com/watch?v=BL4DCEp7blY",
+      "author": "Linus Tech Tips",
+      "description": "从选件到装机的完整指南，新手装机照着做即可。",
+      "cover": "https://i.ytimg.com/vi/BL4DCEp7blY/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Meet Google Pixel 8 and Pixel 8 Pro",
+      "url": "https://www.youtube.com/watch?v=otomCbnwsv0",
+      "author": "Made by Google",
+      "description": "谷歌官方介绍Pixel 8系列与AI功能，简洁清晰。",
+      "cover": "https://i.ytimg.com/vi/otomCbnwsv0/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "iPhone 15 Pro & Pro Max: light, camera, action button (and USB-C)",
+      "url": "https://www.youtube.com/watch?v=_ZajW9gBzVQ",
+      "author": "The Verge",
+      "description": "媒体视角的全面评测，相机与细节体验到位。",
+      "cover": "https://i.ytimg.com/vi/_ZajW9gBzVQ/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "Luis Fonsi - Despacito ft. Daddy Yankee",
+      "url": "https://www.youtube.com/watch?v=kJQP7kiw5Fk",
+      "author": "Luis Fonsi",
+      "description": "席卷全球的拉丁神曲官方MV，节奏一响就想跟着摇摆。",
+      "cover": "https://i.ytimg.com/vi/kJQP7kiw5Fk/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "Ed Sheeran - Shape of You (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=JGwWNGJdvx8",
+      "author": "Ed Sheeran",
+      "description": "黄老板现象级单曲，拳击馆里的浪漫故事别具一格。",
+      "cover": "https://i.ytimg.com/vi/JGwWNGJdvx8/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "PSY - GANGNAM STYLE(강남스타일) M/V",
+      "url": "https://www.youtube.com/watch?v=9bZkp7q19f0",
+      "author": "officialpsy",
+      "description": "首支破十亿播放的MV，骑马舞至今仍是文化符号。",
+      "cover": "https://i.ytimg.com/vi/9bZkp7q19f0/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "Wiz Khalifa - See You Again ft. Charlie Puth [Official Video] Furious 7 Soundtrack",
+      "url": "https://www.youtube.com/watch?v=RgKAFK5djSk",
+      "author": "Wiz Khalifa",
+      "description": "致敬保罗·沃克的催泪之作，旋律响起满是回忆。",
+      "cover": "https://i.ytimg.com/vi/RgKAFK5djSk/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "Alan Walker - Faded",
+      "url": "https://www.youtube.com/watch?v=60ItHLz5WEA",
+      "author": "Alan Walker",
+      "description": "电音启蒙神曲，空灵人声与废墟画面相得益彰。",
+      "cover": "https://i.ytimg.com/vi/60ItHLz5WEA/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "Mark Ronson - Uptown Funk (Official Video) ft. Bruno Mars",
+      "url": "https://www.youtube.com/watch?v=OPf0YbXqDm0",
+      "author": "MarkRonsonVEVO",
+      "description": "复古放克的极致演绎，火星哥的舞台魅力拉满。",
+      "cover": "https://i.ytimg.com/vi/OPf0YbXqDm0/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "BTS (방탄소년단) 'Dynamite' Official MV",
+      "url": "https://www.youtube.com/watch?v=gdZLi9oWNZg",
+      "author": "HYBE LABELS",
+      "description": "明快复古的迪斯科风，BTS首支全英文单曲MV。",
+      "cover": "https://i.ytimg.com/vi/gdZLi9oWNZg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "Taylor Swift - Shake It Off",
+      "url": "https://www.youtube.com/watch?v=nfWlot6h_JM",
+      "author": "Taylor Swift",
+      "description": "霉霉转型期的标志作品，甩掉烦恼的快乐宣言。",
+      "cover": "https://i.ytimg.com/vi/nfWlot6h_JM/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "Billie Eilish - bad guy",
+      "url": "https://www.youtube.com/watch?v=DyDfgMOUjCI",
+      "author": "BillieEilishVEVO",
+      "description": "低音与怪诞视觉的完美结合，碧梨成名作MV。",
+      "cover": "https://i.ytimg.com/vi/DyDfgMOUjCI/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "周杰倫 Jay Chou (特別演出: 派偉俊)【告白氣球 Love Confession】Official MV",
+      "url": "https://www.youtube.com/watch?v=bu7nU9Mhpyo",
+      "author": "周杰倫 Jay Chou",
+      "description": "塞纳河畔的浪漫告白，华语MV播放量标杆之作。",
+      "cover": "https://i.ytimg.com/vi/bu7nU9Mhpyo/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Grand Theft Auto VI Trailer 1",
+      "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+      "author": "Rockstar Games",
+      "description": "万众期待的GTA6首支预告，罪恶都市的霓虹与狂欢扑面而来。",
+      "cover": "https://i.ytimg.com/vi/QdBZY2fkU-0/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "The Legend of Zelda: Breath of the Wild - Nintendo Switch Presentation 2017 Trailer",
+      "url": "https://www.youtube.com/watch?v=zw47_q9wbBE",
+      "author": "Nintendo of America",
+      "description": "旷野之息经典预告，海拉鲁的辽阔与自由令人心驰神往。",
+      "cover": "https://i.ytimg.com/vi/zw47_q9wbBE/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "ELDEN RING – Rise, Tarnished | Official Launch Trailer",
+      "url": "https://www.youtube.com/watch?v=UhD0_MM4fnU",
+      "author": "Bandai Namco Entertainment America",
+      "description": "褪色者啊，踏上交界地，艾尔登法环的史诗就此展开。",
+      "cover": "https://i.ytimg.com/vi/UhD0_MM4fnU/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Official Minecraft Trailer",
+      "url": "https://www.youtube.com/watch?v=MmB9b5njVbA",
+      "author": "Minecraft",
+      "description": "方块世界的原点预告，创造与冒险的无限可能。",
+      "cover": "https://i.ytimg.com/vi/MmB9b5njVbA/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Cyberpunk 2077 — Official E3 2018 Trailer",
+      "url": "https://www.youtube.com/watch?v=8X2kIfS6fb8",
+      "author": "Cyberpunk 2077",
+      "description": "夜之城的霓虹与危险，这支预告点燃了全球玩家的期待。",
+      "cover": "https://i.ytimg.com/vi/8X2kIfS6fb8/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "God of War Ragnarök - State of Play Sep 2022 Story Trailer | PS5 & PS4 Games",
+      "url": "https://www.youtube.com/watch?v=hfJ4Km46A-0",
+      "author": "PlayStation",
+      "description": "奎托斯与阿特柔斯直面诸神黄昏，父子情与命运交织。",
+      "cover": "https://i.ytimg.com/vi/hfJ4Km46A-0/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Halo Infinite | Campaign Launch Trailer",
+      "url": "https://www.youtube.com/watch?v=PyMlV5_HRWk",
+      "author": "Halo",
+      "description": "士官长重返战场，光环系列最开阔的一次冒险。",
+      "cover": "https://i.ytimg.com/vi/PyMlV5_HRWk/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Version 1.0 Gameplay Trailer｜Genshin Impact",
+      "url": "https://www.youtube.com/watch?v=SY3XGzDousM",
+      "author": "Genshin Impact",
+      "description": "提瓦特大陆的起点，元素反应与开放世界探索的开端。",
+      "cover": "https://i.ytimg.com/vi/SY3XGzDousM/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Black Myth: Wukong - Final Trailer | Launching August 20, 2024",
+      "url": "https://www.youtube.com/watch?v=bzyMLoSwYvk",
+      "author": "Black Myth",
+      "description": "国产3A的里程碑，天命人重走西游路的最终预告。",
+      "cover": "https://i.ytimg.com/vi/bzyMLoSwYvk/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Elden Ring Review",
+      "url": "https://www.youtube.com/watch?v=0uav6zQKiMQ",
+      "author": "IGN",
+      "description": "IGN满分评测，87小时交界地之旅为何令人难忘。",
+      "cover": "https://i.ytimg.com/vi/0uav6zQKiMQ/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Happiness-filled family dinner, fortune-and-wellness-filled year ahead - New Year Dinner",
+      "url": "https://www.youtube.com/watch?v=6SQ2cDgaQeU",
+      "author": "李子柒 Liziqi",
+      "description": "李子柒的年夜饭，十道菜十份祝福，田园烟火气拉满。",
+      "cover": "https://i.ytimg.com/vi/6SQ2cDgaQeU/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Primitive Technology: Tiled Roof Hut",
+      "url": "https://www.youtube.com/watch?v=P73REgj-3UE",
+      "author": "Primitive Technology",
+      "description": "全程不用现代工具，徒手在丛林里盖出一座瓦顶小屋。",
+      "cover": "https://i.ytimg.com/vi/P73REgj-3UE/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "How To Make 6 Hot Chocolate Recipes From Around The World",
+      "url": "https://www.youtube.com/watch?v=3j17Uf19E_c",
+      "author": "Tasty",
+      "description": "环游世界找热巧克力，冬日治愈系饮品合集。",
+      "cover": "https://i.ytimg.com/vi/3j17Uf19E_c/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Thai Street Food - Sold Out in 2 Hours!! 🇹🇭 Best Food in Old Bangkok - Talad Noi!",
+      "url": "https://www.youtube.com/watch?v=75A04uF0klo",
+      "author": "Mark Wiens",
+      "description": "曼谷老城街头美食巡礼，蟹肉炒饭和蚝煎看得人直流口水。",
+      "cover": "https://i.ytimg.com/vi/75A04uF0klo/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Making The Burger King Whopper Meal At Home | But Better",
+      "url": "https://www.youtube.com/watch?v=mMxSTs7Of9o",
+      "author": "Joshua Weissman",
+      "description": "在家复刻皇堡套餐并全面升级，快餐也能精致起来。",
+      "cover": "https://i.ytimg.com/vi/mMxSTs7Of9o/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "How To... cook steak, with Jamie Oliver's mate Pete",
+      "url": "https://www.youtube.com/watch?v=h5gcJjOSDv4",
+      "author": "Jamie Oliver",
+      "description": "四分钟学会煎一块完美牛排，家常西餐入门必看。",
+      "cover": "https://i.ytimg.com/vi/h5gcJjOSDv4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Earth 101 | National Geographic",
+      "url": "https://www.youtube.com/watch?v=HCDVN7DCzYE",
+      "author": "National Geographic",
+      "description": "国家地理带你三分钟认识我们唯一的家园地球。",
+      "cover": "https://i.ytimg.com/vi/HCDVN7DCzYE/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Binging with Babish: The Liz Lemon from 30 Rock",
+      "url": "https://www.youtube.com/watch?v=XBUq8q1Vwls",
+      "author": "Binging with Babish",
+      "description": "复刻美剧里的传奇三明治，薯片当配料的创意吃法。",
+      "cover": "https://i.ytimg.com/vi/XBUq8q1Vwls/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "DIY GIANT EOS LIP BALM CAKE How To Cook That Ann Reardon diy EOS",
+      "url": "https://www.youtube.com/watch?v=PPpVcjMXZvg",
+      "author": "How To Cook That",
+      "description": "把润唇膏做成巨型草莓蛋糕，烘焙创意天花板。",
+      "cover": "https://i.ytimg.com/vi/PPpVcjMXZvg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "How To Master 5 Basic Cooking Skills | Gordon Ramsay",
+      "url": "https://www.youtube.com/watch?v=ZJy1ajvMU1k",
+      "author": "Gordon Ramsay",
+      "description": "戈登·拉姆齐亲授五项厨房基本功，新手必修课。",
+      "cover": "https://i.ytimg.com/vi/ZJy1ajvMU1k/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Marvel Studios' Avengers: Endgame - Official Trailer",
+      "url": "https://www.youtube.com/watch?v=TcMBFSGVi1c",
+      "author": "Marvel Entertainment",
+      "description": "不惜一切代价，漫威十年布局的终局之战预告。",
+      "cover": "https://i.ytimg.com/vi/TcMBFSGVi1c/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Dune | Official Main Trailer",
+      "url": "https://www.youtube.com/watch?v=8g18jFHCLXk",
+      "author": "Warner Bros.",
+      "description": "维伦纽瓦的沙丘史诗，厄拉科斯的黄沙与命运。",
+      "cover": "https://i.ytimg.com/vi/8g18jFHCLXk/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Oppenheimer | New Trailer",
+      "url": "https://www.youtube.com/watch?v=uYPbbksJxIg",
+      "author": "Universal Pictures",
+      "description": "诺兰笔下的原子弹之父，毁灭与救赎的悖论。",
+      "cover": "https://i.ytimg.com/vi/uYPbbksJxIg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "SPIDER-MAN: ACROSS THE SPIDER-VERSE - Official Trailer (HD)",
+      "url": "https://www.youtube.com/watch?v=cqGjhVJWtEg",
+      "author": "Sony Pictures Entertainment",
+      "description": "迈尔斯穿越多元宇宙，动画美学的又一次革新。",
+      "cover": "https://i.ytimg.com/vi/cqGjhVJWtEg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Inside Out 2 | Official Trailer",
+      "url": "https://www.youtube.com/watch?v=LEjhY15eCx0",
+      "author": "Pixar",
+      "description": "青春期新情绪登场，焦虑来了，乐乐还能稳住吗？",
+      "cover": "https://i.ytimg.com/vi/LEjhY15eCx0/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Frozen 2 Official Trailer",
+      "url": "https://www.youtube.com/watch?v=Zi4LMpSDccc",
+      "author": "Walt Disney Animation Studios",
+      "description": "艾莎追寻魔力起源，姐妹俩深入魔法森林。",
+      "cover": "https://i.ytimg.com/vi/Zi4LMpSDccc/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "JOKER - Final Trailer - Now Playing In Theaters",
+      "url": "https://www.youtube.com/watch?v=zAGVQLHvwOY",
+      "author": "Warner Bros.",
+      "description": "亚瑟·弗莱克的坠落，一个小丑的诞生。",
+      "cover": "https://i.ytimg.com/vi/zAGVQLHvwOY/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Top Gun: Maverick - Official Trailer (2022) - Paramount Pictures",
+      "url": "https://www.youtube.com/watch?v=qSqVVswa420",
+      "author": "Paramount Pictures",
+      "description": "独行侠重返蓝天，实拍飞行场面燃到极致。",
+      "cover": "https://i.ytimg.com/vi/qSqVVswa420/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Stranger Things 4 | Official Trailer | Netflix",
+      "url": "https://www.youtube.com/watch?v=yQEondeGvKo",
+      "author": "Stranger Things",
+      "description": "颠倒世界的威胁再临，霍金斯小队迎战维克那。",
+      "cover": "https://i.ytimg.com/vi/yQEondeGvKo/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Star Wars: The Force Awakens Trailer (Official)",
+      "url": "https://www.youtube.com/watch?v=sGbxmsDFVnE",
+      "author": "Star Wars",
+      "description": "原力觉醒，星战新三部曲的开启之作预告。",
+      "cover": "https://i.ytimg.com/vi/sGbxmsDFVnE/hqdefault.jpg"
+    }
+  ]
 }
