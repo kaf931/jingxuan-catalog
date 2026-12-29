@@ -9,7 +9,728 @@
     "计算机",
     "经济管理"
   ],
-  "items": [],
+  "items": [
+    {
+      "author": "余华",
+      "category": "文学",
+      "description": "福贵一生的苦难与韧性，余华最具代表性的作品，读完更懂活着本身。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "活着",
+      "url": "https://weread.qq.com/web/bookDetail/33332bf05cbba0333b1efb4"
+    },
+    {
+      "author": "路遥",
+      "category": "文学",
+      "description": "茅盾文学奖皇冠明珠，孙少安、孙少平兄弟在时代洪流中的奋斗史诗。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "平凡的世界",
+      "url": "https://weread.qq.com/web/bookDetail/18832880717cf0511881c78"
+    },
+    {
+      "author": "加西亚·马尔克斯",
+      "category": "文学",
+      "description": "布恩迪亚家族七代人的传奇，魔幻现实主义巅峰，一生必读一次。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "百年孤独",
+      "url": "https://weread.qq.com/web/bookDetail/8bc329705e46708bcb0c164"
+    },
+    {
+      "author": "钱锺书",
+      "category": "文学",
+      "description": "新儒林外史，方鸿渐的婚姻与人生困局，机锋处处、笑中带刺。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "围城",
+      "url": "https://weread.qq.com/web/bookDetail/54c32520715e229954c8b8a"
+    },
+    {
+      "author": "曹雪芹",
+      "category": "文学",
+      "description": "中国古典小说巅峰，贾府兴衰与宝黛爱情，千红一哭、万艳同悲。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "红楼梦",
+      "url": "https://weread.qq.com/web/bookDetail/75032be054d4be750f9f834"
+    },
+    {
+      "author": "陈忠实",
+      "category": "文学",
+      "description": "茅盾文学奖作品，渭河平原五十年变迁，一部民族的秘史。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "白鹿原",
+      "url": "https://weread.qq.com/web/bookDetail/47532ac05c659b47554a825"
+    },
+    {
+      "author": "杨绛",
+      "category": "文学",
+      "description": "杨绛记述一家三口六十三年的风风雨雨，平淡文字里最深的牵挂。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "我们仨",
+      "url": "https://weread.qq.com/web/bookDetail/fb232f205d1a02fb2f5ae3b"
+    },
+    {
+      "author": "史铁生",
+      "category": "文学",
+      "description": "在地坛的四季里与命运和解，关于生死、母爱与活着的散文经典。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "我与地坛",
+      "url": "https://weread.qq.com/web/bookDetail/43f327705a48fc43feb9160"
+    },
+    {
+      "author": "三毛",
+      "category": "文学",
+      "description": "三毛与荷西在撒哈拉的日常，浪漫洒脱，自由灵魂的远方之书。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "撒哈拉的故事",
+      "url": "https://weread.qq.com/web/bookDetail/b0532da071551cbdb054019"
+    },
+    {
+      "author": "老舍",
+      "category": "文学",
+      "description": "人力车夫祥子三起三落，老舍笔下旧北京小人物的命运悲歌。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "骆驼祥子",
+      "url": "https://weread.qq.com/web/bookDetail/fba32490715d9707fba21d1"
+    },
+    {
+      "author": "刘慈欣",
+      "category": "小说",
+      "description": "雨果奖获奖作，黑暗森林法则震撼人心，中国科幻走向世界的名片。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "三体全集（全三册）",
+      "url": "https://weread.qq.com/web/bookDetail/ce032b305a9bc1ce0b0dd2a"
+    },
+    {
+      "author": "东野圭吾",
+      "category": "小说",
+      "description": "桐原亮司与雪穗十九年的共生之恶，东野圭吾无冕之王。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "白夜行",
+      "url": "https://weread.qq.com/web/bookDetail/65032c105382db65050e7aa"
+    },
+    {
+      "author": "卡勒德·胡赛尼",
+      "category": "小说",
+      "description": "为你，千千万万遍。关于背叛与救赎，读完久久不能平静。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "追风筝的人",
+      "url": "https://weread.qq.com/web/bookDetail/0d332e805856230d3bebc23"
+    },
+    {
+      "author": "哈珀·李",
+      "category": "小说",
+      "description": "阿迪克斯的正义与勇气，关于偏见、良知与成长的永恒经典。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "杀死一只知更鸟",
+      "url": "https://weread.qq.com/web/bookDetail/57e324b05d047c57ebe463e"
+    },
+    {
+      "author": "大仲马",
+      "category": "小说",
+      "description": "唐泰斯十四年牢狱后的复仇大戏，通俗小说的扛鼎之作。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "基督山伯爵",
+      "url": "https://weread.qq.com/web/bookDetail/98d327d05d047398d8a6b97"
+    },
+    {
+      "author": "东野圭吾",
+      "category": "小说",
+      "description": "凶手早早落网，动机却深不见底，人性之恶令人脊背发凉。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "恶意",
+      "url": "https://weread.qq.com/web/bookDetail/a9c32ae05ccd76a9c5d333c"
+    },
+    {
+      "author": "紫金陈",
+      "category": "小说",
+      "description": "《沉默的真相》原著，检察官江阳以命换真相，沉重而有力。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "长夜难明",
+      "url": "https://weread.qq.com/web/bookDetail/daf326f05deb6edaf1f4c42"
+    },
+    {
+      "author": "烽火戏诸侯",
+      "category": "小说",
+      "description": "北凉世子徐凤年的江湖与庙堂，烽火戏诸侯的奇幻武侠世界。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "雪中悍刀行",
+      "url": "https://weread.qq.com/web/bookDetail/45e32e105cbbdd45e162ff9"
+    },
+    {
+      "author": "都梁",
+      "category": "小说",
+      "description": "李云龙的亮剑精神，血与火中走出的职业军人传奇。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "亮剑",
+      "url": "https://weread.qq.com/web/bookDetail/ba632bb0716754d8ba65b18"
+    },
+    {
+      "author": "江南",
+      "category": "小说",
+      "description": "路明非与卡塞尔学院的屠龙之旅，东方的哈利·波特。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "龙族（1-4合集）",
+      "url": "https://weread.qq.com/web/bookDetail/05e329405e3dd605ee04cec"
+    },
+    {
+      "author": "当年明月",
+      "category": "历史",
+      "description": "以小说笔法讲透明朝三百年，人物鲜活、幽默好读，历史入门首选。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "明朝那些事儿全集（增补版·共九册）",
+      "url": "https://weread.qq.com/web/bookDetail/f1e328e072710bfaf1e87e9"
+    },
+    {
+      "author": "黄仁宇",
+      "category": "历史",
+      "description": "从平淡的1587年切入，以大历史观看明代社会症结，经典之作。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "万历十五年",
+      "url": "https://weread.qq.com/web/bookDetail/091322d05cd5230913042e3"
+    },
+    {
+      "author": "钱穆",
+      "category": "历史",
+      "description": "汉唐宋明清五代制度得失提要，篇幅不长而见识极深，理解中国政治的钥匙。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "中国历代政治得失(汉英对照)(博雅双语名家名作)",
+      "url": "https://weread.qq.com/web/bookDetail/90932f60813ab6b57g010132"
+    },
+    {
+      "author": "孔飞力",
+      "category": "历史",
+      "description": "1768年妖术恐慌席卷半个中国，盛世背后的政治与社会肌理尽显。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "叫魂",
+      "url": "https://weread.qq.com/web/bookDetail/675326e0813ab6ffcg019c10"
+    },
+    {
+      "author": "司马迁",
+      "category": "历史",
+      "description": "纪传体通史之首，三全本全注全译，读原典无障碍。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "史记（全十册）",
+      "url": "https://weread.qq.com/web/bookDetail/8ff327b0811e7ddc5g0182fb"
+    },
+    {
+      "author": "吴思",
+      "category": "历史",
+      "description": "揭示正式规则之下真正支配官场运行的不成文规矩，振聋发聩。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "潜规则：中国历史中的真实游戏",
+      "url": "https://weread.qq.com/web/bookDetail/03b32a705c668803be75fde"
+    },
+    {
+      "author": "张大可",
+      "category": "历史",
+      "description": "司马光编年通史全本新注，1362年兴衰得失，中等文化程度可读。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "资治通鉴全本新注",
+      "url": "https://weread.qq.com/web/bookDetail/df932510811e7ed78g0161a0"
+    },
+    {
+      "author": "蒋廷黻",
+      "category": "历史",
+      "description": "近代史研究开山之作，以近代化为线索，简明深刻、好读耐读。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "中国近代史：1840-1937",
+      "url": "https://weread.qq.com/web/bookDetail/f24329105caaccf240fb4c1"
+    },
+    {
+      "author": "张玮",
+      "category": "历史",
+      "description": "用有温度的故事讲历史人物与事件，轻松读懂大时代里的小人物。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "历史的温度",
+      "url": "https://weread.qq.com/web/bookDetail/4ea32b207195f9074ea6153"
+    },
+    {
+      "author": "二混子",
+      "category": "历史",
+      "description": "手绘漫画加段子讲五千年，一口气理清中国历史大脉络。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "半小时漫画中国史",
+      "url": "https://weread.qq.com/web/bookDetail/a42322705d0f55a42863810"
+    },
+    {
+      "author": "林语堂",
+      "category": "传记",
+      "description": "林语堂笔下的乐天派苏轼，仕途坎坷而不改旷达，人格魅力拉满。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "苏东坡传（图文典藏版）",
+      "url": "https://weread.qq.com/web/bookDetail/a06323b05e2588a0663d9f2"
+    },
+    {
+      "author": "沃尔特·艾萨克森",
+      "category": "传记",
+      "description": "乔布斯唯一授权传记，40多次访谈写就，创新与偏执的一生。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "史蒂夫·乔布斯传",
+      "url": "https://weread.qq.com/web/bookDetail/df0324e0811e31fe9g0131ac"
+    },
+    {
+      "author": "张宏杰",
+      "category": "传记",
+      "description": "资质平平者靠自省与笨功夫逆袭，普通人最值得读的成长传记。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "曾国藩传",
+      "url": "https://weread.qq.com/web/bookDetail/66032040716ac50b660b6c7"
+    },
+    {
+      "author": "沃尔特·艾萨克森",
+      "category": "传记",
+      "description": "文稿公开后首部爱因斯坦传记，可读性最强的科学家传记之一。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "爱因斯坦传（全2册）",
+      "url": "https://weread.qq.com/web/bookDetail/863320b0811e5073dg0127b9"
+    },
+    {
+      "author": "傅高义",
+      "category": "传记",
+      "description": "哈佛教授十年心血，全景式呈现邓小平一生与改革开放之路。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "邓小平时代",
+      "url": "https://weread.qq.com/web/bookDetail/00f325d05a490000f72bda9"
+    },
+    {
+      "author": "沃尔特·艾萨克森",
+      "category": "传记",
+      "description": "两年贴身跟访，胜利与乱局并存的马斯克内幕全记录。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "埃隆·马斯克传",
+      "url": "https://weread.qq.com/web/bookDetail/d2e325c0813ab8234g019ba2"
+    },
+    {
+      "author": "米歇尔·奥巴马",
+      "category": "传记",
+      "description": "从芝加哥南城到白宫八年，米歇尔坦率讲述成为自己的过程。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "成为",
+      "url": "https://weread.qq.com/web/bookDetail/e4332de0811e31531g0173b8"
+    },
+    {
+      "author": "度阴山",
+      "category": "传记",
+      "description": "龙场悟道到平定宁王，以王阳明传奇一生讲透知行合一。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "知行合一王阳明大全集（套装共3册）（全面解读知行合一理念的经典全集）",
+      "url": "https://weread.qq.com/web/bookDetail/a6f32940811e353b4g01222d"
+    },
+    {
+      "author": "凯·伯德、马丁·J.舍温",
+      "category": "传记",
+      "description": "普利策奖获奖传记，诺兰电影原著，原子弹之父的胜与悲。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "奥本海默传",
+      "url": "https://weread.qq.com/web/bookDetail/e1232d40813ab81a5g011c9a"
+    },
+    {
+      "author": "艾丽斯·施罗德",
+      "category": "传记",
+      "description": "巴菲特唯一授权官方传记下册，股神走下神坛的真实人生。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "滚雪球：巴菲特和他的财富人生（下）",
+      "url": "https://weread.qq.com/web/bookDetail/526322905ddb7852693279c"
+    },
+    {
+      "author": "岸见一郎、古贺史健",
+      "category": "心理",
+      "description": "以青年与哲人的对话讲阿德勒心理学，课题分离与被讨厌的勇气，治愈内耗。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "被讨厌的勇气：“自我启发之父”阿德勒的哲学课",
+      "url": "https://weread.qq.com/web/bookDetail/8b9329607186dc198b9bdab"
+    },
+    {
+      "author": "丹尼尔·卡尼曼",
+      "category": "心理",
+      "description": "诺奖得主拆解系统1与系统2，看清直觉偏差，做出更理性的判断与决策。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "思考，快与慢（第二版）",
+      "url": "https://weread.qq.com/web/bookDetail/97132350813ab9e65g0129cb"
+    },
+    {
+      "author": "罗伯特·西奥迪尼",
+      "category": "心理",
+      "description": "社会心理学经典，揭示互惠、稀缺等七大说服原理，识破套路也学会影响。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "影响力（全新升级版）",
+      "url": "https://weread.qq.com/web/bookDetail/9ad32d40727950039add092"
+    },
+    {
+      "author": "古斯塔夫·勒庞",
+      "category": "心理",
+      "description": "群体心理学开山之作，解析个人进入群体后为何冲动、轻信、易被操控。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "乌合之众：大众思维研究（2023版）",
+      "url": "https://weread.qq.com/web/bookDetail/94632c40813ab867fg019fec"
+    },
+    {
+      "author": "罗伯特·戴博德",
+      "category": "心理",
+      "description": "借蛤蟆十次心理咨询，温柔普及心理疗愈，适合第一次走近心理学的人。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "蛤蟆先生去看心理医生",
+      "url": "https://weread.qq.com/web/bookDetail/66832530721e777066806c9"
+    },
+    {
+      "author": "马歇尔·卢森堡",
+      "category": "心理",
+      "description": "用观察、感受、需要、请求代替指责评价，让沟通既真诚又不伤人。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "非暴力沟通（修订版）",
+      "url": "https://weread.qq.com/web/bookDetail/b7d32470813ab7e0eg015e3f"
+    },
+    {
+      "author": "阿尔弗雷德·阿德勒",
+      "category": "心理",
+      "description": "阿德勒代表作：自卑人人都有，关键是把它变成超越自我、追求意义的动力。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "自卑与超越",
+      "url": "https://weread.qq.com/web/bookDetail/d55329905cafd6d5525c389"
+    },
+    {
+      "author": "理查德•格里格",
+      "category": "心理",
+      "description": "心理学导论典范教材，体系完整又贴近生活，想系统入门选这一本。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "心理学与生活（第20版，中文版）",
+      "url": "https://weread.qq.com/web/bookDetail/ff432e10813ab90f5g016324"
+    },
+    {
+      "author": "西格蒙德·弗洛伊德",
+      "category": "心理",
+      "description": "精神分析奠基之作，从梦境走进潜意识，理解现代心理学绕不开的经典。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "梦的解析",
+      "url": "https://weread.qq.com/web/bookDetail/c8131b053cea0167d6025ba"
+    },
+    {
+      "author": "范德考克",
+      "category": "心理",
+      "description": "创伤疗愈权威之作，说明身体如何记录创伤，以及大脑与身体如何共同康复。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "身体从未忘记：心理创伤疗愈中的大脑、心智和身体",
+      "url": "https://weread.qq.com/web/bookDetail/54432bd05c839c54462def6"
+    },
+    {
+      "author": "尤瓦尔·赫拉利",
+      "category": "科普",
+      "description": "从认知、农业到科学革命，重新讲述智人如何从普通动物走到食物链顶端。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "人类简史：从动物到上帝",
+      "url": "https://weread.qq.com/web/bookDetail/62232b3059b398622aae683"
+    },
+    {
+      "author": "史蒂芬·霍金",
+      "category": "科普",
+      "description": "霍金带你走近相对论与量子论，在弯曲时空中思考宇宙的起源与命运。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "果壳中的宇宙",
+      "url": "https://weread.qq.com/web/bookDetail/8cd32bd05b90748cdef0f4e"
+    },
+    {
+      "author": "理查德·道金斯",
+      "category": "科普",
+      "description": "从基因视角重看进化与利他，觅母概念更把进化论延伸到文化层面。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "自私的基因（40周年增订版）",
+      "url": "https://weread.qq.com/web/bookDetail/fb732f6071691b6efb7de4b"
+    },
+    {
+      "author": "贾雷德·戴蒙德",
+      "category": "科普",
+      "description": "跨生物、地理与历史，追问文明为何在不同大陆走出截然不同的道路。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "枪炮、病菌与钢铁",
+      "url": "https://weread.qq.com/web/bookDetail/843329f0728c8ee08434fb1"
+    },
+    {
+      "author": "乔治·伽莫夫",
+      "category": "科普",
+      "description": "科普入门经典，从数学漫谈到相对论与微观世界，鼓舞几代人走上科学路。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "从一到无穷大",
+      "url": "https://weread.qq.com/web/bookDetail/7903259071c6f0ff790e8a8"
+    },
+    {
+      "author": "理查德·费曼",
+      "category": "科普",
+      "description": "物理学家费曼的趣事自传，好奇心、坦率与创造力，读来笑声不断。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "别逗了，费曼先生",
+      "url": "https://weread.qq.com/web/bookDetail/cd732d70718db043cd73bb3"
+    },
+    {
+      "author": "吴军",
+      "category": "科普",
+      "description": "把马尔可夫链、余弦函数讲进搜索与语言处理，看见数学如何解决工程问题。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "数学之美",
+      "url": "https://weread.qq.com/web/bookDetail/37932430811e34042g0141d1"
+    },
+    {
+      "author": "马修·沃克",
+      "category": "科普",
+      "description": "神经科学家总结睡眠研究：睡不好伤记忆、情绪与健康，附实用助眠建议。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "我们为什么要睡觉？",
+      "url": "https://weread.qq.com/web/bookDetail/121323f0729ac578121ce6f"
+    },
+    {
+      "author": "法布尔",
+      "category": "科普",
+      "description": "以优美文字观察螳螂、蜜蜂与萤火虫，在小小昆虫身上看见生命的秩序。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "昆虫记",
+      "url": "https://weread.qq.com/web/bookDetail/0c032e40811e756ebg01663b"
+    },
+    {
+      "author": "查尔斯·达尔文",
+      "category": "科普",
+      "description": "进化论奠基巨著，以自然选择解释物种演化，改变了人类看待生命的方式。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "物种起源",
+      "url": "https://weread.qq.com/web/bookDetail/bb0328707172609fbb02cff"
+    },
+    {
+      "author": "罗伯特·C.马丁",
+      "category": "计算机",
+      "description": "整洁代码的经典手册，从命名到重构，帮你写出可维护的代码。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "代码整洁之道(异步图书出品)",
+      "url": "https://weread.qq.com/web/bookDetail/f5e32ee0811e36886g01018d"
+    },
+    {
+      "author": "马丁·福勒",
+      "category": "计算机",
+      "description": "重构领域奠基之作，70多个手法小步改善既有代码设计。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "重构 改善既有代码的设计 Java语言版(异步图书出品)",
+      "url": "https://weread.qq.com/web/bookDetail/cf332ac0811e38822g014c75"
+    },
+    {
+      "author": "程杰",
+      "category": "计算机",
+      "description": "用趣味对话讲透23个设计模式，初学者友好的经典入门书。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "大话设计模式",
+      "url": "https://weread.qq.com/web/bookDetail/5d932bf0727da1885d91283"
+    },
+    {
+      "author": "Bruce Eckel",
+      "category": "计算机",
+      "description": "Java经典教材，深入面向对象思想与语言高级特性。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "Java编程思想（第4版）",
+      "url": "https://weread.qq.com/web/bookDetail/318323f0811e1a33cg019467"
+    },
+    {
+      "author": "David Thomas、Andrew Hunt",
+      "category": "计算机",
+      "description": "务实编程哲学经典，跨语言的软件开发最佳实践与避坑指南。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "程序员修炼之道：通向务实的最高境界（第2版）",
+      "url": "https://weread.qq.com/web/bookDetail/2cf32ec0811e3ac71g017571"
+    },
+    {
+      "author": "吴军",
+      "category": "计算机",
+      "description": "科技企业兴衰史与产业浪潮规律，IT人必读的商业科技经典。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "浪潮之巅（第2版）（精装）",
+      "url": "https://weread.qq.com/web/bookDetail/d3c32d20811e1a308g0123fe"
+    },
+    {
+      "author": "埃里克·马瑟斯",
+      "category": "计算机",
+      "description": "全球畅销的Python入门书，基础加三个实战项目循序渐进。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "Python编程：从入门到实践（第3版）（2025年新版）",
+      "url": "https://weread.qq.com/web/bookDetail/646327d0811e77627g0137df"
+    },
+    {
+      "author": "何海涛",
+      "category": "计算机",
+      "description": "系统梳理数据结构与算法高频面试题，备战名企面试利器。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "剑指Offer（专项突破版）：数据结构与算法名企面试题精讲",
+      "url": "https://weread.qq.com/web/bookDetail/4e132bc07263ff664e11075"
+    },
+    {
+      "author": "Randal E. Bryant、David R. O'Hallaron",
+      "category": "计算机",
+      "description": "CSAPP经典教材，讲清程序如何映射到系统并真正执行。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "深入理解计算机系统（英文版·第2版）",
+      "url": "https://weread.qq.com/web/bookDetail/1ff32e20811e7f7beg016881"
+    },
+    {
+      "author": "巴尔加瓦",
+      "category": "计算机",
+      "description": "四百多幅示意图讲透二分查找、递归、图算法，像小说一样有趣。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "算法图解",
+      "url": "https://weread.qq.com/web/bookDetail/fbf32b80715c0184fbff41f"
+    },
+    {
+      "author": "瑞·达利欧",
+      "category": "经济管理",
+      "description": "桥水创始人的人生与工作原则，加世界秩序的周期洞察。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "原则1+2（套装2册）",
+      "url": "https://weread.qq.com/web/bookDetail/eea324c0811e7a213g01735f"
+    },
+    {
+      "author": "埃里克·乔根森",
+      "category": "经济管理",
+      "description": "硅谷投资人纳瓦尔的财富与幸福智慧，关于杠杆与判断力。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "纳瓦尔宝典",
+      "url": "https://weread.qq.com/web/bookDetail/e1e32b00729fc94fe1e824d"
+    },
+    {
+      "author": "摩根·豪泽尔",
+      "category": "经济管理",
+      "description": "理财成败更多取决于行为习惯，18条朴素的财富智慧。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "金钱心理学：财富、人性和幸福的永恒真相",
+      "url": "https://weread.qq.com/web/bookDetail/6ab326d0813ab7f97g014662"
+    },
+    {
+      "author": "彼得·考夫曼",
+      "category": "经济管理",
+      "description": "芒格演讲与访谈全集，多元思维模型与逆向思考的宝典。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "穷查理宝典：查理·芒格智慧箴言录（全新增订本）",
+      "url": "https://weread.qq.com/web/bookDetail/2e0320e05cc92c2e0796c5a"
+    },
+    {
+      "author": "彼得·德鲁克",
+      "category": "经济管理",
+      "description": "管理大师德鲁克经典，有效是可以学会的，要事优先。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "卓有成效的管理者",
+      "url": "https://weread.qq.com/web/bookDetail/f3d32010813ab9499g013aa7"
+    },
+    {
+      "author": "博多·舍费尔",
+      "category": "经济管理",
+      "description": "欧洲理财大师经典，从储蓄复利到投资组合的实操路线。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "财务自由之路（全三册）",
+      "url": "https://weread.qq.com/web/bookDetail/25e322c0811e79c2cg015a78"
+    },
+    {
+      "author": "吴晓波",
+      "category": "经济管理",
+      "description": "记录2008至2018年中国企业变迁，改革开放四十年企业史。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "激荡十年，水大鱼大：中国企业2008-2018",
+      "url": "https://weread.qq.com/web/bookDetail/6b632f705e03196b61cc59d"
+    },
+    {
+      "author": "N.格里高利·曼昆 等",
+      "category": "经济管理",
+      "description": "全球经典经济学教材，微观宏观分册加学习指南全四册。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "经济学原理 第8版 曼昆 微观宏观分册 学习指南 全4册",
+      "url": "https://weread.qq.com/web/bookDetail/af0329d0811e7d2b9g0158eb"
+    },
+    {
+      "author": "稻盛和夫",
+      "category": "经济管理",
+      "description": "稻盛和夫的工作哲学：热爱、专注、持续努力，成就卓越人生。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "干法",
+      "url": "https://weread.qq.com/web/bookDetail/9a13229059eaf29a16d008b"
+    },
+    {
+      "author": "银行螺丝钉",
+      "category": "经济管理",
+      "description": "手把手教定投低估值指数基金，新手稳健投资的入门手册。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "指数基金投资指南",
+      "url": "https://weread.qq.com/web/bookDetail/d6b324105e0e02d6b1ec8cf"
+    }
+  ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T14:32:04+08:00"
+  "updatedAt": "2026-12-29T14:55:38+08:00"
 }
