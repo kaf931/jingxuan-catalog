@@ -9,7 +9,152 @@
     "生活",
     "人文历史"
   ],
-  "items": [],
+  "items": [
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "你会点进这个视频，并一脸懵逼地出去，而这一切已被物理规律注定了",
+      "url": "https://www.bilibili.com/video/BV1ha4y157tg",
+      "author": "毕导",
+      "description": "用一个看似无厘头的实验，讲清日常选择背后的物理规律，笑点和知识点都很密。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "葫芦娃救爷爷为啥一个一个上？童年最大疑惑被李永乐老师解开了！",
+      "url": "https://www.bilibili.com/video/BV1FP411s7Ew",
+      "author": "李永乐老师官方",
+      "description": "从童年动画的经典疑问出发，用概率算清最优策略，通俗又严谨。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "有多快？5G在日常使用中的真实体验",
+      "url": "https://www.bilibili.com/video/BV1f4411M7QC",
+      "author": "老师好我叫何同学",
+      "description": "把抽象的网速数字变成日常场景实测，是何同学一贯清晰克制的表达方式。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "骁龙888性能分析：翻车！",
+      "url": "https://www.bilibili.com/video/BV1Et4y1r7Eu",
+      "author": "极客湾Geekerwan",
+      "description": "用扎实的功耗与性能测试拆解一代旗舰芯片的翻车原因，数码爱好者必看。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "国家地理摄影大赛全球冠军原来是中国90后！",
+      "url": "https://www.bilibili.com/video/BV1ZJ411M735",
+      "author": "Thomas看看世界",
+      "description": "走近一位年轻的国际获奖摄影师，聊作品背后的等待、判断与热爱。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "【顾俊】索尼a7r4，目前最强大的全画幅相机，但是。。。。。",
+      "url": "https://www.bilibili.com/video/BV1SJ411p72C",
+      "author": "摄影师顾俊",
+      "description": "不只堆参数，更追问强性能是否真的适合自己，适合选相机前冷静一听。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "原创动画短片 雾山五行",
+      "url": "https://www.bilibili.com/video/BV1Fs411Y7aW",
+      "author": "六道无鱼动画工作室",
+      "description": "水墨质感与凌厉打斗结合，国产原创动画短片中极具代表性的一部。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "《崩坏3》动画短片「薪炎永燃」",
+      "url": "https://www.bilibili.com/video/BV1b44y1q7Cb",
+      "author": "崩坏3第一偶像爱酱",
+      "description": "官方动画短片的代表作，作画、音乐与人物成长弧光都完成度极高。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "美食作家王刚教你一道家常菜：“手撕包菜”，很详细的讲解，先收藏了",
+      "url": "https://www.bilibili.com/video/BV1up411R7Qj",
+      "author": "美食作家王刚",
+      "description": "一道家常菜讲得细致利落，火候与调味都可直接照着复刻。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "耗时3个月，还原山水画中走出的绝美中国菜。",
+      "url": "https://www.bilibili.com/video/BV1cg411c7TC",
+      "author": "日食记",
+      "description": "把山水画意做进菜里，画面治愈，也能感受到中式饮食的美学追求。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "【老番茄】史上最骚杀手(第五集)",
+      "url": "https://www.bilibili.com/video/BV1ab411G7Rs",
+      "author": "老番茄",
+      "description": "老番茄杀手系列的经典一集，配音与剪辑节奏把潜行游戏玩成了喜剧。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "坑爹游戏I wanna be the magnanimity Part1",
+      "url": "https://www.bilibili.com/video/BV1gx411w77y",
+      "author": "逍遥散人",
+      "description": "逍遥散人的成名起点，高难度坑爹游戏实况的早期经典，值得考古。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "听说爱吃螺蛳粉的朋友，都很可爱阿！",
+      "url": "https://www.bilibili.com/video/BV1St411K7TF",
+      "author": "李子柒",
+      "description": "从采笋捞螺到一碗螺蛳粉，田园生活美学的代表作，节奏舒缓治愈。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "华农兄弟：好久没看过竹鼠棚了，带大家看一下，再喂一下香猪",
+      "url": "https://www.bilibili.com/video/BV1M64y1F7vy",
+      "author": "华农兄弟",
+      "description": "农村日常记录的代表作，朴素真实，竹鼠与香猪的互动很有生活气。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "《三国演义》（全集）",
+      "url": "https://www.bilibili.com/video/BV1hx411e7KP",
+      "author": "木鱼水心",
+      "description": "木鱼微剧场长篇解读三国，适合想系统重温这部经典的观众慢慢看。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "深度|| 王莽篡汉，权力的饭圈鬼才，戏精的艺术人生，史上最牛爱豆的封神之路",
+      "url": "https://www.bilibili.com/video/BV1Kc411f7tY",
+      "author": "渤海小吏",
+      "description": "从人性与权力博弈角度重读王莽上位史，叙事生动，观点鲜明。"
+    }
+  ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T14:32:04+08:00"
+  "updatedAt": "2026-12-29T14:39:30+08:00"
 }
