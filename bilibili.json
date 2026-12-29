@@ -31,6 +31,42 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "科普",
+      "title": "【毕导】绿豆汤究竟是红色，还是绿色？今天我来终结这个问题！",
+      "url": "https://www.bilibili.com/video/BV1T9tXeREPV",
+      "author": "毕导",
+      "description": "一碗绿豆汤的红绿之争，牵出氧化与酸碱的化学门道，日常问题讲得又严谨又好笑。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "《流浪地球》最大的硬伤：洛希极限竟是错的！地球真会被木星撕碎吗？",
+      "url": "https://www.bilibili.com/video/BV1Ab411Y7wQ",
+      "author": "李永乐老师官方",
+      "description": "借热门电影拆解洛希极限，一块黑板把潮汐力与天体撕裂讲得通俗透彻。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "一种降维打击的可视化方案",
+      "url": "https://www.bilibili.com/video/BV1Sf4y147J9",
+      "author": "Ele实验室",
+      "description": "用希尔伯特曲线把《三体》的降维打击做成动画，数学与科幻在此完美相遇。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "【鬼谷闲谈】地衣：死生契阔 与子成说",
+      "url": "https://www.bilibili.com/video/BV1c5411R7hd",
+      "author": "芳斯塔芙",
+      "description": "地衣不是一种生物，而是跨越亿年的共生同盟，演化史被讲成动人的故事。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "数码",
       "title": "有多快？5G在日常使用中的真实体验",
       "url": "https://www.bilibili.com/video/BV1f4411M7QC",
@@ -45,6 +81,42 @@
       "url": "https://www.bilibili.com/video/BV1Et4y1r7Eu",
       "author": "极客湾Geekerwan",
       "description": "用扎实的功耗与性能测试拆解一代旗舰芯片的翻车原因，数码爱好者必看。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "【何同学】我原本只是想开个灯…",
+      "url": "https://www.bilibili.com/video/BV1244y1p7kt",
+      "author": "老师好我叫何同学",
+      "description": "为关一盏灯造出整套投掷装置，硬核折腾里藏着数码男孩的浪漫与自嘲。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "【何同学】我找到了我最喜欢的数码产品，但是...",
+      "url": "https://www.bilibili.com/video/BV1ir4y1H74w",
+      "author": "老师好我叫何同学",
+      "description": "从3D打印机聊到创造的乐趣，无赞助的真诚分享，看完也想动手做点什么。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "给手机装Windows11！还能玩大型游戏？！",
+      "url": "https://www.bilibili.com/video/BV1MU4y137Yi",
+      "author": "极客湾Geekerwan",
+      "description": "在一加6T上原生运行Windows 11并挑战大型游戏，极客折腾的经典名场面。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "一面镜子100万？我们想给空气照张相，于是……",
+      "url": "https://www.bilibili.com/video/BV1kV4y1B7TC",
+      "author": "影视飓风",
+      "description": "用纹影摄影捕捉看不见的空气流动，影像技术与科学好奇心的一次华丽碰撞。"
     },
     {
       "platform": "bilibili",
@@ -67,6 +139,42 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "摄影",
+      "title": "摄影15年，我最喜欢的10张照片背后的故事分享！",
+      "url": "https://www.bilibili.com/video/BV1vb421J7pH",
+      "author": "Thomas看看世界",
+      "description": "Thomas复盘15年摄影生涯中10张代表作的拍摄故事，适合理解风光摄影背后的等待与取舍。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "如何用摄影讲好中国故事？我的尝试和思考~",
+      "url": "https://www.bilibili.com/video/BV1oV4y1k79m",
+      "author": "Thomas看看世界",
+      "description": "从选题到叙事，分享如何用一组照片讲述中国题材，对纪实与风光摄影创作都有启发。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "三分钟教会你拍逆光人像~",
+      "url": "https://www.bilibili.com/video/BV1Pzb367EFu",
+      "author": "摄影师顾俊",
+      "description": "短小实用的逆光人像用光示范，讲清曝光与补光要点，新手也能快速上手练习。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "来杭州不来虎跑公园我真的会伤心！摄影师私藏的虎跑宝藏机位大公开",
+      "url": "https://www.bilibili.com/video/BV1DrNU6TEg3",
+      "author": "林海音Haiyin",
+      "description": "跟着摄影师走一遍杭州虎跑公园的拍照路线，分享私藏机位与人像取景思路。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "动画",
       "title": "原创动画短片 雾山五行",
       "url": "https://www.bilibili.com/video/BV1Fs411Y7aW",
@@ -81,6 +189,42 @@
       "url": "https://www.bilibili.com/video/BV1b44y1q7Cb",
       "author": "崩坏3第一偶像爱酱",
       "description": "官方动画短片的代表作，作画、音乐与人物成长弧光都完成度极高。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "《原神》动画短片——「烬中歌」",
+      "url": "https://www.bilibili.com/video/BV1xZ421Y7a1",
+      "author": "原神",
+      "description": "原神官方动画短片，以高规格作画与音乐讲述角色故事，是游戏动画短片的代表作之一。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "《崩坏3》动画短片「罪人挽歌」",
+      "url": "https://www.bilibili.com/video/BV1UT4y1J7xN",
+      "author": "崩坏3第一偶像爱酱",
+      "description": "miHoYo Anime出品的崩坏3经典短片，战斗演出与情绪叙事兼具，口碑长盛不衰。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "《崩坏3》动画短片「因你而在的故事」",
+      "url": "https://www.bilibili.com/video/BV1fY4y1F7GL",
+      "author": "崩坏3第一偶像爱酱",
+      "description": "崩坏3主线情感高潮的官方动画短片，作画与配乐俱佳，是许多玩家心中的封神之作。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【第五届寻光小宇宙奖】动画毕设《呱呱呱》|用中国风格书写现代故事",
+      "url": "https://www.bilibili.com/video/BV14j411r7iA",
+      "author": "画动画的哇叽",
+      "description": "寻光小宇宙奖毕设作品，以水墨意象探讨父母言行对孩子的影响，中国风表达耐人寻味。"
     },
     {
       "platform": "bilibili",
@@ -103,6 +247,42 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "美食",
+      "title": "厨师长一镜分享“麻婆豆腐”的门门道道，收藏并学习起来",
+      "url": "https://www.bilibili.com/video/BV1jV41137Sy",
+      "author": "美食作家王刚R",
+      "description": "王刚一镜到底拆解麻婆豆腐，火候与勾芡讲得透彻，家常川菜的硬核范本。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "人均不到20块，贵州瞒着大家偷偷吃这么好？",
+      "url": "https://www.bilibili.com/video/BV1NK411x7c6",
+      "author": "日食记",
+      "description": "走进贵州鼓藏节喜宴，酸汤与流水席里藏着最热闹的中国年味与烟火气。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "600块钱的泥造火锅？都裂开了。。。盘它！！！【饭店老板已疯04】",
+      "url": "https://www.bilibili.com/video/BV1jt411x7HV",
+      "author": "盗月社食遇记",
+      "description": "盗月社经典探店系列，泥锅酸菜火锅配市井人情，好吃又好笑的深夜加餐。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "白菜比虾好吃！边角料变废为宝，三次下葱姜，那叫一个鲜！丨大虾烧白菜",
+      "url": "https://www.bilibili.com/video/BV1j84y1G7UG",
+      "author": "老饭骨",
+      "description": "老饭骨师傅把大虾烧白菜做活，边角料熬出鲜汤，鲁菜功底尽在细节里。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "游戏",
       "title": "【老番茄】史上最骚杀手(第五集)",
       "url": "https://www.bilibili.com/video/BV1ab411G7Rs",
@@ -117,6 +297,42 @@
       "url": "https://www.bilibili.com/video/BV1gx411w77y",
       "author": "逍遥散人",
       "description": "逍遥散人的成名起点，高难度坑爹游戏实况的早期经典，值得考古。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "游戏科学新作《黑神话：悟空》13分钟实机演示",
+      "url": "https://www.bilibili.com/video/BV1x54y1e7zf",
+      "author": "游戏科学",
+      "description": "国产3A的起点之作，13分钟实机一刀未剪，白骨之后重走西游令人热血。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "【老番茄】史上最骚杀手(第十二集)",
+      "url": "https://www.bilibili.com/video/BV1yA411u7n2",
+      "author": "老番茄",
+      "description": "老番茄招牌杀手系列，剧情二创加魔性配音，游戏解说喜剧的天花板之作。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "【散人】国产佳作！妖怪道士探案！悬疑推理《三相奇谈》（完结共8P）",
+      "url": "https://www.bilibili.com/video/BV11gfWY8Exf",
+      "author": "逍遥散人",
+      "description": "散人实况国产悬疑推理佳作，妖怪道士探案层层反转，完结长篇适合慢慢追。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "《原神》角色演示-「多莉：多谢惠顾！」",
+      "url": "https://www.bilibili.com/video/BV15V4y1p7E9",
+      "author": "原神",
+      "description": "原神官方角色演示，多莉的奸商人设与魔性音乐拉满，短小精悍的出圈PV。"
     },
     {
       "platform": "bilibili",
@@ -139,6 +355,42 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "生活",
+      "title": "雕漆隐花，雕出紫气东来！",
+      "url": "https://www.bilibili.com/video/BV1TsmtY7Egu",
+      "author": "李子柒",
+      "description": "停更四年后的回归作，以成都雕漆隐花技艺修复衣柜，慢镜头里尽是田园与非遗之美。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "华农兄弟：这只竹鼠食量太大，一天要吃三毛钱，没办法，只好拿去河边烤了",
+      "url": "https://www.bilibili.com/video/BV1HW411X7eq",
+      "author": "华农兄弟",
+      "description": "竹鼠梗的源头之一，一本正经的乡村日常与河边烧烤，朴素又极具喜剧效果。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "自制钢琴烤串车",
+      "url": "https://www.bilibili.com/video/BV1334y1Z7kq",
+      "author": "手工耿",
+      "description": "把钢琴与烤串车焊在一起，无用发明的代表作，机械巧思与荒诞幽默兼具。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "大鱼大肉（十三）牛干巴——浓缩了云南风土的一抹咸香! 【滇西小哥】",
+      "url": "https://www.bilibili.com/video/BV1PD4tzTExD",
+      "author": "滇西小哥",
+      "description": "从腌制、艾草熏制到风干，完整呈现云南牛干巴，烟火气里藏着地方风土。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "人文历史",
       "title": "《三国演义》（全集）",
       "url": "https://www.bilibili.com/video/BV1hx411e7KP",
@@ -153,8 +405,44 @@
       "url": "https://www.bilibili.com/video/BV1Kc411f7tY",
       "author": "渤海小吏",
       "description": "从人性与权力博弈角度重读王莽上位史，叙事生动，观点鲜明。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "【罗翔】我们为什么要读书？",
+      "url": "https://www.bilibili.com/video/BV1BK411L7DJ",
+      "author": "罗翔说刑法",
+      "description": "入站必刷经典，罗翔谈读书如何对抗傲慢与自怜，温和而有力量，值得反复看。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "《史记》原文全解读！二十四史之首，竟然如此好看？【你的第一本史记视频书 | HISTORY】",
+      "url": "https://www.bilibili.com/video/BV1cM41197ui",
+      "author": "木鱼水心",
+      "description": "《史记》视频书的开篇，用一千种人生打开二十四史之首，制作精良、引人入胜。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "沙盘推演：四渡赤水（上） 史上最详细拆解长征最秀一役",
+      "url": "https://www.bilibili.com/video/BV18A411e7Qj",
+      "author": "沙盘上的战争",
+      "description": "以沙盘拆解四渡赤水的前因后果与双方博弈，三万人周旋四十万敌军一目了然。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "壮阔史诗！二战历史年表，超燃影视化剪辑【历史调研室】",
+      "url": "https://www.bilibili.com/video/BV1Z5411p7Ct",
+      "author": "历史调研室",
+      "description": "以年表串联二战全程的影视化混剪，节奏凌厉，是快速建立二战框架的经典之作。"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T14:39:30+08:00"
+  "updatedAt": "2026-12-29T14:45:45+08:00"
 }
