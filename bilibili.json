@@ -67,6 +67,42 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "科普",
+      "title": "【毕导】击溃你的常识！无穷之后的世界是什么样？",
+      "url": "https://www.bilibili.com/video/BV1gcfWYqEsf",
+      "author": "毕导",
+      "description": "从芝诺悖论一路追问无穷，节奏紧、梗密却不失严谨，看完会对极限与真实多一层敬畏。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "【毕导】这个视频里说的都是真的，但你却永远无法证明",
+      "url": "https://www.bilibili.com/video/BV19u4y1D7GT",
+      "author": "毕导",
+      "description": "用通俗推演讲清哥德尔不完备定理，数学爱好者与好奇心强者都值得耐心看完的长视频。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "【宇宙杂谈】黑洞：拒绝内卷！躺平从我做起！首次发现银河系外休眠黑洞！[No.073]",
+      "url": "https://www.bilibili.com/video/BV1HG4y1v7X2",
+      "author": "Linvo说宇宙",
+      "description": "借《自然·天文学》论文讲休眠黑洞如何被发现，天文新知讲得清楚又不故弄玄虚。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "【官方双语/合集】线性代数的本质 - 系列合集",
+      "url": "https://www.bilibili.com/video/BV1ys411472E",
+      "author": "3Blue1Brown",
+      "description": "官方双语合集以动画直观呈现向量、矩阵与变换，是重学线性代数直觉的经典入口。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "数码",
       "title": "有多快？5G在日常使用中的真实体验",
       "url": "https://www.bilibili.com/video/BV1f4411M7QC",
@@ -117,6 +153,42 @@
       "url": "https://www.bilibili.com/video/BV1kV4y1B7TC",
       "author": "影视飓风",
       "description": "用纹影摄影捕捉看不见的空气流动，影像技术与科学好奇心的一次华丽碰撞。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "用一台电脑开网吧！32人一机大挑战！",
+      "url": "https://www.bilibili.com/video/BV1rXkfzFE9K",
+      "author": "极客湾Geekerwan",
+      "description": "96核加四卡切出32台虚拟机实测游戏，硬核又好看，虚拟化与硬件上限一次看透。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "【何同学】边充边玩伤电池？24部手机，6个月，告诉你更好的充电方式",
+      "url": "https://www.bilibili.com/video/BV1kPE4zgE7y",
+      "author": "老师好我叫何同学",
+      "description": "24部手机跑满6个月的对照实验，结论直接可用，纠正不少日常充电焦虑与误区。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "外观变了，值得买吗？iPhone 17 Pro&Air评测",
+      "url": "https://www.bilibili.com/video/BV1Enpxz5Ef3",
+      "author": "影视飓风",
+      "description": "影像团队视角的深度评测，制作规格拉满，对外观迭代与Air取舍的判断很有参考。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "「小白」iPhone18 Pro/Max全面测评：你想看的都在这！",
+      "url": "https://www.bilibili.com/video/BV1WCec6aEY3",
+      "author": "小白测评",
+      "description": "数据库式全面横测，性能、续航、影像数据齐全，适合购机前快速查结论与短板。"
     },
     {
       "platform": "bilibili",
@@ -175,6 +247,42 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "摄影",
+      "title": "【盛世中华】超燃！数百位8KRAW摄影师联合摄制，10分钟带你看绝美祖国大好河山！",
+      "url": "https://www.bilibili.com/video/BV19E41197Kc",
+      "author": "8KRAW",
+      "description": "入站必刷的山河影像合辑，数百位摄影师的镜头把中国地貌的辽阔与细腻一次看够。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "一位风景摄影师的2022作品合集",
+      "url": "https://www.bilibili.com/video/BV19M411h7st",
+      "author": "Thomas看看世界",
+      "description": "近百张风光作品串起青藏铁路、微光与自然共生，看顶级风景摄影如何讲时代故事。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "4K 60P 记不清用了多少个夜晚的守候，换来的这部星空延时摄影短片！",
+      "url": "https://www.bilibili.com/video/BV1Uz4y1Z7dg",
+      "author": "骑驴到西藏",
+      "description": "四年追星守夜凝成一部星空延时，流星雨与彗星轮转，是耐心换来的宇宙浪漫。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "400天15万公里！这台相机走遍了整个地球？",
+      "url": "https://www.bilibili.com/video/BV1itADeqE4P",
+      "author": "-LKs-",
+      "description": "一台相机在全球24个时区接力漂流，25位机主共同完成一场关于影像与信任的实验。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "动画",
       "title": "原创动画短片 雾山五行",
       "url": "https://www.bilibili.com/video/BV1Fs411Y7aW",
@@ -225,6 +333,42 @@
       "url": "https://www.bilibili.com/video/BV14j411r7iA",
       "author": "画动画的哇叽",
       "description": "寻光小宇宙奖毕设作品，以水墨意象探讨父母言行对孩子的影响，中国风表达耐人寻味。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【动画】为什么所有人都比我好？",
+      "url": "https://www.bilibili.com/video/BV1Gy4y1c71y",
+      "author": "SKYE魏",
+      "description": "每周必看的原创手书动画，把创作者的自卑与比较心画得扎心又温柔，结尾很治愈。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【原创动画】《小兔乖乖》孩子啊，小心你身边的恶魔呀",
+      "url": "https://www.bilibili.com/video/BV1uW411U7zZ",
+      "author": "中国传媒大学",
+      "description": "中传动画学院优秀作品，借童谣外壳讲沉重议题，克制有力，是国产学生动画的经典一课。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【南京艺术学院传媒学院动画系-大三联合创作课作品】《婚》动画短片",
+      "url": "https://www.bilibili.com/video/BV1g44y1B71s",
+      "author": "哔哩哔哩寻光",
+      "description": "小宇宙计划优秀作品，红盖头掀开的瞬间反转惊心，短短篇幅刺破封建婚俗的华丽外壳。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【2021小宇宙计划】原创动画短片《蟹子汽水》",
+      "url": "https://www.bilibili.com/video/BV1Uy4y157iZ",
+      "author": "sssamee",
+      "description": "女孩在父亲变成螃蟹的奇想里理解了父母，童年视角的家庭故事，荒诞中透着酸涩温情。"
     },
     {
       "platform": "bilibili",
@@ -283,6 +427,42 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "美食",
+      "title": "台州“糯叽叽“美食天堂，20元一整天，当地人：“糯！”",
+      "url": "https://www.bilibili.com/video/BV1j94y1V7yN",
+      "author": "盗月社食遇记",
+      "description": "用20元吃遍台州街头小吃，嵌糕、麻糍等糯食轮番登场，市井烟火气十足。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "万州烤鱼博览馆 厨子探店¥217",
+      "url": "https://www.bilibili.com/video/BV1x94y1R7uP",
+      "author": "真探唐仁杰",
+      "description": "厨师视角实地探店，逐项点评烤鱼与后厨问题，是探店类视频的经典名场面。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "隋卞一做 |沙沙的土豆裹在牛肉上！土豆炖牛肉超好吃！",
+      "url": "https://www.bilibili.com/video/BV1Ej42197Bg",
+      "author": "特厨做饭_",
+      "description": "国宴大师隋卞示范土豆炖牛肉，讲清火候与收汁，家常菜也能做出饭店质感。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "将牛肉发挥到极致，汤汁浇下的那刻，这才是“康师傅”！丨红烧牛肉",
+      "url": "https://www.bilibili.com/video/BV1QR4y1t7Ku",
+      "author": "老饭骨",
+      "description": "老饭骨师傅传授红烧牛肉秘方，汤汁浇淋的瞬间最见功力，下饭又下酒。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "游戏",
       "title": "【老番茄】史上最骚杀手(第五集)",
       "url": "https://www.bilibili.com/video/BV1ab411G7Rs",
@@ -333,6 +513,42 @@
       "url": "https://www.bilibili.com/video/BV15V4y1p7E9",
       "author": "原神",
       "description": "原神官方角色演示，多莉的奸商人设与魔性音乐拉满，短小精悍的出圈PV。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "《黑神话：悟空》12分钟UE5实机测试集锦",
+      "url": "https://www.bilibili.com/video/BV1y64y1q757",
+      "author": "黑神话",
+      "description": "游戏科学官方UE5实机演示，雪地斗龙与西游世界观惊艳亮相，国产单机里程碑。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "《原神》角色演示-「钟离：听书人」",
+      "url": "https://www.bilibili.com/video/BV1hD4y1X7Rm",
+      "author": "原神",
+      "description": "说书声起、岩枪破屏，钟离演示以叙事与音乐封神，至今仍是角色PV标杆。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "《崩坏：星穹铁道》黄泉角色PV——「你的颜色」",
+      "url": "https://www.bilibili.com/video/BV1Ri421X7sS",
+      "author": "崩坏星穹铁道",
+      "description": "近三分钟电影级角色PV，红白雨幕与一刀叙事，把黄泉的孤寂拍到极致。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "合作游戏× 撕逼游戏√（共2P）",
+      "url": "https://www.bilibili.com/video/BV1fJ411S7ey",
+      "author": "老番茄",
+      "description": "老番茄与朋友玩HEAVE HO!，合作秒变互坑，B站游戏区经久不衰的欢乐经典。"
     },
     {
       "platform": "bilibili",
@@ -391,6 +607,42 @@
     {
       "platform": "bilibili",
       "section": "featured",
+      "category": "生活",
+      "title": "你再也回不到19岁的夏天了...",
+      "url": "https://www.bilibili.com/video/BV15b42177rL",
+      "author": "老师好我叫何同学",
+      "description": "用一场夏日重访，聊聊青春、告别与长大，温柔又后劲十足，适合静下心慢慢看。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "春天到了，云南的树上长满了云南人",
+      "url": "https://www.bilibili.com/video/BV1oD421W7FL",
+      "author": "滇西小哥",
+      "description": "跟着滇西小哥上树采春鲜，云南山野的时令滋味与烟火气，鲜活又治愈。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "罪恶之夜02 | 夫妻档麻辣烫小店，竟然还有隐藏菜单，路人传授蘸料秘诀",
+      "url": "https://www.bilibili.com/video/BV16b4y1r7VZ",
+      "author": "食贫道",
+      "description": "深夜探访夫妻档麻辣烫小店，隐藏菜单与蘸料秘诀背后，是市井小店的认真与人情味。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "听？",
+      "url": "https://www.bilibili.com/video/BV1Uz4y1G74P",
+      "author": "小潮院长",
+      "description": "小潮院长标志性的声音整活，每周必看的搞笑日常，节奏和梗都极其上头。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
       "category": "人文历史",
       "title": "《三国演义》（全集）",
       "url": "https://www.bilibili.com/video/BV1hx411e7KP",
@@ -441,8 +693,44 @@
       "url": "https://www.bilibili.com/video/BV1Z5411p7Ct",
       "author": "历史调研室",
       "description": "以年表串联二战全程的影视化混剪，节奏凌厉，是快速建立二战框架的经典之作。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "最能让带英破防的人是谁？",
+      "url": "https://www.bilibili.com/video/BV16F411B744",
+      "author": "小约翰可汗",
+      "description": "讲述乔治·布莱克的传奇人生，叙事幽默、史料扎实，是小约翰可汗的代表作之一。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "聊聊网络喷子与键盘侠",
+      "url": "https://www.bilibili.com/video/BV1rk4y1R7id",
+      "author": "罗翔说刑法",
+      "description": "罗翔从法理与人性出发聊网络戾气，提醒我们在键盘之后，先学会做一个体面的人。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "混知历史 | 横扫西域五十国的小霸王——班超",
+      "url": "https://www.bilibili.com/video/BV1fb4y1r7pn",
+      "author": "混知",
+      "description": "漫画化讲述班超投笔从戎、经营西域的一生，轻松好懂，适合历史入门观看。"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "混知历史 | 21岁达成中国古代最高军事成就——冠军侯“霍去病”",
+      "url": "https://www.bilibili.com/video/BV1h54113737",
+      "author": "混知",
+      "description": "少年将军霍去病封狼居胥的热血一生，用混知标志性的幽默漫画风讲得生动过瘾。"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T14:45:45+08:00"
+  "updatedAt": "2026-12-29T14:50:15+08:00"
 }
