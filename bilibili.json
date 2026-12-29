@@ -6595,46 +6595,6 @@
       "platform": "bilibili",
       "section": "drama",
       "category": "短剧",
-      "title": "中国奇谭",
-      "url": "https://www.bilibili.com/video/BV1cK411q77z",
-      "author": "哔哩哔哩国创",
-      "description": "八个植根传统文化的独立故事，首集《小妖怪的夏天》写尽打工人的梦想与无奈。",
-      "cover": "https://i0.hdslb.com/bfs/archive/fc2535980694b0ba45573c0bd47d63bacc67e1b6.jpg"
-    },
-    {
-      "platform": "bilibili",
-      "section": "drama",
-      "category": "短剧",
-      "title": "时光代理人",
-      "url": "https://www.bilibili.com/video/BV1464y1U7sL",
-      "author": "哔哩哔哩国创",
-      "description": "程小时与陆光进入照片时空完成委托，每一次回溯都直面人生的遗憾。",
-      "cover": "https://i0.hdslb.com/bfs/archive/1821b1e1599a522dbb70e472acfa9f19e38584d6.jpg"
-    },
-    {
-      "platform": "bilibili",
-      "section": "drama",
-      "category": "短剧",
-      "title": "罗小黑战记",
-      "url": "https://www.bilibili.com/video/BV1fx411K7F1",
-      "author": "罗小黑战记",
-      "description": "流浪猫妖小黑被小白收养，清新治愈的日常下藏着妖灵世界的奇幻冒险。",
-      "cover": "https://i0.hdslb.com/bfs/bangumi/e1745c595cd3c02479818f9e1456be2eed56ec57.jpg"
-    },
-    {
-      "platform": "bilibili",
-      "section": "drama",
-      "category": "短剧",
-      "title": "那年那兔那些事儿",
-      "url": "https://www.bilibili.com/video/BV1cx411P7Yv",
-      "author": "翼下之风动漫",
-      "description": "用兔子等动物形象讲述近代中国奋斗史，热血又催泪的经典国创动画短剧。",
-      "cover": "https://i0.hdslb.com/bfs/bangumi/ab84694855837566e32cda41bd9602d61dd5ac1b.jpg"
-    },
-    {
-      "platform": "bilibili",
-      "section": "drama",
-      "category": "短剧",
       "title": "世界上所有东西都会过期",
       "url": "https://www.bilibili.com/video/BV11f421v7hS",
       "author": "往往老布",
@@ -6650,56 +6610,6 @@
       "author": "立志成为恶兽",
       "description": "UP原创动画，穿越成恶兽开局，第一集播放近五百万。",
       "cover": "https://i0.hdslb.com/bfs/archive/b3c2707e4a9a99c9f789af1cb4658d18cb1b967f.jpg"
-    },
-    {
-      "platform": "bilibili",
-      "section": "drama",
-      "category": "短剧",
-      "title": "凡人修仙传",
-      "url": "https://www.bilibili.com/video/BV1vT411d7QE",
-      "author": "哔哩哔哩国创",
-      "description": "《风起天南》重制版第1集，韩立的凡人修仙之路由此展开，口碑国创长青之作。",
-      "cover": "https://i1.hdslb.com/bfs/archive/5ac571880f996eead5af559de2509228e20164cf.jpg"
-    },
-    {
-      "platform": "bilibili",
-      "section": "drama",
-      "category": "短剧",
-      "title": "非人哉",
-      "url": "https://www.bilibili.com/video/BV1Tb411k7ix",
-      "author": "哔哩哔哩国创",
-      "description": "首集妖怪少女九月登场，中国神仙妖怪的当代爆笑日常，脑洞与萌点密集。",
-      "cover": "https://i1.hdslb.com/bfs/archive/82754f0b256fdab6eb17449e4d9ec44b66452eef.jpg"
-    },
-    {
-      "platform": "bilibili",
-      "section": "drama",
-      "category": "短剧",
-      "title": "有兽焉",
-      "url": "https://www.bilibili.com/video/BV1Da4y1N7su",
-      "author": "哔哩哔哩国创",
-      "description": "首集《貔貅驾到》：皮皮遭遇追捕、四不像远程相助，神兽日常治愈又好笑。",
-      "cover": "https://i2.hdslb.com/bfs/archive/be07314f283d57b805da6088e2b21f896ae4660f.jpg"
-    },
-    {
-      "platform": "bilibili",
-      "section": "drama",
-      "category": "短剧",
-      "title": "灵笼",
-      "url": "https://www.bilibili.com/video/BV1Dt41157Qh",
-      "author": "艺画开天",
-      "description": "首集地面探索遇险，马克率队回城危机重重，末世科幻国创口碑之作。",
-      "cover": "https://i1.hdslb.com/bfs/archive/a1e489be5d9cdb28a453b02c305177102cd29c72.jpg"
-    },
-    {
-      "platform": "bilibili",
-      "section": "drama",
-      "category": "短剧",
-      "title": "天官赐福",
-      "url": "https://www.bilibili.com/video/BV1nD4y197Cw",
-      "author": "哔哩哔哩国创",
-      "description": "首集《太子新娘》：破烂仙人三登仙京，鬼娶亲太子上花轿，唯美开篇。",
-      "cover": "https://i2.hdslb.com/bfs/archive/72ea87d08c5b9b10ac3144b48d5a997e0863b7c6.jpg"
     },
     {
       "platform": "bilibili",
@@ -6723,5 +6633,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T20:44:44+08:00"
+  "updatedAt": "2026-12-29T20:45:54+08:00"
 }
