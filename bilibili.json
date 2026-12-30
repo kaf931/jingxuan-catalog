@@ -107,6 +107,72 @@
       "category": "科普",
       "title": "【官方双语/合集】线性代数的本质 - 系列合集",
       "url": "https://www.bilibili.com/video/BV1ys411472E",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "00 - 序言"
+        },
+        {
+          "part": 2,
+          "title": "01 - 向量究竟是什么？"
+        },
+        {
+          "part": 3,
+          "title": "02 - 线性组合、张成的空间与基"
+        },
+        {
+          "part": 4,
+          "title": "03 - 矩阵与线性变换"
+        },
+        {
+          "part": 5,
+          "title": "04 - 矩阵乘法与线性变换复合"
+        },
+        {
+          "part": 6,
+          "title": "附注1 - 三维空间中的线性变换"
+        },
+        {
+          "part": 7,
+          "title": "05 - 行列式"
+        },
+        {
+          "part": 8,
+          "title": "06 - 逆矩阵、列空间与零空间"
+        },
+        {
+          "part": 9,
+          "title": "附注2 - 非方阵"
+        },
+        {
+          "part": 10,
+          "title": "07 - 点积与对偶性"
+        },
+        {
+          "part": 11,
+          "title": "08第一部分 - 叉积的标准介绍"
+        },
+        {
+          "part": 12,
+          "title": "08第二部分 - 以线性变换的眼光看叉积"
+        },
+        {
+          "part": 13,
+          "title": "09 - 基变换"
+        },
+        {
+          "part": 14,
+          "title": "10 - 特征向量与特征值"
+        },
+        {
+          "part": 15,
+          "title": "11 - 抽象向量空间"
+        },
+        {
+          "part": 16,
+          "title": "12 - 克莱姆法则，几何解释"
+        }
+      ],
       "author": "3Blue1Brown",
       "description": "官方双语合集以动画直观呈现向量、矩阵与变换，是重学线性代数直觉的经典入口。",
       "cover": "https://i2.hdslb.com/bfs/archive/c81a8eb032f3eaa1afd604272a410ac6896f281e.jpg"
@@ -207,6 +273,52 @@
       "category": "科普",
       "title": "【官方双语/合集】微积分的本质 - 系列合集",
       "url": "https://www.bilibili.com/video/BV1qW411N7FU",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "01"
+        },
+        {
+          "part": 2,
+          "title": "02 - 导数的悖论"
+        },
+        {
+          "part": 3,
+          "title": "03 - 用几何来求导"
+        },
+        {
+          "part": 4,
+          "title": "04 - 直观理解链式法则和乘积法则"
+        },
+        {
+          "part": 5,
+          "title": "05 - 指数函数求导"
+        },
+        {
+          "part": 6,
+          "title": "06 - 隐函数求导是怎么回事？"
+        },
+        {
+          "part": 7,
+          "title": "07 - 极限"
+        },
+        {
+          "part": 8,
+          "title": "08 - 积分与微积分基本定理"
+        },
+        {
+          "part": 9,
+          "title": "09 - 面积和斜率有什么联系？"
+        },
+        {
+          "part": 10,
+          "title": "09脚注 - 高阶导数"
+        },
+        {
+          "part": 11,
+          "title": "10 - 泰勒级数"
+        }
+      ],
       "author": "3Blue1Brown",
       "description": "3Blue1Brown官方双语合集，用几何直观重建微积分，数学爱好者必刷。",
       "cover": "https://i0.hdslb.com/bfs/archive/8bd673f27eb8b8b9a348dc2809e296d8d37bd30b.jpg"
@@ -1617,6 +1729,60 @@
       "category": "数码",
       "title": "【装机教程】这可能是你能在网上找到最详细的装机教程",
       "url": "https://www.bilibili.com/video/BV1jE411e7hw",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "完整版"
+        },
+        {
+          "part": 2,
+          "title": "1.1：AMD CPU的安装"
+        },
+        {
+          "part": 3,
+          "title": "1.2：intel CPU安装"
+        },
+        {
+          "part": 4,
+          "title": "2：内存条的安装"
+        },
+        {
+          "part": 5,
+          "title": "3：M.2固态硬盘的安装"
+        },
+        {
+          "part": 6,
+          "title": "4：散热器的安装"
+        },
+        {
+          "part": 7,
+          "title": "5：IO挡板安装"
+        },
+        {
+          "part": 8,
+          "title": "6：主板的安装"
+        },
+        {
+          "part": 9,
+          "title": "7：电源的安装"
+        },
+        {
+          "part": 10,
+          "title": "8：SATA3硬盘的安装"
+        },
+        {
+          "part": 11,
+          "title": "9：接驳线缆"
+        },
+        {
+          "part": 12,
+          "title": "10：显卡的安装"
+        },
+        {
+          "part": 13,
+          "title": "11：收工开机"
+        }
+      ],
       "author": "硬件茶谈",
       "description": "硬件茶谈的数码精选：这可能是你能在网上找到最详细的装机教程",
       "cover": "https://i0.hdslb.com/bfs/archive/af6fb5cba94f346a6a955e83aeb7c8e5b6a750aa.jpg"
@@ -1757,6 +1923,16 @@
       "category": "摄影",
       "title": "国家地理摄影大赛全球冠军原来是中国90后！",
       "url": "https://www.bilibili.com/video/BV1ZJ411M735",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "带鱼屏版_储卫民_TVC"
+        },
+        {
+          "part": 2,
+          "title": "1储卫民-有二维码版"
+        }
+      ],
       "author": "Thomas看看世界",
       "description": "走近一位年轻的国际获奖摄影师，聊作品背后的等待、判断与热爱。",
       "cover": "https://i1.hdslb.com/bfs/archive/8f985d0daa74018ca58c1127eba0ff89f25d7809.jpg"
@@ -1817,6 +1993,16 @@
       "category": "摄影",
       "title": "【盛世中华】超燃！数百位8KRAW摄影师联合摄制，10分钟带你看绝美祖国大好河山！",
       "url": "https://www.bilibili.com/video/BV19E41197Kc",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "盛世中华"
+        },
+        {
+          "part": 2,
+          "title": "盛世中华4K 修正版"
+        }
+      ],
       "author": "8KRAW",
       "description": "入站必刷的山河影像合辑，数百位摄影师的镜头把中国地貌的辽阔与细腻一次看够。",
       "cover": "https://i0.hdslb.com/bfs/archive/181ebe27c0f8adde87b5cfc4b5017bf425d66949.jpg"
@@ -1857,6 +2043,16 @@
       "category": "摄影",
       "title": "【何同学】我拍了一张600万人的合影...",
       "url": "https://www.bilibili.com/video/BV1Nt4y1D7pW",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "正片"
+        },
+        {
+          "part": 2,
+          "title": "教程"
+        }
+      ],
       "author": "老师好我叫何同学",
       "description": "入站必刷经典，用全景摄影把600万粉丝的名字拼进一张合影，技术与情怀兼具。",
       "cover": "https://i2.hdslb.com/bfs/archive/3c1a8b5f76251adffd3a5aa78967bd672a009703.jpg"
@@ -2017,6 +2213,88 @@
       "category": "摄影",
       "title": "从零开始手把手教你学摄影，20节课带你从小白到大师 | 摄影前期拍摄入门教程",
       "url": "https://www.bilibili.com/video/BV1pv411H78e",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "01 认识你的相机，传感器和镜头"
+        },
+        {
+          "part": 2,
+          "title": "02 关于器材，你必须要了解的那些事"
+        },
+        {
+          "part": 3,
+          "title": "03 告别说明书，基础相机操作指南"
+        },
+        {
+          "part": 4,
+          "title": "04 常用器材附件介绍及使用指南"
+        },
+        {
+          "part": 5,
+          "title": "05 初识手机摄影，常用设置及附件讲解"
+        },
+        {
+          "part": 6,
+          "title": "06学会这课，焦距，透视，畸变三个概念不会再分不清"
+        },
+        {
+          "part": 7,
+          "title": "07 一节课教会你掌握正确的曝光参数"
+        },
+        {
+          "part": 8,
+          "title": "08 常用拍摄模式及适用题材"
+        },
+        {
+          "part": 9,
+          "title": "09 一节课弄懂对焦，景深和虚化那些事"
+        },
+        {
+          "part": 10,
+          "title": "10 摄影构图核心的奥秘"
+        },
+        {
+          "part": 11,
+          "title": "11 数码时代的正确曝光与影调"
+        },
+        {
+          "part": 12,
+          "title": "12 大光比场景下，平衡光比的多种应对方式"
+        },
+        {
+          "part": 13,
+          "title": "13 摄影用光指南：如何利用好光线"
+        },
+        {
+          "part": 14,
+          "title": "14 常用拍摄技巧和建议"
+        },
+        {
+          "part": 15,
+          "title": "15 如何对优秀摄影作品进行分析拆解和学习"
+        },
+        {
+          "part": 16,
+          "title": "16 实战案例：自然风光拍摄指南"
+        },
+        {
+          "part": 17,
+          "title": "17 实战案例：城市风光拍摄指南"
+        },
+        {
+          "part": 18,
+          "title": "18 实战案例：人像写真拍摄指南"
+        },
+        {
+          "part": 19,
+          "title": "19 实战案例：月亮如何拍"
+        },
+        {
+          "part": 20,
+          "title": "20 实战案例：星空如何拍"
+        }
+      ],
       "author": "熊熊Bearie",
       "description": "20节零基础摄影课，从器材参数到实战拍摄入门。",
       "cover": "https://i0.hdslb.com/bfs/archive/d293a1682ffac131d109bd6180c4df644f632388.png"
@@ -2547,6 +2825,7 @@
       "category": "摄影",
       "title": "【8K】耗时两年，二十多万张照片，两千多小时的拍摄，全B站最全星云，星系，彗星，星空，银河，极光，微距，风光延时摄影视频",
       "url": "https://www.bilibili.com/video/BV1R4m6YYEjn",
+      "episodeCount": 3,
       "author": "摄影师CC-Chen",
       "description": "摄影师CC-Chen的摄影精选：耗时两年，二十多万张照片，两千多小时的拍摄，全B站最全星云，星系，彗星，星空，银河，极。",
       "cover": "https://i0.hdslb.com/bfs/archive/27b4ad1520c56665a4dbae642b57582895feef6c.jpg"
@@ -2647,6 +2926,24 @@
       "category": "动画",
       "title": "《原神》动画短片——「烬中歌」",
       "url": "https://www.bilibili.com/video/BV1xZ421Y7a1",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "《原神》动画短片——「烬中歌」"
+        },
+        {
+          "part": 2,
+          "title": "日-《原神》动画短片——「烬中歌」"
+        },
+        {
+          "part": 3,
+          "title": "英-《原神》动画短片——「烬中歌」"
+        },
+        {
+          "part": 4,
+          "title": "韩-《原神》动画短片——「烬中歌」"
+        }
+      ],
       "author": "原神",
       "description": "原神官方动画短片，以高规格作画与音乐讲述角色故事，是游戏动画短片的代表作之一。",
       "cover": "https://i1.hdslb.com/bfs/archive/ef60691556069c0e2d4207b23bf85dabe741ecf2.jpg"
@@ -3227,6 +3524,16 @@
       "category": "动画",
       "title": "【60帧定格动画】用高达在5分钟内跳完所有MJ的舞蹈",
       "url": "https://www.bilibili.com/video/BV1Yc411h7uQ",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "THIS IS IT.mp4.log"
+        },
+        {
+          "part": 2,
+          "title": "同步率"
+        }
+      ],
       "author": "Moouyo默铀",
       "description": "Moouyo默铀的动画精选：画面与故事俱佳的动画作品，值得一看。",
       "cover": "https://i0.hdslb.com/bfs/archive/8eb9bb5c9cdf7186c85ee17b6d332947ebe9244d.jpg"
@@ -3407,6 +3714,16 @@
       "category": "动画",
       "title": "极致还原Billie jean现场名场面|【定格动画】",
       "url": "https://www.bilibili.com/video/BV19K9CB1EoM",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "MJ billie jean"
+        },
+        {
+          "part": 2,
+          "title": "与原版对比"
+        }
+      ],
       "author": "Moouyo默铀",
       "description": "Moouyo默铀的动画精选：极致还原Billie jean现场名场面|",
       "cover": "https://i1.hdslb.com/bfs/archive/100a5734138820116ca5a6e58db710a99cf81c9e.jpg"
@@ -3467,6 +3784,16 @@
       "category": "动画",
       "title": "耗时近两个月！手绘856张 哥斯拉大战金刚",
       "url": "https://www.bilibili.com/video/BV1Yi4y1P7Bd",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "哥斯拉大战金刚 7"
+        },
+        {
+          "part": 2,
+          "title": "金刚大战哥斯拉 2"
+        }
+      ],
       "author": "ocattaco",
       "description": "ocattaco的动画精选：耗时近两个月！手绘856张 哥斯拉大战金刚",
       "cover": "https://i1.hdslb.com/bfs/archive/26c0f165a26ce9e575b44508fd641907d891129a.jpg"
@@ -4407,6 +4734,40 @@
       "category": "游戏",
       "title": "【散人】国产佳作！妖怪道士探案！悬疑推理《三相奇谈》（完结共8P）",
       "url": "https://www.bilibili.com/video/BV11gfWY8Exf",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "第一章 杨府失窃案"
+        },
+        {
+          "part": 2,
+          "title": "第二章 密室丹药案"
+        },
+        {
+          "part": 3,
+          "title": "第三章.神秘机关人 上"
+        },
+        {
+          "part": 4,
+          "title": "神秘机关人 下"
+        },
+        {
+          "part": 5,
+          "title": "第四章.勇闯星垂寨 上"
+        },
+        {
+          "part": 6,
+          "title": "勇闯星垂寨 中"
+        },
+        {
+          "part": 7,
+          "title": "下 震撼揭秘"
+        },
+        {
+          "part": 8,
+          "title": "第五章.完结"
+        }
+      ],
       "author": "逍遥散人",
       "description": "散人实况国产悬疑推理佳作，妖怪道士探案层层反转，完结长篇适合慢慢追。",
       "cover": "https://i2.hdslb.com/bfs/archive/ca0bc20d8e996f624aa50863ba31fbb757bd43f8.jpg"
@@ -4427,6 +4788,24 @@
       "category": "游戏",
       "title": "《原神》角色演示-「钟离：听书人」",
       "url": "https://www.bilibili.com/video/BV1hD4y1X7Rm",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "《原神》角色演示-「钟离：听书人」"
+        },
+        {
+          "part": 2,
+          "title": "日-《原神》角色演示-「钟离：听书人」"
+        },
+        {
+          "part": 3,
+          "title": "英-《原神》角色演示-「钟离：听书人」"
+        },
+        {
+          "part": 4,
+          "title": "韩-《原神》角色演示-「钟离：听书人」"
+        }
+      ],
       "author": "原神",
       "description": "说书声起、岩枪破屏，钟离演示以叙事与音乐封神，至今仍是角色PV标杆。",
       "cover": "https://i2.hdslb.com/bfs/archive/4e9c587771ce117415f8c5782b880fe88980fa7c.jpg"
@@ -4437,6 +4816,24 @@
       "category": "游戏",
       "title": "《崩坏：星穹铁道》黄泉角色PV——「你的颜色」",
       "url": "https://www.bilibili.com/video/BV1Ri421X7sS",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "《崩坏：星穹铁道》黄泉角色PV——「你的颜色」"
+        },
+        {
+          "part": 2,
+          "title": "日-《崩坏：星穹铁道》黄泉角色PV——「你的颜色」"
+        },
+        {
+          "part": 3,
+          "title": "英-《崩坏：星穹铁道》黄泉角色PV——「你的颜色」"
+        },
+        {
+          "part": 4,
+          "title": "韩-《崩坏：星穹铁道》黄泉角色PV——「你的颜色」"
+        }
+      ],
       "author": "崩坏星穹铁道",
       "description": "近三分钟电影级角色PV，红白雨幕与一刀叙事，把黄泉的孤寂拍到极致。",
       "cover": "https://i2.hdslb.com/bfs/archive/5021301f25c67250754f2687820fce4ab96a7a23.jpg"
@@ -4447,6 +4844,7 @@
       "category": "游戏",
       "title": "合作游戏× 撕逼游戏√（共2P）",
       "url": "https://www.bilibili.com/video/BV1fJ411S7ey",
+      "episodeCount": 2,
       "author": "老番茄",
       "description": "老番茄与朋友玩HEAVE HO!，合作秒变互坑，B站游戏区经久不衰的欢乐经典。",
       "cover": "https://i0.hdslb.com/bfs/archive/4dceb6a4e206c99b1788b3c6fcca08b7e4f29d05.jpg"
@@ -4507,6 +4905,32 @@
       "category": "游戏",
       "title": "【散人】国产悬疑惊悚《三伏》 旧时代三眼神童之谜（完结共6P）",
       "url": "https://www.bilibili.com/video/BV1M94y1i7ds",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "1.谜案"
+        },
+        {
+          "part": 2,
+          "title": "2.莲花局"
+        },
+        {
+          "part": 3,
+          "title": "3.录像厅"
+        },
+        {
+          "part": 4,
+          "title": "4.明镜台"
+        },
+        {
+          "part": 5,
+          "title": "5.救援"
+        },
+        {
+          "part": 6,
+          "title": "6.完结"
+        }
+      ],
       "author": "逍遥散人",
       "description": "国产悬疑游戏《三伏》全流程实况，旧时代三眼神童之谜。",
       "cover": "https://i0.hdslb.com/bfs/archive/ed2cba8037673df23714b625bb5316a9c6cfa2de.jpg"
@@ -4547,6 +4971,7 @@
       "category": "游戏",
       "title": "【C菌】凌晨2点，我进入了这家诡异的疗养院…《水银疗养院》全流程实况（完结）",
       "url": "https://www.bilibili.com/video/BV16GfJYkECR",
+      "episodeCount": 13,
       "author": "渗透之C君",
       "description": "动物世界悬疑解谜《水银疗养院》全流程实况，剧情上头。",
       "cover": "https://i2.hdslb.com/bfs/archive/1cf582565a119842e47fae3c81961bfb8ca9056b.jpg"
@@ -4667,6 +5092,16 @@
       "category": "游戏",
       "title": "脏 鱼 游 戏",
       "url": "https://www.bilibili.com/video/BV1Gv411G7E1",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "脏鱼游戏"
+        },
+        {
+          "part": 2,
+          "title": "密室傻手"
+        }
+      ],
       "author": "小潮院长",
       "description": "小潮院长的游戏精选：实况与解析兼具，游戏乐趣拉满。",
       "cover": "https://i1.hdslb.com/bfs/archive/e47d51f4036bbd5bbb016df26e58350856188f55.jpg"
@@ -4787,6 +5222,16 @@
       "category": "游戏",
       "title": "上海烛龙单机新作 |《古剑》首支预告片",
       "url": "https://www.bilibili.com/video/BV1WgYYzhEKw",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "上海烛龙单机新作 |《古剑》首支预告片"
+        },
+        {
+          "part": 2,
+          "title": "科隆游戏展英文版"
+        }
+      ],
       "author": "古剑",
       "description": "本视频所有画面均为实机录制，包含实机画面与过场动画，研发中画面不代表最终品质。 “生者为过客，死者为归人。天地一逆…",
       "cover": "https://i0.hdslb.com/bfs/archive/de225dd0f2574979924a649139c6403c818065ae.jpg"
@@ -5097,6 +5542,24 @@
       "category": "游戏",
       "title": "《原神》角色演示-「雷电将军：净土裁断」",
       "url": "https://www.bilibili.com/video/BV1kb4y1m7e7",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "《原神》角色演示-「雷电将军：净土裁断」"
+        },
+        {
+          "part": 2,
+          "title": "日-《原神》角色演示-「雷电将军：净土裁断」"
+        },
+        {
+          "part": 3,
+          "title": "英-《原神》角色演示-「雷电将军：净土裁断」"
+        },
+        {
+          "part": 4,
+          "title": "韩-《原神》角色演示-「雷电将军：净土裁断」"
+        }
+      ],
       "author": "原神",
       "description": "原神的游戏精选：《原神》角色演示-「雷电将军：净土裁断」",
       "cover": "https://i2.hdslb.com/bfs/archive/90360d9af206d16ebcea3d82eda4bd558ead69bc.jpg"
@@ -5157,6 +5620,7 @@
       "category": "游戏",
       "title": "【散人】国产恐怖精品《纸嫁衣》 拯救媳妇之旅（完结共4P）",
       "url": "https://www.bilibili.com/video/BV1Dy4y117Vs",
+      "episodeCount": 4,
       "author": "逍遥散人",
       "description": "逍遥散人的游戏精选：国产恐怖精品《纸嫁衣》 拯救媳妇之旅（完结共4P）",
       "cover": "https://i1.hdslb.com/bfs/archive/fb1a721f328988b35f962767fc34ab6bae671ab7.jpg"
@@ -5567,6 +6031,16 @@
       "category": "生活",
       "title": "【何同学】整理自己的生活（P2附库克采访）",
       "url": "https://www.bilibili.com/video/BV13v411v7Zo",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "整理自己的生活"
+        },
+        {
+          "part": 2,
+          "title": "和苹果CEO库克的采访"
+        }
+      ],
       "author": "老师好我叫何同学",
       "description": "制片：九老师 剪辑：贰_33、小纯 采访包装：小梦 动画：joyteeth 手绘海报：绵羊 感谢我姐我弟来我家贴纸…",
       "cover": "https://i2.hdslb.com/bfs/archive/c1fc748d3e30811ff2f0d4f2d7a77fb562966693.jpg"
@@ -6107,6 +6581,52 @@
       "category": "人文历史",
       "title": "《三国演义》（全集）",
       "url": "https://www.bilibili.com/video/BV1hx411e7KP",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "董卓乱权"
+        },
+        {
+          "part": 2,
+          "title": "煮酒论英雄"
+        },
+        {
+          "part": 3,
+          "title": "官渡之战"
+        },
+        {
+          "part": 4,
+          "title": "三顾茅庐"
+        },
+        {
+          "part": 5,
+          "title": "赤壁之战"
+        },
+        {
+          "part": 6,
+          "title": "三气周瑜"
+        },
+        {
+          "part": 7,
+          "title": "刘备入川"
+        },
+        {
+          "part": 8,
+          "title": "三足鼎立"
+        },
+        {
+          "part": 9,
+          "title": "火烧连营"
+        },
+        {
+          "part": 10,
+          "title": "六出祁山"
+        },
+        {
+          "part": 11,
+          "title": "三分归晋"
+        }
+      ],
       "author": "木鱼水心",
       "description": "木鱼微剧场长篇解读三国，适合想系统重温这部经典的观众慢慢看。",
       "cover": "https://i1.hdslb.com/bfs/archive/10cf90371680fd9ed6c3df9e95de74664554beb3.jpg"
@@ -6277,6 +6797,7 @@
       "category": "人文历史",
       "title": "史诗！10分钟从上古之战到溥仪退位，中国历史年表超燃影视化混剪！",
       "url": "https://www.bilibili.com/video/BV1n441127jG",
+      "episodeCount": 2,
       "author": "Director鹤唳云端",
       "description": "10分钟看完上下五千年，中国历史年表超燃混剪。",
       "cover": "https://i0.hdslb.com/bfs/archive/69fb175bafb6cbdaf1485b73b145781cd25ee9fe.png"
@@ -6467,6 +6988,7 @@
       "category": "人文历史",
       "title": "【央视纪录片】《读书的力量》（全5集）精品课",
       "url": "https://www.bilibili.com/video/BV1Pj411S7LW",
+      "episodeCount": 5,
       "author": "三味书院",
       "description": "三味书院的人文历史精选：以史为镜，读懂人物与时代的来龙去脉。",
       "cover": "https://i0.hdslb.com/bfs/archive/afc574331f4d9c8c6b61de681a33bd3589428019.png"
@@ -6977,6 +7499,20 @@
       "category": "短剧",
       "title": "逃出大英博物馆",
       "url": "https://www.bilibili.com/video/BV1qm4y1T7qp",
+      "episodes": [
+        {
+          "url": "https://www.bilibili.com/video/BV1qm4y1T7qp",
+          "title": "《逃出大英博物馆》第一集"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Yh4y1N7Ln",
+          "title": "《逃出大英博物馆》第二集"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Cp4y177tM",
+          "title": "《逃出大英博物馆》第三集"
+        }
+      ],
       "author": "煎饼果仔呀、夏天妹妹",
       "description": "化为人形的中华缠枝纹薄胎玉壶逃出大英博物馆，踏上归家之路。",
       "cover": "https://i0.hdslb.com/bfs/archive/c20fc9487bfca22689da7096cc6c0a8d9b5203a4.jpg"
@@ -6987,6 +7523,28 @@
       "category": "短剧",
       "title": "小年兽与捉妖师",
       "url": "https://www.bilibili.com/video/BV1C4421c7PY",
+      "episodes": [
+        {
+          "url": "https://www.bilibili.com/video/BV1C4421c7PY",
+          "title": "《小年兽与捉妖师》龙年篇第一集"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV12v421172y",
+          "title": "《小年兽与捉妖师》龙年篇第二集"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1K7421N77N",
+          "title": "《小年兽与捉妖师》龙年篇第三集：山水迢迢"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1YA4m137Su",
+          "title": "《小年兽与捉妖师》第四集：缘"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1KA4m137nV",
+          "title": "《小年兽与捉妖师》大型催泪现场"
+        }
+      ],
       "author": "夏天妹妹、煎饼果仔呀",
       "description": "年兽年小宝与捉妖师渡季穿越千年，探寻年兽传说的真相。",
       "cover": "https://i1.hdslb.com/bfs/archive/0913f9e20d6c78e1c4f95210e875c1a42eca8701.jpg"
@@ -7167,6 +7725,48 @@
       "category": "短剧",
       "title": "立志成为恶兽",
       "url": "https://www.bilibili.com/video/BV1iRtA6gEuc",
+      "episodes": [
+        {
+          "url": "https://www.bilibili.com/video/BV1iRtA6gEuc",
+          "title": "01 穿越成恶兽啦？！"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1xWtg6yEob",
+          "title": "02 牛爱花的贿赂"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1HXbP6sEBq",
+          "title": "03 回家看妈妈"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1wAeH6nEtB",
+          "title": "04 勇闯蜥蜴部落"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1j3hd6wE1w",
+          "title": "05 我有一个拯救村庄的计划"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1ucpG66E3u",
+          "title": "06 青竹宗与狗妖的智斗"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Bxnp6jEN9",
+          "title": "07 新武器等离子大炮！"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1mDWR6FExK",
+          "title": "08 仓鼠小弟的复仇"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1AuyUzqEux",
+          "title": "09 护送富贵进城（上）"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1rcUcz3EJb",
+          "title": "10 护送富贵进城（下）"
+        }
+      ],
       "author": "立志成为恶兽",
       "description": "UP原创动画，穿越成恶兽开局，第一集播放近五百万。",
       "cover": "https://i0.hdslb.com/bfs/archive/b3c2707e4a9a99c9f789af1cb4658d18cb1b967f.jpg"
@@ -7677,5 +8277,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:03:06+08:00"
+  "updatedAt": "2026-12-30T23:29:46+08:00"
 }
