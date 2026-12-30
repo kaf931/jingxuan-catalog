@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:58:17+08:00",
+  "updatedAt": "2026-12-30T16:03:06+08:00",
   "categories": [
     "美剧",
     "韩剧",
@@ -5339,6 +5339,76 @@
       "author": "詹妮弗·劳伦斯/安德鲁·巴特·费尔德曼",
       "description": "女子受雇勾引内向少年，却动了真感情。",
       "cover": "https://image.tmdb.org/t/p/w342/8Ox0C2kaH7yJlaBLKgq2PbDGLpJ.jpg"
+    },
+    {
+      "author": "布鲁克·艾略特/玛格丽特·赵",
+      "category": "美剧",
+      "cover": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/21292/season_1/0yDLbqailUu20r9i41VLJYIYsYeQQNIC7joimJXm.webp",
+      "description": "浅薄模特黛布车祸身亡，灵魂误入天才女律师简的身体，在法庭与新生活中学会用智慧与善良重活一次。",
+      "platform": "renren",
+      "section": "featured",
+      "title": "美女上错身 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/127"
+    },
+    {
+      "author": "金英光/吴正世/陆星材",
+      "category": "韩剧",
+      "cover": "https://artworks.thetvdb.com/banners/fanart/original/284747-1.jpg",
+      "description": "9岁、19岁、29岁、39岁四个男人同陷“九数”厄运，爱情与事业接连受挫的治愈喜剧。",
+      "platform": "renren",
+      "section": "featured",
+      "title": "九数少年",
+      "url": "https://mh.yichengwlkj.com/drama/11196"
+    },
+    {
+      "author": "玉森裕太/及川光博",
+      "category": "日剧",
+      "cover": "https://image.tmdb.org/t/p/w342/jIdshkSHx4UNBGYn9PAVSZEy1s9.jpg",
+      "description": "现代法式厨师阿健穿越战国失忆，凭厨艺成为织田信长御用主厨，以料理周旋乱世。",
+      "platform": "renren",
+      "section": "featured",
+      "title": "信长的主厨 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/3551"
+    },
+    {
+      "author": "堺雅人/多部未华子",
+      "category": "日剧",
+      "cover": "https://m.media-amazon.com/images/I/61nVJPfuHlL.jpg",
+      "description": "疫病使男子锐减，女将军家光与被迫还俗入大奥的僧人有功，揭开男女逆转大奥的诞生。",
+      "platform": "renren",
+      "section": "featured",
+      "title": "大奥～诞生",
+      "url": "https://mh.yichengwlkj.com/drama/4331"
+    },
+    {
+      "author": "提拉德·翁坡帕/波莉雀娅·彭娜妮可",
+      "category": "泰剧",
+      "cover": "https://image.tmdb.org/t/p/w342/liICMN1ZF6ksGEvbrXNKvC4TT5u.jpg",
+      "description": "目击毒品交易的会计师被活了两百年的吸血鬼富豪所救，月光下展开跨越生死的爱恋。",
+      "platform": "renren",
+      "section": "featured",
+      "title": "恒月之爱",
+      "url": "https://mh.yichengwlkj.com/drama/38046"
+    },
+    {
+      "author": "普提查·克瑟辛/艾丝特·苏普莉拉",
+      "category": "泰剧",
+      "cover": "https://artworks.thetvdb.com/banners/posters/329397-1.jpg",
+      "description": "工厂青年查农获提拔又与上司女儿相恋，却被嫉妒的继承人陷害入狱，爱情经受考验。",
+      "platform": "renren",
+      "section": "featured",
+      "title": "为了你",
+      "url": "https://mh.yichengwlkj.com/drama/4968"
+    },
+    {
+      "author": "劳伦斯·奥利弗/琼·方登",
+      "category": "电影",
+      "cover": "https://image.tmdb.org/t/p/w500/lG9Ay3HDO9AtlXIqVuyQGiJ03c4.jpg",
+      "description": "希区柯克经典：年轻妻子嫁入曼德雷庄园，活在亡妻丽贝卡阴影下，秘密逐渐浮出水面。",
+      "platform": "renren",
+      "section": "featured",
+      "title": "蝴蝶梦",
+      "url": "https://mh.yichengwlkj.com/drama/33820"
     }
   ]
 }

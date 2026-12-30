@@ -4937,8 +4937,478 @@
       "author": "eggkim / haerye",
       "description": "女儿们各怀心事，家庭悬疑层层反转。",
       "cover": "https://cdn.dongmanmanhua.cn/a8175191-986c-40de-97cd-5314254e434d.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "热血",
+      "title": "驭灵师",
+      "url": "https://www.kuaikanmanhua.com/web/topic/1781/",
+      "author": "时代漫王",
+      "description": "拖稿漫画家穿越进自己作品，化身光头配角王小明，以造物主视角改写命运。",
+      "cover": "https://tn1-f2.kkmh.com/image/241017/ySBoWU5Za.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "热血",
+      "title": "修真四万年（别名：星域四万年）",
+      "url": "https://www.kuaikanmanhua.com/web/topic/1252/",
+      "author": "三福动漫",
+      "description": "修真四万年，边境少年李耀在星际文明中崛起，燃烧生命照亮黑暗森林。",
+      "cover": "https://tn1-f2.kkmh.com/image/180305/ioqXumxk8.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "热血",
+      "title": "凹凸世界",
+      "url": "https://www.kuaikanmanhua.com/web/topic/6279/",
+      "author": "七创社",
+      "description": "少年金为找回姐姐、改变登格鲁星命运，参加能改写命运的凹凸大赛。",
+      "cover": "https://tn1-f2.kkmh.com/image/200324/6qCPgotYS.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "热血",
+      "title": "魔皇大管家",
+      "url": "https://www.kuaikanmanhua.com/web/topic/3615/",
+      "author": "夜枭（原著）+無二漫画",
+      "description": "魔皇卓一凡遭背叛重生，修为归零后成了没落家族大小姐的专属管家。",
+      "cover": "https://tn1-f2.kkmh.com/image/240202/VNPAyEEAX.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "热血",
+      "title": "拳击手",
+      "url": "https://www.dongmanmanhua.cn/BOY/quanjishou/list?title_no=1482",
+      "author": "JH",
+      "description": "天赋异禀的拳击手在擂台上崛起，辉煌背后是天赋带来的诅咒与代价。",
+      "cover": "https://cdn.dongmanmanhua.cn/a749972c-b32b-4327-b49c-a1fdad5e323a.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "热血",
+      "title": "复活男",
+      "url": "https://www.dongmanmanhua.cn/BOY/fuhuonan/list?title_no=1064",
+      "author": "蔡溶宅 / 金载瀚",
+      "description": "能无限复活的男人为守护重要之人，与邪恶组织展开至死方休的搏斗。",
+      "cover": "https://cdn.dongmanmanhua.cn/8aaf1e10-4487-405f-9530-af60c7c8c69f.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "热血",
+      "title": "灭亡之后的世界",
+      "url": "https://www.dongmanmanhua.cn/BOY/meiwangzhihoudeshijie/list?title_no=1872",
+      "author": "singNsong/S-Cynan / Undead Gamja",
+      "description": "巨塔与怪物降临世界，宰焕在伙伴纷纷回溯过去后，孤身冲向塔的顶层。",
+      "cover": "https://cdn.dongmanmanhua.cn/55c86368-e86a-496e-945a-4ce3a47ab851.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "热血",
+      "title": "金牌护卫",
+      "url": "https://www.dongmanmanhua.cn/BOY/jinpaihuwei/list?title_no=1528",
+      "author": "Cho Hyung Geun / ino",
+      "description": "重伤隐退的武林高手光勇为报恩重出江湖，助陷绝境的张家再战武林。",
+      "cover": "https://cdn.dongmanmanhua.cn/271234b8-8df9-45d1-9544-28a0cdaef2c8.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "冒险",
+      "title": "拾又之国",
+      "url": "https://www.kuaikanmanhua.com/web/topic/1784/",
+      "author": "第年秒",
+      "description": "因又与阿零经营拾人馆，深入怪物横行的圣洲营救遇险的探险家。",
+      "cover": "https://tn1-f2.kkmh.com/image/180124/qxrtxoc4i.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "冒险",
+      "title": "步天歌",
+      "url": "https://www.kuaikanmanhua.com/web/topic/2583/",
+      "author": "夏达",
+      "description": "双生兄妹被命运分开，一个修仙一个行走红尘，天劫将至时与天命相争。",
+      "cover": "https://tn1-f2.kkmh.com/image/200814/yRVlbPhSB.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "冒险",
+      "title": "圣墟",
+      "url": "https://www.kuaikanmanhua.com/web/topic/2940/",
+      "author": "辰东（原著）+常盘勇者",
+      "description": "地球复苏异果频现，楚风误入昆仑觉醒至尊人王血统，踏上修行之路。",
+      "cover": "https://tn1-f2.kkmh.com/image/181227/7L30DGCRf.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "冒险",
+      "title": "斗罗大陆外传唐门英雄传",
+      "url": "https://www.kuaikanmanhua.com/web/topic/3095/",
+      "author": "唐家三少（原著）+Asoul+RIGON",
+      "description": "神界被封印，唐三等唐门众神与强敌展开一场决定神界存亡的众神之战。",
+      "cover": "https://tn1-f2.kkmh.com/image/190115/GI7xWDYSt.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "冒险",
+      "title": "99强化木棍",
+      "url": "https://www.dongmanmanhua.cn/FANTASY/99qianghuamugun/list?title_no=2151",
+      "author": "红实 / jipely",
+      "description": "虚拟游戏里新手木棍竟被强化到+99，无能玩家靠它大杀四方逆袭。",
+      "cover": "https://cdn.dongmanmanhua.cn/a3afeb32-fa93-4673-867b-531dc5fc316a.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "冒险",
+      "title": "DICE-骰子",
+      "url": "https://www.dongmanmanhua.cn/FANTASY/dice/list?title_no=221",
+      "author": "尹炫晳",
+      "description": "自认人生失败的东太遇见神秘骰子游戏，靠点数改写命运与容貌人生。",
+      "cover": "https://cdn.dongmanmanhua.cn/c1b21e20-53c0-48dc-853c-6493b906ee12.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "冒险",
+      "title": "课后战争活动（放学后战争活动）",
+      "url": "https://www.dongmanmanhua.cn/FANTASY/kehouzhanzhenghuodong/list?title_no=1918",
+      "author": "河一权",
+      "description": "紫色球状生物袭击地球，青少年被编入预备军，拿起枪保卫家园。",
+      "cover": "https://cdn.dongmanmanhua.cn/38d70ebd-c2b4-4697-b65f-59504eb3b5c7.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "冒险",
+      "title": "冰川铁甲",
+      "url": "https://www.dongmanmanhua.cn/FANTASY/bingchuantiejia/list?title_no=1381",
+      "author": "Shin Hyungwuk / Kyungil Yang",
+      "description": "高中生姜贤在北极唤醒冰封的外星人与机器人，卷入两大外星势力之争。",
+      "cover": "https://cdn.dongmanmanhua.cn/15cb35f3-be10-4c5e-9d46-fa0a747483b1.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "冒险",
+      "title": "入手神话级专属装备",
+      "url": "https://www.dongmanmanhua.cn/FANTASY/rushoushenhuajizhuanshuzhuangbei/list?title_no=2240",
+      "author": "Jung SeonYul / Hess",
+      "description": "D级猎袭者宰轩获得神话级装备奥丁遗失之眼，重生逆天改命。",
+      "cover": "https://cdn.dongmanmanhua.cn/2419e0b1-cbfb-4792-a698-35dda7dcfed3.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "校园",
+      "title": "那年我们",
+      "url": "https://www.dongmanmanhua.cn/CAMPUS/nanianwomen/list?title_no=1898",
+      "author": "韩景察",
+      "description": "全校第一国延秀与倒数第一崔雄被迫搭档一个月，拍青春纪录片。",
+      "cover": "https://cdn.dongmanmanhua.cn/484171c0-e7c1-4ce7-9015-ab2e28a35c70.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "校园",
+      "title": "安娜拉苏玛娜拉(魔幻之音)",
+      "url": "https://www.dongmanmanhua.cn/CAMPUS/annalasumanala/list?title_no=1890",
+      "author": "河一权",
+      "description": "家境艰难的尹雅伊放弃魔术梦后，遇见神秘魔术师李乙重燃希望。",
+      "cover": "https://cdn.dongmanmanhua.cn/d7741550-6d88-41d6-89ae-eb06547a9dfc.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "校园",
+      "title": "随便的校园恋爱",
+      "url": "https://www.dongmanmanhua.cn/CAMPUS/suibiandexiaoyuanlianai/list?title_no=2245",
+      "author": "Gong Cheol Jin",
+      "description": "大学生夏赟旅行中拒绝强温表白，开学后却在同一社团与他重逢。",
+      "cover": "https://cdn.dongmanmanhua.cn/b8ae2850-2eeb-434f-a2b1-04ecd2526ec5.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "校园",
+      "title": "半鬼",
+      "url": "https://www.dongmanmanhua.cn/CAMPUS/bangui/list?title_no=1699",
+      "author": "世静",
+      "description": "能感知鬼的夏延遇见不知是人是鬼的厚安，校园里怪事接连发生。",
+      "cover": "https://cdn.dongmanmanhua.cn/98db66be-2196-436a-8419-51fd05fa9e14.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "校园",
+      "title": "姐妹战争",
+      "url": "https://www.dongmanmanhua.cn/CAMPUS/jiemeizhanzheng/list?title_no=2284",
+      "author": "淇萌琪",
+      "description": "两名天才少女为争夺校园唯一的第一名，展开致命的竞争与较量。",
+      "cover": "https://cdn.dongmanmanhua.cn/fe58d358-63c9-4dd0-b98b-9fbaafcfe8bd.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "校园",
+      "title": "仲夏，夜之梦",
+      "url": "https://www.dongmanmanhua.cn/CAMPUS/zhongxiayezhimeng/list?title_no=1752",
+      "author": "KIM SUBAK / KAN",
+      "description": "实习教师韩仲夏是梦境丘比特，却被清醒梦学生朴时雨撞破秘密。",
+      "cover": "https://cdn.dongmanmanhua.cn/36199d1a-e9be-4dbd-820d-a284aeb4da55.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "恋爱",
+      "title": "朝花惜时",
+      "url": "https://www.kuaikanmanhua.com/web/topic/616/",
+      "author": "壳小杀／夏天岛+左小翎／夏天岛",
+      "description": "沉默高中生与夜店王子竟是同一人，女主在两种面孔间心动摇摆。",
+      "cover": "https://tn1-f2.kkmh.com/image/160222/03wkn35ez.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "恋爱",
+      "title": "薄荷之夏",
+      "url": "https://www.kuaikanmanhua.com/web/topic/720/",
+      "author": "火禾",
+      "description": "童夕回到小镇重遇青梅竹马林南一，旧阴影让青涩暗恋苦涩难言。",
+      "cover": "https://tn1-f2.kkmh.com/image/180518/f14slnokb.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "恋爱",
+      "title": "偷偷藏不住",
+      "url": "https://www.kuaikanmanhua.com/web/topic/11059/",
+      "author": "竹已（原著）+北笔工作室",
+      "description": "桑稚暗恋哥哥的朋友段嘉许，七岁年龄差下藏了多年的心意渐渐发芽。",
+      "cover": "https://tn1-f2.kkmh.com/image/240913/QgeuIpDoc.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "恋爱",
+      "title": "内向男女",
+      "url": "https://www.dongmanmanhua.cn/LOVE/neixiangnannv/list?title_no=2625",
+      "author": "NA",
+      "description": "人气爆棚的隐性社恐与毫无存在感的超内向者，两个i人试着靠近彼此。",
+      "cover": "https://cdn.dongmanmanhua.cn/e25421f6-7dd7-4c7f-b8a0-f3ec15ceb7b3.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "恋爱",
+      "title": "此生，请多关照",
+      "url": "https://www.dongmanmanhua.cn/LOVE/cishengqingduoguanzhao/list?title_no=1517",
+      "author": "李惠",
+      "description": "带着前世记忆转世的珠媛为再遇真爱书何，入职他的家族企业。",
+      "cover": "https://cdn.dongmanmanhua.cn/c03723b6-800a-4887-8a85-01cd22875b1c.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "恋爱",
+      "title": "解禁男女",
+      "url": "https://www.dongmanmanhua.cn/LOVE/jiejinnannv/list?title_no=1913",
+      "author": "冬",
+      "description": "快递拿错引发误会，癖好特殊的男人遇见梦寐以求的“主人”，职场恋爱开启。",
+      "cover": "https://cdn.dongmanmanhua.cn/127b4a82-ca61-4a44-82c1-d5a6c2da751d.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "恋爱",
+      "title": "零分偶像",
+      "url": "https://www.kuaikanmanhua.com/web/topic/363/",
+      "author": "青庭",
+      "description": "当红偶像被曝零分回大学重修，遇见贫穷学霸女，地位悬殊的恋爱展开。",
+      "cover": "https://tn1-f2.kkmh.com/image/210610/DMxbWbOAC.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "治愈",
+      "title": "我家大师兄脑子有坑",
+      "url": "https://www.kuaikanmanhua.com/web/topic/445/",
+      "author": "凌宇沫",
+      "description": "穿越修真世界却发现自己不是主角，东方纤云只想活下去远离坑爹剧情。",
+      "cover": "https://tn1-f2.kkmh.com/image/191218/uJ18BkEWc.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "治愈",
+      "title": "安妮和王小明",
+      "url": "https://www.kuaikanmanhua.com/web/topic/8/",
+      "author": "伟大的安妮",
+      "description": "女神经安妮与冷酷死鱼眼王小明的真实恋爱日常，爆笑又治愈。",
+      "cover": "https://tn1-f2.kkmh.com/image/161229/5zg8nzck5.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "治愈",
+      "title": "叫我森先生",
+      "url": "https://www.kuaikanmanhua.com/web/topic/96/",
+      "author": "森先生",
+      "description": "森先生的神经日常短篇集，脑洞大开的搞笑梗一波接一波。",
+      "cover": "https://tn1-f2.kkmh.com/image/170122/gizjfq2o9.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "治愈",
+      "title": "绘心一笑",
+      "url": "https://www.kuaikanmanhua.com/web/topic/129/",
+      "author": "草木虫",
+      "description": "简短有趣的脑洞小漫画合辑，考验读图能力，博君一笑。",
+      "cover": "https://tn1-f2.kkmh.com/image/170206/7j25ytqcn.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "治愈",
+      "title": "中二部的日常",
+      "url": "https://www.kuaikanmanhua.com/web/topic/135/",
+      "author": "宣哲",
+      "description": "一个腐男和一个直女的中二生活就此展开，搞笑日常治愈又下饭。",
+      "cover": "https://tn1-f2.kkmh.com/image/180706/V3sNu2Dn1.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "治愈",
+      "title": "摩登三国",
+      "url": "https://www.dongmanmanhua.cn/COMEDY/modengsanguo/list?title_no=1344",
+      "author": "无敌PINK / YiLee",
+      "description": "假如东汉英雄人人都有手机，全新视角重讲三国群雄日常。",
+      "cover": "https://cdn.dongmanmanhua.cn/c4cab671-78d7-4df5-911d-619ec4d55fcc.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "治愈",
+      "title": "我的傻大个男友",
+      "url": "https://www.dongmanmanhua.cn/COMEDY/shadage/list?title_no=1115",
+      "author": "鱼丸",
+      "description": "199厘米男友与158厘米女友的最萌身高差，甜蜜日常虐狗不断。",
+      "cover": "https://cdn.dongmanmanhua.cn/00cc6188-61e2-4cf3-be33-bc411fa0350a.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "治愈",
+      "title": "僵尸奶爸",
+      "url": "https://www.dongmanmanhua.cn/COMEDY/jiangshinaiba/list?title_no=1324",
+      "author": "昌",
+      "description": "女儿被咬成僵尸却只敢咬爸爸，萌系僵尸一家的生存日常。",
+      "cover": "https://cdn.dongmanmanhua.cn/8a8309e9-701f-4fae-8c1d-5d7dd82e88c1.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "治愈",
+      "title": "燕山派与百花门",
+      "url": "https://www.kuaikanmanhua.com/web/topic/650/",
+      "author": "剧象漫画+名物观世正宗刀",
+      "description": "因领地结仇的两个门派撕到第四代，竟撕出了恋爱的火花。",
+      "cover": "https://tn1-f2.kkmh.com/image/191219/jOOhB4QsG.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "推理",
+      "title": "怪奇实录",
+      "url": "https://www.kuaikanmanhua.com/web/topic/178/",
+      "author": "妖春桥",
+      "description": "发生在身边的奇异事件中短篇合辑，结局总有意想不到的反转。",
+      "cover": "https://tn1-f2.kkmh.com/image/210705/rQLuLBeBS.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "推理",
+      "title": "人类进化论",
+      "url": "https://www.kuaikanmanhua.com/web/topic/1135/",
+      "author": "祝耕夫",
+      "description": "诡异悬疑系列故事，细思极恐中探讨人性与进化的阴暗面。",
+      "cover": "https://tn1-f2.kkmh.com/image/180706/36byRD0YD.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "推理",
+      "title": "山林怪谈",
+      "url": "https://www.kuaikanmanhua.com/web/topic/1096/",
+      "author": "山林界",
+      "description": "诡异大雾笼罩城市，怪物与异事藏身雾中，恐怖系列故事展开。",
+      "cover": "https://tn1-f2.kkmh.com/image/170505/s3hje8wlz.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "推理",
+      "title": "傀园",
+      "url": "https://www.kuaikanmanhua.com/web/topic/3171/",
+      "author": "BING",
+      "description": "少年千禧在阴森博物馆工作，每件藏品背后都藏着人性黑暗故事。",
+      "cover": "https://tn1-f2.kkmh.com/image/190118/aQAvajSpE.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "推理",
+      "title": "未知代码",
+      "url": "https://www.kuaikanmanhua.com/web/topic/1707/",
+      "author": "carnby+HOOPA",
+      "description": "致命代码在人间传播引发惨案，少年尹杰被卷入对抗未知代码之战。",
+      "cover": "https://tn1-f2.kkmh.com/image/200430/EDSjPdOJo.webp-w750.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "推理",
+      "title": "地狱公使",
+      "url": "https://www.dongmanmanhua.cn/SUSPENSE/diyugongshi/list?title_no=1627",
+      "author": "延尚昊 / 崔圭硕",
+      "description": "超自然现象降临，怪物行刑开启人性炼狱，奇迹还是诅咒引人深思。",
+      "cover": "https://cdn.dongmanmanhua.cn/2cf83355-06d7-43d8-ae0e-c3c2472233c8.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "推理",
+      "title": "ISLAND",
+      "url": "https://www.dongmanmanhua.cn/SUSPENSE/island/list?title_no=1953",
+      "author": "尹仁完 / Kyungil Yang",
+      "description": "富家女元美瑚在济州岛成为恶鬼猎物，被谜一样的驱魔师救下。",
+      "cover": "https://cdn.dongmanmanhua.cn/7e44c4b6-4514-4190-96d7-3d8a1cc5372b.jpg"
+    },
+    {
+      "platform": "comic",
+      "section": "featured",
+      "category": "推理",
+      "title": "默视的网红",
+      "url": "https://www.dongmanmanhua.cn/SUSPENSE/moshidewanghong/list?title_no=1846",
+      "author": "赵石",
+      "description": "希宇用手机记录小区巨蛋孵化怪物，诡异事件一步步逼近他的家。",
+      "cover": "https://cdn.dongmanmanhua.cn/6fd00613-8e9f-4c06-b5c5-3965d4f00684.jpg"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:58:17+08:00"
+  "updatedAt": "2026-12-30T16:03:06+08:00"
 }

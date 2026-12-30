@@ -6599,8 +6599,378 @@
       "author": "李杰",
       "description": "李杰分享价值投资体系与散户进阶之路。",
       "cover": "https://cdn.weread.qq.com/weread/cover/13/yuewen_935891/t6_yuewen_9358911693472403.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "文学",
+      "title": "莎士比亚四大经典悲剧",
+      "url": "https://weread.qq.com/web/bookDetail/aed32810813ab714cg019c2b",
+      "author": "[英]莎士比亚",
+      "description": "哈姆雷特、奥赛罗、李尔王、麦克白四剧合集，复仇、嫉妒、权力与野心的人性悲剧。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/71/cpPlatform_3vqnxt4Hcp3XKEBThKZubR/t6_cpPlatform_3vqnxt4Hcp3XKEBThKZubR.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "文学",
+      "title": "荷马史诗《伊利亚特》（罗念生全集·第六卷）",
+      "url": "https://weread.qq.com/web/bookDetail/58f32590718b66a158fc59f",
+      "author": "[古希腊]荷马",
+      "description": "罗念生、王焕生译本，特洛伊战争最后五十天，阿基琉斯之怒牵动希腊联军命运。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/4/YueWen_25912993/t6_YueWen_25912993.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "历史",
+      "title": "水浒寻宋",
+      "url": "https://weread.qq.com/web/bookDetail/9e9327c071efbe529e9f17d",
+      "author": "虞云国",
+      "description": "以《水浒传》为线索，考证宋代市肆、游艺、器物与风俗，还原两宋市民生活百态。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/92/YueWen_32489042/t6_YueWen_32489042.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "科普",
+      "title": "事实（比尔·盖茨推荐）",
+      "url": "https://weread.qq.com/web/bookDetail/14b3246071831d1514b1198",
+      "author": "汉斯·罗斯林 欧拉·罗斯林 安娜·罗斯林·罗朗德",
+      "description": "用全球数据纠正一分为二、负面思维等十大本能，实事求是地看世界变化。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/57/YueWen_25369877/t6_YueWen_25369877.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "计算机",
+      "title": "编程之美",
+      "url": "https://weread.qq.com/web/bookDetail/20432b605a7f7a204dd47db",
+      "author": "《编程之美》小组",
+      "description": "约60道算法与程序设计题，从游戏、数字、结构与数学问题训练分析与求解。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/19/YueWen_687994/t6_YueWen_687994.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "历史",
+      "title": "血酬定律：中国历史中的生存游戏",
+      "url": "https://weread.qq.com/web/bookDetail/8d4328f05c90ef8d48685a7",
+      "author": "吴思",
+      "description": "以“血酬”解释暴力掠夺的成本收益，剖析命价、匪变与中国历史的生存法则。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/22/YueWen_823535/t6_YueWen_823535.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "历史",
+      "title": "祥瑞：王莽和他的时代",
+      "url": "https://weread.qq.com/web/bookDetail/e3e323f07277072de3eda5b",
+      "author": "张向荣",
+      "description": "从祥瑞谶纬切入王莽崛起与新朝建立，重审西汉末年的儒家政治与时代危机。",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/53/41355053/t6_41355053.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "历史",
+      "title": "经纬华夏（历史学家许倬云的集大成之作）",
+      "url": "https://weread.qq.com/web/bookDetail/c02329a0811e7ed11g0121ae",
+      "author": "许倬云",
+      "description": "从世界看中国、再从中国看世界，五千年华夏文明成长成型的长程叙述。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/67/cpplatform_a9sazckznjj4np8ggvaglz/t6_cpplatform_a9sazckznjj4np8ggvaglz1694758919.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "传记",
+      "title": "我的前半生（九项奥斯卡大奖电影《末代皇帝》原著）",
+      "url": "https://weread.qq.com/web/bookDetail/56632ec0717d11fa566d310",
+      "author": "[清]爱新觉罗·溥仪",
+      "description": "末代皇帝自传：登极退位、天津客寓、伪满十四年到特赦成为普通公民。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/32/YueWen_24973818/t6_YueWen_24973818.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "传记",
+      "title": "沈醉回忆录（全5册）",
+      "url": "https://weread.qq.com/web/bookDetail/90e32670813ab71a5g010b6c",
+      "author": "沈醉",
+      "description": "军统生涯、战犯改造与特赦后三十年，亲历者笔下的民国特务系统内幕。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/91/cpPlatform_3300028530/t6_cpPlatform_3300028530.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "传记",
+      "title": "超越好奇",
+      "url": "https://weread.qq.com/web/bookDetail/1d132f10813ab7be1g0165d4",
+      "author": "周鸿祎 范海涛",
+      "description": "360创办人周鸿祎自述：3721、雅虎中国、奇虎360与3Q大战的创业历程。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/74/cpplatform_64ezgqqnkux5y5krhg3cu1/t6_cpplatform_64ezgqqnkux5y5krhg3cu11680852693.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "心理",
+      "title": "越过内心那座山：12个普遍心理问题的自我疗愈",
+      "url": "https://weread.qq.com/web/bookDetail/ad3326c0813ab6d9fg012c85",
+      "author": "[美]伊迪丝·伊娃·埃格尔",
+      "description": "奥斯维辛幸存的心理学家剖析12种心灵牢笼：受害者心态、内疚、悲伤与不宽恕。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/32/3300018232/t6_3300018232.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "心理",
+      "title": "我们内心的冲突",
+      "url": "https://weread.qq.com/web/bookDetail/0e132ce05cf89d0e1707c1d",
+      "author": "卡伦·霍妮",
+      "description": "霍妮成熟之作：内心相互矛盾的态度如何形成冲突，及其失败的解决方式。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/85/YueWen_850077/t6_YueWen_850077.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "计算机",
+      "title": "C Primer Plus（第6版）中文版【最新修订版】",
+      "url": "https://weread.qq.com/web/bookDetail/a99327c071d07b0da996784",
+      "author": "史蒂芬·普拉达",
+      "description": "C语言经典教材：数据类型、指针、内存管理、文件I/O与高级数据表示，附练习。",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/205/30440205/t6_30440205.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "计算机",
+      "title": "SQL进阶教程（第2版）",
+      "url": "https://weread.qq.com/web/bookDetail/bd632340718ff622bd6a540",
+      "author": "[日]MICK",
+      "description": "CASE、窗口函数、自连接与EXISTS的进阶用法，及关系模型与集合论的理论基础。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/43/yuewen_26211874/t6_yuewen_262118741719824400.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "心理",
+      "title": "热锅上的家庭：家庭问题背后的心理真相",
+      "url": "https://weread.qq.com/web/bookDetail/7d032f4072908c847d022ba",
+      "author": "奥古斯都·纳皮尔 卡尔·惠特克",
+      "description": "家庭治疗经典：以布莱斯一家的危机，揭示家庭系统、三角关系与原生家庭影响。",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/588/43027588/t6_43027588.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "经济管理",
+      "title": "货币的非国家化",
+      "url": "https://weread.qq.com/web/bookDetail/8fc32070811e1a608g01850e",
+      "author": "弗里德里希·哈耶克",
+      "description": "哈耶克晚年专著：主张废除中央银行垄断，允许私人发行货币并自由竞争。",
+      "cover": "https://cdn.weread.qq.com/outpic/768/3000007768.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "传记",
+      "title": "陈寅恪的最后二十年",
+      "url": "https://weread.qq.com/web/bookDetail/ace32840726918fdace66d6",
+      "author": "陆键东",
+      "description": "据档案与采访写陈寅恪1949—1969年后半生，及其晚年作品的内心世界。",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/109/40442109/t6_40442109.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "传记",
+      "title": "黄河青山",
+      "url": "https://weread.qq.com/web/bookDetail/c8d32a70811e503f1g011cb9",
+      "author": "黄仁宇",
+      "description": "黄仁宇回忆录：从军、赴美求学与治史生涯，兼述其大历史观的形成。",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/991/840991/t6_840991.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "历史",
+      "title": "三国争霸（全三册）",
+      "url": "https://weread.qq.com/web/bookDetail/ff932010813ab7bdfg012f80",
+      "author": "渤海小吏",
+      "description": "以14场战争与政变串联汉末三国，配130余幅地图剖析决策与政治生态。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/20/cpplatform_n2g8fnd9eu4fj5fssec8sy/t6_cpplatform_n2g8fnd9eu4fj5fssec8sy1680848708.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "历史",
+      "title": "二千年间",
+      "url": "https://weread.qq.com/web/bookDetail/9ee32080813aba048g015683",
+      "author": "胡绳",
+      "description": "胡绳早年史论，从皇权、官僚、军队与农民看秦至清末两千年制度。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/89/cpplatform_amtpfwktte2vjfwzjdu3am/t6_cpplatform_amtpfwktte2vjfwzjdu3am1749460396.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "心理",
+      "title": "恰如其分的自尊",
+      "url": "https://weread.qq.com/web/bookDetail/664321c0811e329e9g014c6c",
+      "author": "克里斯托弗·安德烈 弗朗索瓦·勒洛尔",
+      "description": "法国精神科医生解析自尊的形成、类型与失衡，附自测与调适方法。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/1/cpplatform_7jy3m9bqzwsik3piawclru/t6_cpplatform_7jy3m9bqzwsik3piawclru1702018650.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "科普",
+      "title": "女士品茶（新版）",
+      "url": "https://weread.qq.com/web/bookDetail/997328307239e753997d337",
+      "author": "[美]戴维·萨尔斯伯格",
+      "description": "从品茶实验讲起的统计学史：费希尔、皮尔逊等人如何革新科学方法。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/81/yuewen_37349203/t6_yuewen_373492031753783500.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "历史",
+      "title": "古罗马帝国的辉煌",
+      "url": "https://weread.qq.com/web/bookDetail/f36321a0811e7eba0g010783",
+      "author": "赵林",
+      "description": "赵林讲罗马从王政、共和到帝国的兴衰，及法律、宗教与建筑遗产。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/87/cpplatform_ovkjdfschpwub5k5iwhqnx/t6_cpplatform_ovkjdfschpwub5k5iwhqnx1692003528.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "科普",
+      "title": "芯片战争：世界最关键技术的争夺战（财之道丛书）",
+      "url": "https://weread.qq.com/web/bookDetail/ddb32cf0813ab7e63g014bab",
+      "author": "克里斯·米勒",
+      "description": "半导体产业发展与大国竞争史，从集成电路发明到光刻与供应链博弈。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/82/cpplatform_7fknrczhjmrhcrf8vygbvx/t6_cpplatform_7fknrczhjmrhcrf8vygbvx1686134532.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "经济管理",
+      "title": "第五项修炼：学习型组织的艺术与实践",
+      "url": "https://weread.qq.com/web/bookDetail/c7432150813ab83dbg0118f2",
+      "author": "彼得·圣吉",
+      "description": "以系统思考为核心的学习型组织经典，兼论共同愿景、心智模式与团队学习。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/77/cpplatform_bbdk3lfhmbprws5gknyhkl/t6_cpplatform_bbdk3lfhmbprws5gknyhkl1698042344.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "历史",
+      "title": "菊与刀",
+      "url": "https://weread.qq.com/web/bookDetail/e4e3228072768078e4eac3b",
+      "author": "鲁思·本尼迪克特",
+      "description": "二战末期的人类学经典，以耻感文化与等级制解析日本社会与性格。",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/568/41320568/t6_41320568.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "传记",
+      "title": "这个世界会好吗？梁漱溟晚年口述",
+      "url": "https://weread.qq.com/web/bookDetail/38632660811e584b2g0183c1",
+      "author": "梁漱溟 艾恺",
+      "description": "1980年艾恺专访梁漱溟的口述记录，谈儒释道、乡建与近代人物交往。",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/248/23244248/t6_23244248.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "传记",
+      "title": "四十自述",
+      "url": "https://weread.qq.com/web/bookDetail/79a321905e1afa79ab6e580",
+      "author": "胡适",
+      "description": "胡适唯一亲笔自传，记求学、留学与文学革命前的思想形成。",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/410/924410/t6_924410.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "心理",
+      "title": "社会性动物（第12版）",
+      "url": "https://weread.qq.com/web/bookDetail/fcb322c071f3f438fcb5e8c",
+      "author": "艾略特·阿伦森 乔舒亚·阿伦森",
+      "description": "社会心理学经典教材，以实验研究从众、说服、偏见与自我辩护。",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/984/32764984/t6_32764984.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "计算机",
+      "title": "浪潮将至（比尔·盖茨推荐）",
+      "url": "https://weread.qq.com/web/bookDetail/5ee32670813ab95cfg019619",
+      "author": "[英]穆斯塔法·苏莱曼 [英]迈克尔·巴斯卡尔",
+      "description": "DeepMind联合创始人论AI、合成生物与量子技术的扩散及遏制难题。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/92/cpplatform_nlqvbdiqilsmwiefwxbrx3/t6_cpplatform_nlqvbdiqilsmwiefwxbrx31731659348.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "经济管理",
+      "title": "重组与突破",
+      "url": "https://weread.qq.com/web/bookDetail/67e32950813ab8db0g017351",
+      "author": "黄奇帆",
+      "description": "黄奇帆以重庆企业与行业重组案例，讲资源配置与体制机制创新。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/18/cpplatform_4rn7tgcf8lnc1sszpsp2up/t6_cpplatform_4rn7tgcf8lnc1sszpsp2up1715913170.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "经济管理",
+      "title": "宁向东讲公司治理：共生的智慧",
+      "url": "https://weread.qq.com/web/bookDetail/5a132cb0723ebaa55a17c53",
+      "author": "宁向东",
+      "description": "清华教授20讲公司治理：股权结构、董事会、激励与上市治理机制。",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/445/37665445/t6_37665445.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "历史",
+      "title": "牛津第一次世界大战史",
+      "url": "https://weread.qq.com/web/bookDetail/456321a07239fc524567295",
+      "author": "休·斯特罗恩",
+      "description": "牛津一战全景史，兼及战场、经济动员、女性与殖民地觉醒。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/80/YueWen_37354578/t6_YueWen_37354578.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "历史",
+      "title": "情为何物（原名《明清社会性爱风气》）",
+      "url": "https://weread.qq.com/web/bookDetail/7a932c20813abc4fbg013460",
+      "author": "吴存存",
+      "description": "以家规、笔记、小说与禁毁文献研究明清性别、情感与社会风气。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/21/cpplatform_inp7jkftdt5zvszxpqppx6/t6_cpplatform_inp7jkftdt5zvszxpqppx61795674888.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "历史",
+      "title": "文明以止：上古的天文、思想与制度",
+      "url": "https://weread.qq.com/web/bookDetail/324329f0813ab71bfg014747",
+      "author": "冯时",
+      "description": "以天文考古学重建上古宇宙观、政治与祭祀制度，阐释中国文化之源。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/77/cpPlatform_9Ui7BMj4DytYxipCSPdSqZ/t6_cpPlatform_9Ui7BMj4DytYxipCSPdSqZ.jpg"
+    },
+    {
+      "platform": "books",
+      "section": "featured",
+      "category": "心理",
+      "title": "心理学通识",
+      "url": "https://weread.qq.com/web/bookDetail/0a43248071fc16c70a4bfba",
+      "author": "刘嘉",
+      "description": "北大心理学者以32个概念与20个实验，系统介绍自我、专念与幸福研究。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/12/YueWen_33298119/t6_YueWen_33298119.jpg"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:58:17+08:00"
+  "updatedAt": "2026-12-30T16:03:06+08:00"
 }

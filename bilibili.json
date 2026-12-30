@@ -7410,8 +7410,272 @@
       "description": "中传MFA结课作品，需看两遍的反转结构，催泪口碑突出。",
       "cover": "https://i0.hdslb.com/bfs/archive/38bfb2783c824fe4bbb5586e666b56d4dbbe9dc7.jpg",
       "duration": 942
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "都2025年了，为14亿人供电，还难吗？【4K】",
+      "url": "https://www.bilibili.com/video/BV1VkwqeoE1u",
+      "author": "星球研究所",
+      "description": "星球研究所与国网江苏电力联合制作，拆解14亿人用电背后的发电、输电与调度系统。",
+      "cover": "https://i0.hdslb.com/bfs/archive/2c515765316b27587470bef56677786ec42edee7.jpg",
+      "duration": 722
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "能量守恒问题",
+      "url": "https://www.bilibili.com/video/BV1nT411A7M7",
+      "author": "不刷题的吴姥姥",
+      "description": "吴姥姥用日常实验讲清能量守恒：能量不会凭空产生或消失，只会转化与转移。",
+      "cover": "https://i1.hdslb.com/bfs/archive/4991e577aa6c8b410f5a1aa744e2d2b5465df18d.jpg",
+      "duration": 149
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "真能装！！浙江宁波舟山港，如何成为世界最大港口？【星球4K】《超级风景 超级工程》S02E06",
+      "url": "https://www.bilibili.com/video/BV1yW4y1L7wA",
+      "author": "星球研究所",
+      "description": "宁波舟山港为何能成为世界最大港口：航道、泊位与集装箱吞吐的运转逻辑。",
+      "cover": "https://i0.hdslb.com/bfs/archive/38f14d66172c1c067464da4aa5bf3a36b37c9c23.jpg",
+      "duration": 793
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "这几年，电视画质为什么变差了...",
+      "url": "https://www.bilibili.com/video/BV1acmCBtEst",
+      "author": "影视飓风",
+      "description": "电视越看越鲜艳却越不真实，影视飓风聊画质优化如何偏离创作者本意。",
+      "cover": "https://i2.hdslb.com/bfs/archive/2ca10436a2d9343d6b03739dd9914edfef021a07.jpg",
+      "duration": 713
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "旗舰手机芯片大横评：苹果高通发哥玄戒谁最强？",
+      "url": "https://www.bilibili.com/video/BV1kMxM6FECM",
+      "author": "极客湾Geekerwan",
+      "description": "六款旗舰芯片同场实测能效，苹果、高通、联发科、玄戒、麒麟与Tensor横向对比。",
+      "cover": "https://i1.hdslb.com/bfs/archive/a5504c58614fd9d4890ab2fa11d50b49dd303fcc.jpg",
+      "duration": 3435
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "iPhone 18 Pro 评测：献祭手感，换回超强性能和续航",
+      "url": "https://www.bilibili.com/video/BV1ghec66Eau",
+      "author": "钟文泽",
+      "description": "钟文泽实测iPhone 18 Pro：机身手感让步后，性能与续航换来了多少提升。",
+      "cover": "https://i0.hdslb.com/bfs/archive/b03413f005aa0cd7224f5145025b1bf6620d80c1.jpg",
+      "duration": 1164
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "Vlog｜在北海道做了一场不愿醒来的梦｜4K杜比视界",
+      "url": "https://www.bilibili.com/video/BV1xF4m1L7Q2",
+      "author": "Linksphotograph",
+      "description": "Links的北海道冬季Vlog下集，雪原、车站与小镇日常以4K杜比视界呈现。",
+      "cover": "https://i2.hdslb.com/bfs/archive/f2f7d436bc063135602fc2af07acbecd4dec3816.jpg",
+      "duration": 1470
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "这是今年最漂亮的相机！哈苏907X & CFV 100C相机评测｜LinksTV",
+      "url": "https://www.bilibili.com/video/BV1jb4y1A79R",
+      "author": "Linksphotograph",
+      "description": "哈苏907X与CFV 100C评测，从复古机身设计聊到一亿像素中画幅的实际体验。",
+      "cover": "https://i1.hdslb.com/bfs/archive/a290edef78ae1e4b08f2cf43a97aec5e161388c1.jpg",
+      "duration": 1561
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "简直绝了！推荐3位把梦境融入风景的摄影师",
+      "url": "https://www.bilibili.com/video/BV1VM411v7C4",
+      "author": "Thomas看看世界",
+      "description": "Thomas推荐三位后期合成风景摄影师，讨论梦境拼贴如何避免元素堆砌。",
+      "cover": "https://i0.hdslb.com/bfs/archive/cad22bfb7b55bff2286ea3ebf07ff70c52ab2fc6.jpg",
+      "duration": 393
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "中国古诗词动漫 ·《相思》（上）",
+      "url": "https://www.bilibili.com/video/BV1qs411a72T",
+      "author": "中国唱诗班创作团队",
+      "description": "中国唱诗班手绘短片，以王维《相思》写王初桐与六娘青梅竹马却无缘厮守。",
+      "cover": "https://i2.hdslb.com/bfs/archive/0c52477a4ea70156e9c9c11789d0ecd144fece1c.jpg",
+      "duration": 585
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "B界等级修仙传2.0",
+      "url": "https://www.bilibili.com/video/BV14K4y1P7QZ",
+      "author": "进击的金厂长",
+      "description": "进击的金厂长沙雕仙侠动画续作，把B站等级体系改写成修仙宗门的晋升闹剧。",
+      "cover": "https://i2.hdslb.com/bfs/archive/a0d5c01c56526dc144fed342eecf8c23877171d1.jpg",
+      "duration": 426
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【第五届寻光小宇宙奖】制作耗时3年，个人原创科幻短片《余象(MIND TRICK)》",
+      "url": "https://www.bilibili.com/video/BV18G4y1c7kk",
+      "author": "-MV8-",
+      "description": "MV8历时近三年独立完成的科幻短片，星际地下物流配送生物组织引发奇遇。",
+      "cover": "https://i1.hdslb.com/bfs/archive/46274c6ad3398b00606bf5e9bfa31a5ebef934a8.jpg",
+      "duration": 869
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "【小高姐】青椒牛肉 如何炒出嫩滑的牛肉",
+      "url": "https://www.bilibili.com/video/BV1A7411a7cu",
+      "author": "小高姐的魔法调料",
+      "description": "小高姐拆解青椒牛肉：盐水、小苏打与淀粉如何让牛肉片炒得嫩滑不柴。",
+      "cover": "https://i0.hdslb.com/bfs/archive/a7095653952c5ad182b57f455b5673836b65748c.jpg",
+      "duration": 244
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "【深夜小摊】凌晨的宵夜和故事",
+      "url": "https://www.bilibili.com/video/BV1Px41167Yy",
+      "author": "盗月社食遇记",
+      "description": "盗月社早期深夜小摊记录，凌晨宵夜摊前食客与摊主的故事。",
+      "cover": "https://i0.hdslb.com/bfs/archive/dc65eaadb030867916b7ae629e523819af983887.jpg",
+      "duration": 432
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "一期带你学会煮饭，9道中国人都知道的人生家常菜 2.0",
+      "url": "https://www.bilibili.com/video/BV1gT421z7tH",
+      "author": "泡厨房的顾小胖",
+      "description": "顾小胖一期讲九道网友票选的家常菜，从煮饭基础到下饭菜的完整做法。",
+      "cover": "https://i0.hdslb.com/bfs/archive/f9132dbf36947020b19eaff9a7787632efd5e102.jpg",
+      "duration": 639
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "【敖厂长】原神为什么有争议?七夜为何就没有争议?",
+      "url": "https://www.bilibili.com/video/BV1XK411A7cg",
+      "author": "敖厂长",
+      "description": "敖厂长对比《原神》与十余年前的《七夜》，讨论元素既视感为何争议不同。",
+      "cover": "https://i1.hdslb.com/bfs/archive/ca2ac9d64b179cdad55be38530ceea64c26ca319.jpg",
+      "duration": 437
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "三人能成行吗？《血源诅咒》桌游版首章试玩丨机核",
+      "url": "https://www.bilibili.com/video/BV1oY4y117b6",
+      "author": "机核GCORES",
+      "description": "机核三人试玩《血源诅咒》官方桌游首章，看它如何还原电子游戏的战斗手感。",
+      "cover": "https://i1.hdslb.com/bfs/archive/9e57f29deeb197db57730b6e31bd922f907e720a.jpg",
+      "duration": 4602
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "假如我被全网封杀 我还能靠什么挣钱",
+      "url": "https://www.bilibili.com/video/BV1CF41177Js",
+      "author": "敖厂长",
+      "description": "《囧的呼唤·假如》系列，敖厂长设想被全网封杀后在游戏世界里另谋生路。",
+      "cover": "https://i0.hdslb.com/bfs/archive/ea4e64383d1743d7b52529139ae50c3d2138d6e1.jpg",
+      "duration": 405
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "自制多米诺开瓶器，一次开100瓶乌苏，让开盖更加简单且硬气",
+      "url": "https://www.bilibili.com/video/BV16v411B73n",
+      "author": "手工耿",
+      "description": "手工耿自制多米诺开瓶器，一次连开100瓶乌苏的无用发明实测。",
+      "cover": "https://i2.hdslb.com/bfs/archive/85a7857bbef59e19f76f58852dcb2bead75e8797.jpg",
+      "duration": 196
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "敦煌，一次记忆深刻的旅行。",
+      "url": "https://www.bilibili.com/video/BV1nR4y1p7tz",
+      "author": "宝剑嫂",
+      "description": "宝剑嫂的敦煌旅行Vlog，鸣沙山与莫高窟之行成为两人难忘的记忆。",
+      "cover": "https://i0.hdslb.com/bfs/archive/c1d4c93b87e96c97be2140a66b3d04852bffab11.jpg",
+      "duration": 1059
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "给绵羊料理过生日！准备了一份特别的礼物…",
+      "url": "https://www.bilibili.com/video/BV1GEdjB6EEM",
+      "author": "宝剑嫂的小世界",
+      "description": "宝剑嫂小号记录为绵羊料理补过生日，去年错过之后准备了一份特别礼物。",
+      "cover": "https://i0.hdslb.com/bfs/archive/d532ee5b3a4881db598756e1a3ecb5585244ea3d.jpg",
+      "duration": 384
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "什么猛男能一人收复十一州？【小约翰】",
+      "url": "https://www.bilibili.com/video/BV1ia411j7Eq",
+      "author": "小约翰可汗",
+      "description": "小约翰讲张议潮：沙州起义后率归义军收复河西十一州的来龙去脉。",
+      "cover": "https://i0.hdslb.com/bfs/archive/5d6adffdbd4b1d66f8e755bddeb8307399abe705.jpg",
+      "duration": 1406
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "我们，如何能了解古人？",
+      "url": "https://www.bilibili.com/video/BV1Tb4y1S75N",
+      "author": "安州牧",
+      "description": "安州牧谈如何了解古人：从史料、器物与生活痕迹拼凑真实的历史人物。",
+      "cover": "https://i0.hdslb.com/bfs/archive/868bf02f503a2d58a2271ec8c7637ec840625417.jpg",
+      "duration": 471
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "驱逐鬼神的一战，195件国宝第6件，青铜利簋",
+      "url": "https://www.bilibili.com/video/BV1n4Lt6pEjB",
+      "author": "讲解员河森堡",
+      "description": "河森堡讲青铜利簋：1976年出土的铭文如何帮学界定准牧野之战的年份。",
+      "cover": "https://i2.hdslb.com/bfs/archive/48ca162848e1c30bfd2e0bca3826a58e6685f5f5.jpg",
+      "duration": 731
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:58:17+08:00"
+  "updatedAt": "2026-12-30T16:03:06+08:00"
 }

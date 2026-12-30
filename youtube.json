@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:58:17+08:00",
+  "updatedAt": "2026-12-30T16:03:06+08:00",
   "categories": [
     "科普",
     "数码",
@@ -4649,6 +4649,796 @@
       "author": "A24",
       "description": "A24 内战预告，战地记者穿越崩裂的美国。",
       "cover": "https://i.ytimg.com/vi/aDyQxtg0V2w/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "Hexagons are the Bestagons",
+      "url": "https://www.youtube.com/watch?v=thOifuHs6eY",
+      "author": "CGP Grey",
+      "description": "从蜂巢到土星极地涡旋，论证六边形为何是自然界最高效的形状。",
+      "cover": "https://i.ytimg.com/vi/thOifuHs6eY/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "What Are You?",
+      "url": "https://www.youtube.com/watch?v=JQVmkDUkZT4",
+      "author": "Kurzgesagt – In a Nutshell",
+      "description": "细胞每七年更替大半，你还是你吗？从身体到意识追问自我。",
+      "cover": "https://i.ytimg.com/vi/JQVmkDUkZT4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "This equation will change how you see the world (the logistic map)",
+      "url": "https://www.youtube.com/watch?v=ovJcsL7vyrk",
+      "author": "Veritasium",
+      "description": "一个简单方程如何生出混沌，逻辑斯谛映射与分岔图全解析。",
+      "cover": "https://i.ytimg.com/vi/ovJcsL7vyrk/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "The Discovery That Transformed Pi",
+      "url": "https://www.youtube.com/watch?v=gMlf1ELvRzc",
+      "author": "Veritasium",
+      "description": "牛顿如何用二项式级数把圆周率算到前所未有的精度。",
+      "cover": "https://i.ytimg.com/vi/gMlf1ELvRzc/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "But why is a sphere's surface area four times its shadow?",
+      "url": "https://www.youtube.com/watch?v=GNcFjFmqEc8",
+      "author": "3Blue1Brown",
+      "description": "球表面积恰为其影子四倍，几何直觉一步步拆给你看。",
+      "cover": "https://i.ytimg.com/vi/GNcFjFmqEc8/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "Why colliding blocks compute pi",
+      "url": "https://www.youtube.com/watch?v=6dTyOl1fmDo",
+      "author": "3Blue1Brown",
+      "description": "两块碰撞次数竟藏着圆周率的数字，动量与相空间的妙解。",
+      "cover": "https://i.ytimg.com/vi/6dTyOl1fmDo/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "Your Brain Hallucinates Your Conscious Reality | Anil Seth | TED",
+      "url": "https://www.youtube.com/watch?v=lyu7v7nWzfo",
+      "author": "TED",
+      "description": "神经科学家阿尼尔·塞斯：意识是大脑受控的幻觉。",
+      "cover": "https://i.ytimg.com/vi/lyu7v7nWzfo/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "The Golden Ratio (why it is so irrational) - Numberphile",
+      "url": "https://www.youtube.com/watch?v=sj8Sg8qnjOg",
+      "author": "Numberphile",
+      "description": "黄金比例为何是“最无理”的数，连分数与斐波那契的关联。",
+      "cover": "https://i.ytimg.com/vi/sj8Sg8qnjOg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "The Origin of Consciousness – How Unaware Things Became Aware",
+      "url": "https://www.youtube.com/watch?v=H6u0VBqNBQ8",
+      "author": "Kurzgesagt – In a Nutshell",
+      "description": "从单细胞到大脑，意识可能如何一步步演化出来。",
+      "cover": "https://i.ytimg.com/vi/H6u0VBqNBQ8/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "My stroke of insight | Jill Bolte Taylor | TED",
+      "url": "https://www.youtube.com/watch?v=UyyjU8fzEYU",
+      "author": "TED",
+      "description": "脑科学家亲历中风，左脑失语时右脑的宁静体验。",
+      "cover": "https://i.ytimg.com/vi/UyyjU8fzEYU/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How do SSDs Work? | How does your Smartphone store data? |  Insanely Complex Nanoscopic Structures!",
+      "url": "https://www.youtube.com/watch?v=5Mh3o886qpg",
+      "author": "Branch Education",
+      "description": "3D动画剖开NAND闪存，浮栅晶体管如何存下你的照片。",
+      "cover": "https://i.ytimg.com/vi/5Mh3o886qpg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How Does Tap to Pay Work? The Hidden Circuit in Your Credit Card",
+      "url": "https://www.youtube.com/watch?v=N_6k_jd5pnA",
+      "author": "Branch Education",
+      "description": "银行卡里没有电池，NFC线圈如何取电并完成加密支付。",
+      "cover": "https://i.ytimg.com/vi/N_6k_jd5pnA/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "The Engineering that Runs the Digital World 🛠️⚙️💻 How do CPUs Work?",
+      "url": "https://www.youtube.com/watch?v=16zrEPOsIcI",
+      "author": "Branch Education",
+      "description": "从晶体管到流水线，CPU每秒数十亿次运算的内部工程。",
+      "cover": "https://i.ytimg.com/vi/16zrEPOsIcI/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How do Graphics Cards Work?  Exploring GPU Architecture",
+      "url": "https://www.youtube.com/watch?v=h9Z4oGN89MU",
+      "author": "Branch Education",
+      "description": "GPU为何有上万核心，图形管线与并行计算架构拆解。",
+      "cover": "https://i.ytimg.com/vi/h9Z4oGN89MU/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How are Microchips Made? 🖥️🛠️ CPU Manufacturing Process Steps",
+      "url": "https://www.youtube.com/watch?v=dX9CGRZwD-w",
+      "author": "Branch Education",
+      "description": "硅片到芯片：光刻、蚀刻、封装的完整制造流程。",
+      "cover": "https://i.ytimg.com/vi/dX9CGRZwD-w/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How does Computer Memory Work? 💻🛠",
+      "url": "https://www.youtube.com/watch?v=7J7X7aZvMXQ",
+      "author": "Branch Education",
+      "description": "DRAM电容为何要不断刷新，内存条的电路级工作原理。",
+      "cover": "https://i.ytimg.com/vi/7J7X7aZvMXQ/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How does Computer Hardware Work? 💻🛠🔬 [3D Animated Teardown]",
+      "url": "https://www.youtube.com/watch?v=d86ws7mQYIg",
+      "author": "Branch Education",
+      "description": "3D拆解整台电脑，各部件如何协同跑起一个程序。",
+      "cover": "https://i.ytimg.com/vi/d86ws7mQYIg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How do Video Game Graphics Work?",
+      "url": "https://www.youtube.com/watch?v=C8YtdC8mxTU",
+      "author": "Branch Education",
+      "description": "顶点、光栅化到着色器，一帧游戏画面如何被算出来。",
+      "cover": "https://i.ytimg.com/vi/C8YtdC8mxTU/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "The Sad Story of Apple's Third Co-Founder",
+      "url": "https://www.youtube.com/watch?v=1C3Y5L-FYZA",
+      "author": "ColdFusion",
+      "description": "卖掉10%苹果股份的罗纳德·韦恩，后来的人生。",
+      "cover": "https://i.ytimg.com/vi/1C3Y5L-FYZA/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Before the Foldable, Apple Copied This Phone",
+      "url": "https://www.youtube.com/watch?v=0Hvt-xhS65k",
+      "author": "ColdFusion",
+      "description": "Palm Pre与webOS：折叠屏之前被低估的先行者。",
+      "cover": "https://i.ytimg.com/vi/0Hvt-xhS65k/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Nokia | The Rise And Fall [Part 1]",
+      "url": "https://www.youtube.com/watch?v=yyRb_4-cquc",
+      "author": "ColdFusion",
+      "description": "诺基亚如何登顶手机之王，又在智能机浪潮中失足。",
+      "cover": "https://i.ytimg.com/vi/yyRb_4-cquc/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "From $2 Billion to Nothing - The Rise and Fall of Atari",
+      "url": "https://www.youtube.com/watch?v=F_kEhHAMupU",
+      "author": "ColdFusion",
+      "description": "雅达利从游戏帝国到崩盘，1983年大萧条始末。",
+      "cover": "https://i.ytimg.com/vi/F_kEhHAMupU/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "The Rise and Fall of Blackberry",
+      "url": "https://www.youtube.com/watch?v=iYTos-1FfnM",
+      "author": "ColdFusion",
+      "description": "黑莓键盘手机的辉煌与被iPhone颠覆的全过程。",
+      "cover": "https://i.ytimg.com/vi/iYTos-1FfnM/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Floating Point Numbers - Computerphile",
+      "url": "https://www.youtube.com/watch?v=PZRI1IfStY0",
+      "author": "Computerphile",
+      "description": "0.1+0.2为何不等于0.3，浮点数的二进制表示。",
+      "cover": "https://i.ytimg.com/vi/PZRI1IfStY0/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Public Key Cryptography - Computerphile",
+      "url": "https://www.youtube.com/watch?v=GSIDS_lvRv4",
+      "author": "Computerphile",
+      "description": "公钥加密如何让陌生人也能安全通信，原理入门。",
+      "cover": "https://i.ytimg.com/vi/GSIDS_lvRv4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "The Problem with Time & Timezones - Computerphile",
+      "url": "https://www.youtube.com/watch?v=-5wpm-gesOY",
+      "author": "Computerphile",
+      "description": "时区、夏令时与闰秒，程序员为何被时间折磨。",
+      "cover": "https://i.ytimg.com/vi/-5wpm-gesOY/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How NOT to Store Passwords! - Computerphile",
+      "url": "https://www.youtube.com/watch?v=8ZtInClXe1Q",
+      "author": "Computerphile",
+      "description": "明文存密码有多蠢，哈希加盐的正确做法。",
+      "cover": "https://i.ytimg.com/vi/8ZtInClXe1Q/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "JavaScript in 100 Seconds",
+      "url": "https://www.youtube.com/watch?v=DHjqpvDnNGE",
+      "author": "Fireship",
+      "description": "100秒速通JavaScript的历史、语法与生态。",
+      "cover": "https://i.ytimg.com/vi/DHjqpvDnNGE/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Python in 100 Seconds",
+      "url": "https://www.youtube.com/watch?v=x7X9w_GIm1s",
+      "author": "Fireship",
+      "description": "100秒看懂Python为何成为最受欢迎的语言。",
+      "cover": "https://i.ytimg.com/vi/x7X9w_GIm1s/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Git Explained in 100 Seconds",
+      "url": "https://www.youtube.com/watch?v=hwP7WQkmECE",
+      "author": "Fireship",
+      "description": "100秒讲清Git的提交、分支与合并核心概念。",
+      "cover": "https://i.ytimg.com/vi/hwP7WQkmECE/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How TSMC Uses Old Fabs to Make New Chips",
+      "url": "https://www.youtube.com/watch?v=cDxVYQrxeiQ",
+      "author": "Asianometry",
+      "description": "台积电为何用老厂房做新芯片，成熟制程的生意经。",
+      "cover": "https://i.ytimg.com/vi/cDxVYQrxeiQ/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "The Extreme Engineering of ASML’s EUV Light Source",
+      "url": "https://www.youtube.com/watch?v=5Ge2RcvDlgw",
+      "author": "Asianometry",
+      "description": "EUV光源每秒轰击五万滴锡液滴的极端工程。",
+      "cover": "https://i.ytimg.com/vi/5Ge2RcvDlgw/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How ASML Won Lithography (& Why Japan Lost)",
+      "url": "https://www.youtube.com/watch?v=SB8qIO6Ti_M",
+      "author": "Asianometry",
+      "description": "ASML如何击败尼康佳能，垄断光刻机市场。",
+      "cover": "https://i.ytimg.com/vi/SB8qIO6Ti_M/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Heat Pumps: the Future of Home Heating",
+      "url": "https://www.youtube.com/watch?v=7J52mDjZzto",
+      "author": "Technology Connections",
+      "description": "热泵为何比电暖省电数倍，制冷循环的逆向妙用。",
+      "cover": "https://i.ytimg.com/vi/7J52mDjZzto/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Learn Python - Full Course for Beginners [Tutorial]",
+      "url": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "author": "freeCodeCamp.org",
+      "description": "四小时Python零基础全课，变量到面向对象一次学完。",
+      "cover": "https://i.ytimg.com/vi/rfscVS0vtbw/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Harvard CS50 (2023) – Full Computer Science University Course",
+      "url": "https://www.youtube.com/watch?v=LfaMVlDaQ24",
+      "author": "freeCodeCamp.org",
+      "description": "哈佛CS50完整版，计算机科学入门的经典课程。",
+      "cover": "https://i.ytimg.com/vi/LfaMVlDaQ24/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "This Video Is Sponsored By ███ VPN",
+      "url": "https://www.youtube.com/watch?v=WVDQEoe6ZWY",
+      "author": "Tom Scott",
+      "description": "VPN广告的话术拆解，哪些承诺经不起推敲。",
+      "cover": "https://i.ytimg.com/vi/WVDQEoe6ZWY/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Exploring How Computers Work",
+      "url": "https://www.youtube.com/watch?v=QZwneRb-zqA",
+      "author": "Sebastian Lague",
+      "description": "从逻辑门亲手搭出计算机，可视化编程实验。",
+      "cover": "https://i.ytimg.com/vi/QZwneRb-zqA/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Retro Tech: Game Boy",
+      "url": "https://www.youtube.com/watch?v=Oy8zSYKkczI",
+      "author": "Marques Brownlee",
+      "description": "Game Boy三十周年：横井军平的枯萎技术横向思考。",
+      "cover": "https://i.ytimg.com/vi/Oy8zSYKkczI/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Why It Was Almost Impossible to Make the Blue LED",
+      "url": "https://www.youtube.com/watch?v=AF8d72mA41M",
+      "author": "Veritasium",
+      "description": "蓝光LED为何难产三十年，中村修二的突破故事。",
+      "cover": "https://i.ytimg.com/vi/AF8d72mA41M/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "How \"oldschool\" graphics worked Part 1 - Commodore and Nintendo",
+      "url": "https://www.youtube.com/watch?v=Tfh0ytz8S0k",
+      "author": "The 8-Bit Guy",
+      "description": "红白机与C64如何在极有限内存里画出游戏画面。",
+      "cover": "https://i.ytimg.com/vi/Tfh0ytz8S0k/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Overwatch Reinhardt Animated Short - “Honor and Glory”",
+      "url": "https://www.youtube.com/watch?v=143GNaXuYMM",
+      "author": "PlayOverwatch",
+      "description": "莱因哈特的起源短片，斯图加特之战与十字军的牺牲。",
+      "cover": "https://i.ytimg.com/vi/143GNaXuYMM/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "The Call | Season 2022 Cinematic - League of Legends (ft. 2WEI, Louis Leibfried, and Edda Hayes)",
+      "url": "https://www.youtube.com/watch?v=mDYqT0_9VR4",
+      "author": "League of Legends",
+      "description": "2022赛季CG，凯莎、奥恩与潘森三线并进。",
+      "cover": "https://i.ytimg.com/vi/mDYqT0_9VR4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Pikmin 4 – Overview Trailer – Nintendo Switch",
+      "url": "https://www.youtube.com/watch?v=tqpbMLVa9EI",
+      "author": "Nintendo of America",
+      "description": "皮克敏4玩法总览，欧庆与夜晚探索的新机制。",
+      "cover": "https://i.ytimg.com/vi/tqpbMLVa9EI/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Kirby and the Forgotten Land – Announcement Trailer – Nintendo Switch",
+      "url": "https://www.youtube.com/watch?v=H3LAkr0ANgw",
+      "author": "Nintendo of America",
+      "description": "卡比首次3D冒险公布预告，废墟世界与塞满嘴变形。",
+      "cover": "https://i.ytimg.com/vi/H3LAkr0ANgw/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Xenoblade Chronicles 3 - Announcement Trailer - Nintendo Switch",
+      "url": "https://www.youtube.com/watch?v=t-iNpDKuYb8",
+      "author": "Nintendo of America",
+      "description": "异度神剑3公布预告，诺亚与弥央的命运交汇。",
+      "cover": "https://i.ytimg.com/vi/t-iNpDKuYb8/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Ratchet & Clank: Rift Apart | Announcement Trailer | PS5",
+      "url": "https://www.youtube.com/watch?v=YqRvqiJ5xGE",
+      "author": "PlayStation",
+      "description": "瑞奇与叮当次元裂缝公布预告，SSD瞬时传送演示。",
+      "cover": "https://i.ytimg.com/vi/YqRvqiJ5xGE/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Demon's Souls - Announcement Trailer | PS5",
+      "url": "https://www.youtube.com/watch?v=2TMs2E6cms4",
+      "author": "PlayStation",
+      "description": "恶魔之魂重制版公布预告，蓝点工作室重塑博雷塔利亚。",
+      "cover": "https://i.ytimg.com/vi/2TMs2E6cms4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Gran Turismo 7 - Announcement Trailer | PS5",
+      "url": "https://www.youtube.com/watch?v=oz-O74SmTSQ",
+      "author": "PlayStation",
+      "description": "GT7公布预告，经典生涯模式与动态天气回归。",
+      "cover": "https://i.ytimg.com/vi/oz-O74SmTSQ/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Persona 5 Royal - E3 2019 Trailer | PS4",
+      "url": "https://www.youtube.com/watch?v=o9QjlLdYK5I",
+      "author": "PlayStation",
+      "description": "女神异闻录5皇家版E3预告，新角色芳泽霞登场。",
+      "cover": "https://i.ytimg.com/vi/o9QjlLdYK5I/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "NieR:Automata: Game of the YoRHa Edition - Launch Trailer | PS4",
+      "url": "https://www.youtube.com/watch?v=p68k3U8WzRU",
+      "author": "PlayStation",
+      "description": "尼尔机械纪元年度版发售预告，2B与9S的末世之战。",
+      "cover": "https://i.ytimg.com/vi/p68k3U8WzRU/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Cuphead Trailer E3 2015",
+      "url": "https://www.youtube.com/watch?v=UJszILRT_D4",
+      "author": "StudioMDHR",
+      "description": "茶杯头E3预告，手绘1930年代卡通风格首秀。",
+      "cover": "https://i.ytimg.com/vi/UJszILRT_D4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Your dishwasher is better than you think (tips, tricks, and how they work)",
+      "url": "https://www.youtube.com/watch?v=jHP942Livy0",
+      "author": "Technology Connections",
+      "description": "洗碗机比你想的更省水省电，预洗其实是浪费。",
+      "cover": "https://i.ytimg.com/vi/jHP942Livy0/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Cucumber kimchi (Oi-sobagi: 오이소박이)",
+      "url": "https://www.youtube.com/watch?v=ApQUENQbgiY",
+      "author": "Maangchi",
+      "description": "韩式黄瓜泡菜做法，脆爽微辣的夏日小菜。",
+      "cover": "https://i.ytimg.com/vi/ApQUENQbgiY/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Lower Calorie Chinese Takeout: Kung Pao Chicken",
+      "url": "https://www.youtube.com/watch?v=Ox-GGM9Zu2Q",
+      "author": "Ethan Chlebowski",
+      "description": "低卡版宫保鸡丁，外卖风味与热量的平衡术。",
+      "cover": "https://i.ytimg.com/vi/Ox-GGM9Zu2Q/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "厨师长教你川菜麻婆豆腐的正宗做法，好吃得根本停不下来",
+      "url": "https://www.youtube.com/watch?v=RU-0vjjvSiI",
+      "author": "美食作家王刚",
+      "description": "王刚亲授麻婆豆腐，勾芡与刀口辣椒的细节。",
+      "cover": "https://i.ytimg.com/vi/RU-0vjjvSiI/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Kenji’s Secrets for the Crispiest Roast Potatoes | NYT Cooking",
+      "url": "https://www.youtube.com/watch?v=fS93o6RFPDg",
+      "author": "NYT Cooking",
+      "description": "Kenji的脆皮烤土豆秘诀，小苏打煮制出酥壳。",
+      "cover": "https://i.ytimg.com/vi/fS93o6RFPDg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Pastry Chef Attempts to Make Gourmet Girl Scout Cookies | Gourmet Makes | Bon Appétit",
+      "url": "https://www.youtube.com/watch?v=m-gYY5cR8M8",
+      "author": "Bon Appétit",
+      "description": "糕点师复刻女童军饼干，薄荷巧克力饼的升级版。",
+      "cover": "https://i.ytimg.com/vi/m-gYY5cR8M8/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "The Best Chocolate Cake Recipe",
+      "url": "https://www.youtube.com/watch?v=vI5w-fK25w4",
+      "author": "Preppy Kitchen",
+      "description": "湿润浓郁的巧克力蛋糕配方，家庭烘焙经典。",
+      "cover": "https://i.ytimg.com/vi/vI5w-fK25w4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Morning Yoga for Beginners -  Gentle Morning Yoga -  Yoga With Adriene",
+      "url": "https://www.youtube.com/watch?v=GnHTeHAZQhM",
+      "author": "Yoga With Adriene",
+      "description": "二十分钟晨间瑜伽，温和唤醒身体适合新手。",
+      "cover": "https://i.ytimg.com/vi/GnHTeHAZQhM/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Why I Became a Minimalist",
+      "url": "https://www.youtube.com/watch?v=KXsqyp08dTI",
+      "author": "Matt D'Avella",
+      "description": "纪录片导演谈极简主义如何改变他的生活。",
+      "cover": "https://i.ytimg.com/vi/KXsqyp08dTI/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "How I Manage My Time - 10 Time Management Tips",
+      "url": "https://www.youtube.com/watch?v=iONDebHX9qk",
+      "author": "Ali Abdaal",
+      "description": "剑桥医生出身的时间管理十法，排程与精力分配。",
+      "cover": "https://i.ytimg.com/vi/iONDebHX9qk/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Primitive Technology: Wattle and Daub Hut",
+      "url": "https://www.youtube.com/watch?v=nCKkHqlx9dE",
+      "author": "Primitive Technology",
+      "description": "不用现代工具，编条抹泥徒手建一间原始小屋。",
+      "cover": "https://i.ytimg.com/vi/nCKkHqlx9dE/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "冰花煎饺 Pan Fried Dumplings with Skirt",
+      "url": "https://www.youtube.com/watch?v=OEhIZl4spHs",
+      "author": "小高姐的 Magic Ingredients",
+      "description": "冰花煎饺的脆底配方，面粉水比例一次讲清。",
+      "cover": "https://i.ytimg.com/vi/OEhIZl4spHs/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Cast Iron Pan Pizza",
+      "url": "https://www.youtube.com/watch?v=uYxB4QBlrx4",
+      "author": "Adam Ragusea",
+      "description": "铸铁锅深盘披萨，免揉面团的家庭做法。",
+      "cover": "https://i.ytimg.com/vi/uYxB4QBlrx4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Chef Judges £1 Ingredient Dinners | Sorted Food",
+      "url": "https://www.youtube.com/watch?v=hR0LWmh5bG4",
+      "author": "Sorted Food",
+      "description": "一英镑食材做晚餐，厨师点评家庭厨师的创意。",
+      "cover": "https://i.ytimg.com/vi/hR0LWmh5bG4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Surviving Vietnam on $10 a Day!!",
+      "url": "https://www.youtube.com/watch?v=MO20a2DsqQ4",
+      "author": "Best Ever Food Review Show",
+      "description": "十美元吃遍越南街头，河粉与海鲜的平价之旅。",
+      "cover": "https://i.ytimg.com/vi/MO20a2DsqQ4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "15 Minute HIIT Metabolism Booster - Total Body and Abs HIIT Workout",
+      "url": "https://www.youtube.com/watch?v=ieyzL5OaPZk",
+      "author": "Fitness Blender",
+      "description": "十五分钟无器械HIIT，全身加核心的高强度跟练。",
+      "cover": "https://i.ytimg.com/vi/ieyzL5OaPZk/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "How to Learn Faster with the Feynman Technique (Example Included)",
+      "url": "https://www.youtube.com/watch?v=_f-qkGJBPts",
+      "author": "Thomas Frank",
+      "description": "费曼学习法实操：用教别人来检验真懂。",
+      "cover": "https://i.ytimg.com/vi/_f-qkGJBPts/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "VEGAN BUDGET CHALLENGE » €1/$1 meals for 5 days (+ grocery list)",
+      "url": "https://www.youtube.com/watch?v=Ral6E1SHNbE",
+      "author": "Pick Up Limes",
+      "description": "每天一欧元吃五天，纯素平价餐单与购物清单。",
+      "cover": "https://i.ytimg.com/vi/Ral6E1SHNbE/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "SPIDER-MAN: INTO THE SPIDER-VERSE - Official Trailer (HD)",
+      "url": "https://www.youtube.com/watch?v=g4Hbz2jLxvQ",
+      "author": "Sony Pictures Entertainment",
+      "description": "迈尔斯遇见平行宇宙的蜘蛛侠们，漫画风动画革新。",
+      "cover": "https://i.ytimg.com/vi/g4Hbz2jLxvQ/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Past Lives | Official Trailer HD | A24",
+      "url": "https://www.youtube.com/watch?v=kA244xewjcI",
+      "author": "A24",
+      "description": "青梅竹马二十年后纽约重逢，席琳·宋的过往人生。",
+      "cover": "https://i.ytimg.com/vi/kA244xewjcI/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "ANORA - Official Trailer #2 - In Select Theaters October",
+      "url": "https://www.youtube.com/watch?v=8m6UrWMl18M",
+      "author": "NEON",
+      "description": "肖恩·贝克金棕榈获奖作，布鲁克林灰姑娘的反童话。",
+      "cover": "https://i.ytimg.com/vi/8m6UrWMl18M/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Severance — Official Trailer | Apple TV",
+      "url": "https://www.youtube.com/watch?v=xEQP4VVuyrY",
+      "author": "Apple TV",
+      "description": "记忆被手术分割的职场惊悚，本·斯蒂勒执导。",
+      "cover": "https://i.ytimg.com/vi/xEQP4VVuyrY/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Fallout - Official Trailer | Prime Video",
+      "url": "https://www.youtube.com/watch?v=V-mugKDQDlg",
+      "author": "Prime Video",
+      "description": "避难所少女走入辐射废土，辐射剧集官方预告。",
+      "cover": "https://i.ytimg.com/vi/V-mugKDQDlg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Arcane | Official Trailer | Netflix",
+      "url": "https://www.youtube.com/watch?v=fXmAurh012s",
+      "author": "Netflix",
+      "description": "双城之战：蔚与金克丝姐妹在皮城祖安的对立。",
+      "cover": "https://i.ytimg.com/vi/fXmAurh012s/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Shōgun - Official Trailer | Hiroyuki Sanada, Cosmo Jarvis, Anna Sawai | FX",
+      "url": "https://www.youtube.com/watch?v=yAN5uspO_hk",
+      "author": "FX Networks",
+      "description": "1600年日本战国，真田广之主演的幕府将军。",
+      "cover": "https://i.ytimg.com/vi/yAN5uspO_hk/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "The Matrix | Official Trailer",
+      "url": "https://www.youtube.com/watch?v=ywmaUcIH30w",
+      "author": "Warner Bros. Entertainment",
+      "description": "黑客帝国官方预告，红蓝药丸的选择。",
+      "cover": "https://i.ytimg.com/vi/ywmaUcIH30w/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "POOR THINGS | Official Trailer | Searchlight Pictures",
+      "url": "https://www.youtube.com/watch?v=RlbR5N6veqw",
+      "author": "Searchlight Pictures",
+      "description": "贝拉的奇幻进化，兰斯莫斯与艾玛·斯通的可怜的东西。",
+      "cover": "https://i.ytimg.com/vi/RlbR5N6veqw/hqdefault.jpg"
     }
   ]
 }
