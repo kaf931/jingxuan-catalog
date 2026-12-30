@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T09:39:02+08:00",
+  "updatedAt": "2026-12-30T12:15:49+08:00",
   "categories": [
     "有声书",
     "播客",
@@ -138,7 +138,7 @@
       "url": "https://www.ximalaya.com/album/16411402",
       "author": "头陀渊",
       "description": "头陀渊演播的都市高手爽文，节奏明快，免费畅听。",
-      "cover": "http://imagev2.xmcdn.com/group59/M0A/AE/A4/wKgLel0_6jSB96guAAQiVnZ8T6o580.jpg!op_type=3&columns=640&rows=640"
+      "cover": "https://imagev2.xmcdn.com/group59/M0A/AE/A4/wKgLel0_6jSB96guAAQiVnZ8T6o580.jpg!op_type=3&columns=640&rows=640"
     },
     {
       "platform": "ximalaya",
@@ -188,7 +188,7 @@
       "url": "https://www.ximalaya.com/album/19383749",
       "author": "一刀苏苏",
       "description": "爆笑穿越古言双播精品，轻松下饭，越听越上头。",
-      "cover": "http://imagev2.xmcdn.com/group50/M00/49/1B/wKgKnVvvmKCyPDAYAAF-6QUkwdE969.jpg!op_type=3&columns=640&rows=640"
+      "cover": "https://imagev2.xmcdn.com/group50/M00/49/1B/wKgKnVvvmKCyPDAYAAF-6QUkwdE969.jpg!op_type=3&columns=640&rows=640"
     },
     {
       "platform": "ximalaya",
@@ -358,7 +358,7 @@
       "url": "https://www.ximalaya.com/album/22162462",
       "author": "喜马拉雅有声书",
       "description": "新民间剧场极品天师，喜马拉雅热门有声专辑，情节抓人，适合通勤与睡前追听。",
-      "cover": "http://imagev2.xmcdn.com/storages/3695-audiofreehighqps/6B/19/GAqhSt4KkjicAAINkAL_8XRU.jpg!op_type=4&device_type=ios&upload_type=attachment&name=mobile_large"
+      "cover": "https://imagev2.xmcdn.com/storages/3695-audiofreehighqps/6B/19/GAqhSt4KkjicAAINkAL_8XRU.jpg!op_type=4&device_type=ios&upload_type=attachment&name=mobile_large"
     },
     {
       "platform": "ximalaya",
@@ -648,7 +648,7 @@
       "url": "https://www.ximalaya.com/album/27470361",
       "author": "喜马拉雅有声书",
       "description": "美女的超级保镖（慢更版），喜马拉雅热门有声专辑，情节抓人，适合通勤与睡前追听。",
-      "cover": "http://imagev2.xmcdn.com/storages/3b2c-audiofreehighqps/C5/96/GKwRIRwMoDGWAATI2QQRWjZ7.png!magick=webp"
+      "cover": "https://imagev2.xmcdn.com/storages/3b2c-audiofreehighqps/C5/96/GKwRIRwMoDGWAATI2QQRWjZ7.png!magick=webp"
     },
     {
       "platform": "ximalaya",
@@ -778,7 +778,7 @@
       "url": "https://www.ximalaya.com/album/24449876",
       "author": "喜马拉雅有声书",
       "description": "重生八零之幸福生活，喜马拉雅热门有声专辑，情节抓人，适合通勤与睡前追听。",
-      "cover": "http://imagev2.xmcdn.com/storages/46c1-audiofreehighqps/8B/9C/GAqhfD0Mlzk0AARIkQQMxVwc.png!magick=webp"
+      "cover": "https://imagev2.xmcdn.com/storages/46c1-audiofreehighqps/8B/9C/GAqhfD0Mlzk0AARIkQQMxVwc.png!magick=webp"
     },
     {
       "platform": "ximalaya",
@@ -809,6 +809,206 @@
       "author": "青兔、秦关",
       "description": "腹黑女法医之谋天下（青兔，喜马拉雅热门有声专辑，情节抓人，适合通勤与睡前追听。",
       "cover": "https://imagev2.xmcdn.com/group60/M04/9C/31/wKgLb1yzyReAg5WOAA5NBt4qToM059.png!quality%3D1%26magick%3Dwebp%26op_type%3D3"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "蛊真人|大爱仙尊|暗黑反派鼻祖|网文三大神作|杀伐果断|精品多播|老宝玉演播|热血|玄幻",
+      "url": "https://www.ximalaya.com/album/81519744",
+      "author": "老宝玉_白玉京",
+      "description": "不过是些许风霜罢了。暗黑反派主角方源重生蛊界，杀伐果断逆天改命。",
+      "cover": "https://imagev2.xmcdn.com/storages/fbf9-audiofreehighqps/48/F5/GKwRIUEKBineAAbfawLNGKZa.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "第九特区丨头陀渊演播丨搞笑热血都市丨伪戒丨VIP免费多人有声剧",
+      "url": "https://www.ximalaya.com/album/77855794",
+      "author": "头陀渊讲故事",
+      "description": "伪戒作品，头陀渊演播的搞笑热血都市多人有声剧。",
+      "cover": "https://imagev2.xmcdn.com/storages/3896-audiofreehighqps/12/3D/GKwRIRwIxztKAAWRMwJTyIC8.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "诡秘之主 | 多人有声剧丨同名动画原著 | 西幻克苏鲁 | 爱潜水的乌贼作品",
+      "url": "https://www.ximalaya.com/album/49808826",
+      "author": "8082Audio",
+      "description": "我从诡秘中醒来，睁眼看见这个世界。西幻克苏鲁多人有声剧。",
+      "cover": "https://imagev2.xmcdn.com/storages/ba25-audiofreehighqps/01/86/CKwRIMAEn3U-AAjGoQC6bDnb.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "神秘复苏|悬疑惊悚|灵异|多人有声剧",
+      "url": "https://www.ximalaya.com/album/54475581",
+      "author": "北冥有声",
+      "description": "我叫杨间，当你看到这句话的时候我已经死了。悬疑灵异多人剧。",
+      "cover": "https://imagev2.xmcdn.com/storages/c4b9-audiofreehighqps/B3/20/CMCoOSYFXleIAAdTZQD0-X9o.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "头狼丨头陀渊工作室丨都市热血爽文丨多人有声剧",
+      "url": "https://www.ximalaya.com/album/68724415",
+      "author": "头陀渊工作室",
+      "description": "以吾之名，扬头狼之威。都市热血爽文多人有声剧。",
+      "cover": "https://imagev2.xmcdn.com/storages/35ad-audiofreehighqps/48/3D/GKwRIaIGffuoAAPfJwFqxES1.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "灵境行者丨腾讯动漫原著丨卖报小郎君口碑新作丨紫襟领衔多人有声剧",
+      "url": "https://www.ximalaya.com/album/69486129",
+      "author": "有声的紫襟",
+      "description": "都市异能霸榜神作，卖报小郎君口碑新作，紫襟领衔演播。",
+      "cover": "https://imagev2.xmcdn.com/storages/aa7b-audiofreehighqps/64/1E/GAqhy90ObDNJAAUyoATQTNGo.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "最强弃少 | 头陀渊&小桃红 | 重生打脸 | 都市修真",
+      "url": "https://www.ximalaya.com/album/8695127",
+      "author": "头陀渊讲故事",
+      "description": "一觉醒来，我美女师父呢？重生都市修真，头陀渊与小桃红双播。",
+      "cover": "https://imagev2.xmcdn.com/group34/M04/5C/F1/wKgJYVny-gHiBS6qAAYUu-jUUi0297.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "夜的命名术丨年度都市异能霸榜神作丨紫襟领衔有声剧",
+      "url": "https://www.ximalaya.com/album/55045267",
+      "author": "有声的紫襟",
+      "description": "年度都市异能霸榜神作，高制作水准多人有声剧。",
+      "cover": "https://imagev2.xmcdn.com/storages/3536-audiofreehighqps/49/A6/GMCoOSIFdgmSAAHeCwD7aO2S.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "青山丨头陀渊演播丨轻松搞笑丨重生穿越丨古代权谋丨VIP免费 | 多人有声剧",
+      "url": "https://www.ximalaya.com/album/108239077",
+      "author": "头陀渊讲故事",
+      "description": "若你问谁是江湖里的不归客，他会答清风、明月、我。",
+      "cover": "https://imagev2.xmcdn.com/storages/f5df-audiofreehighqps/96/70/GKwRIasMxSA5AAnJrQQizkhE.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "一剑独尊（叶玄叶灵 | 有声的紫襟 | 男女双播）|北剑江湖",
+      "url": "https://www.ximalaya.com/album/32650457",
+      "author": "有声的紫襟",
+      "description": "诸天神佛仙，不过一剑间。叶玄仗剑独尊，男女双播。",
+      "cover": "https://imagev2.xmcdn.com/group78/M04/42/67/wKgO1l5KJFKw0tcAAASYY7quejc319.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "仙逆丨边江工作室丨耳根丨徐宇隆丨动漫同名有声剧",
+      "url": "https://www.ximalaya.com/album/75885102",
+      "author": "边江工作室",
+      "description": "平庸少年踏仙途，扬名修真界。耳根作品，动漫同名有声剧。",
+      "cover": "https://imagev2.xmcdn.com/storages/2d20-audiofreehighqps/8D/C0/GMCoOSUI4dWTAASIJwJeOn91.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "全职高手|单播版|经典动漫原著",
+      "url": "https://www.ximalaya.com/album/2897626",
+      "author": "八音六合丶",
+      "description": "游戏顶尖高手叶修重返巅峰之路，经典电竞小说单播版。",
+      "cover": "https://imagev2.xmcdn.com/group53/M0B/C0/0F/wKgLfFw1y_qRAwGxAAHwlkgZ25E773.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "超品相师（丸子演播）",
+      "url": "https://www.ximalaya.com/album/3160816",
+      "author": "丸子",
+      "description": "网络超人气都市玄学小说，丸子演播。",
+      "cover": "https://imagev2.xmcdn.com/group31/M0B/32/99/wKgJSVmsrCriVU1JAAGXUWKbBUM350.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "圣墟 | 头陀渊&小桃红 | 遮天后传 | 多人有声剧",
+      "url": "https://www.ximalaya.com/album/19095902",
+      "author": "头陀渊讲故事",
+      "description": "男女双播，轻松搞笑修仙。《遮天》后传多人有声剧。",
+      "cover": "https://imagev2.xmcdn.com/group51/M06/0F/2D/wKgKmlvs6ZXC2lPsAAKinZdNYj0575.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "北派盗墓笔记丨作者云峰丨全网霸榜&写实盗墓文|灵异探险|我在地底挖宝贝又名北境摸金人北境校尉疯狂盗贼",
+      "url": "https://www.ximalaya.com/album/57141014",
+      "author": "老彩故事会",
+      "description": "一位盗墓贼的江湖见闻，写实盗墓文，灵异探险。",
+      "cover": "https://imagev2.xmcdn.com/storages/894f-audiofreehighqps/04/12/GMCoOSMF4-CNAANEhQEYVIZl.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "遮天 | 辰东作品，头陀渊&小桃红精品双播 | 热播动画原著 | 多人有声剧",
+      "url": "https://www.ximalaya.com/album/34220825",
+      "author": "头陀渊讲故事",
+      "description": "登天路，踏歌行，弹指遮天。辰东作品精品双播。",
+      "cover": "https://imagev2.xmcdn.com/storages/8161-audiofreehighqps/40/36/GKwRIaIIqmHyAAW56AJGyB5k.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "明朝败家子 | 爆笑 | 没羞没臊的败家生活 | 多人有声剧",
+      "url": "https://www.ximalaya.com/album/19326274",
+      "author": "有声的紫襟",
+      "description": "爆笑穿越，没羞没臊的明朝公子败家人生。",
+      "cover": "https://imagev2.xmcdn.com/group51/M00/EF/D9/wKgKnlvrg_PRGcecAAMDt-WfDw4421.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "万族之劫丨都市玄幻多人有声剧丨一种侃侃｜VIP免费有声小说",
+      "url": "https://www.ximalaya.com/album/47040298",
+      "author": "一种侃侃",
+      "description": "我就是这诸天万族的劫。都市玄幻多人有声剧。",
+      "cover": "https://imagev2.xmcdn.com/storages/4689-audiofreehighqps/77/3E/CKwRIDoEqfpVAAudSgC-JaaP.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "大王饶命丨都市异能霸榜神作丨紫襟剧社制作|鸡汤大魔王",
+      "url": "https://www.ximalaya.com/album/55070037",
+      "author": "紫襟剧社",
+      "description": "灵气复苏的时代，和重要的人一起变强吧。",
+      "cover": "https://imagev2.xmcdn.com/storages/bac4-audiofreehighqps/11/97/GMCoOSMGayxaAANg0QFhCLzO.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "有声书",
+      "title": "武动乾坤 | 上部 | 紫襟故事 | 逆袭 | 多人有声剧",
+      "url": "https://www.ximalaya.com/album/2991915",
+      "author": "有声的紫襟",
+      "description": "一个落魄林氏子弟的逆袭之路，多人有声剧上部。",
+      "cover": "https://imagev2.xmcdn.com/group45/M0B/A6/C7/wKgKlFtr82OB-SdIAAJVB4snFVc036.jpg"
     },
     {
       "platform": "ximalaya",
@@ -1368,7 +1568,7 @@
       "url": "https://www.ximalaya.com/album/14667440",
       "author": "文魁",
       "description": "文魁说：如何成为最会说话的人，喜马拉雅人气播客节目，资讯与观点兼具，碎片时间正好听。",
-      "cover": "http://imagev2.xmcdn.com/group60/M07/0C/AB/wKgLeVy5eDvyf5_QAATgD69b9Hw800.jpg!op_type=4&device_type=ios&upload_type=attachment&name=mobile_large"
+      "cover": "https://imagev2.xmcdn.com/group60/M07/0C/AB/wKgLeVy5eDvyf5_QAATgD69b9Hw800.jpg!op_type=4&device_type=ios&upload_type=attachment&name=mobile_large"
     },
     {
       "platform": "ximalaya",
@@ -1538,7 +1738,7 @@
       "url": "https://www.ximalaya.com/album/31355107",
       "author": "晚安脱口秀",
       "description": "晚安脱口秀，喜马拉雅人气播客节目，资讯与观点兼具，碎片时间正好听。",
-      "cover": "http://fdfs.xmcdn.com/storages/d1ee-audiofreehighqps/DC/29/CMCoOScD4AfMAA81CgB-bsJG.jpg"
+      "cover": "https://fdfs.xmcdn.com/storages/d1ee-audiofreehighqps/DC/29/CMCoOScD4AfMAA81CgB-bsJG.jpg"
     },
     {
       "platform": "ximalaya",
@@ -1609,6 +1809,206 @@
       "author": "阿斗讲电影故事",
       "description": "阿斗讲电影故事，喜马拉雅人气播客节目，资讯与观点兼具，碎片时间正好听。",
       "cover": "https://fdfs.xmcdn.com/storages/9f85-audiofreehighqps/46/11/GKwRIDoMut3fAATiQgQd_kKI.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "搞钱女孩",
+      "url": "https://www.ximalaya.com/album/74797134",
+      "author": "就是小辉",
+      "description": "人间清醒，搞钱要紧。收集女性的折腾故事，挖掘财富密码。",
+      "cover": "https://imagev2.xmcdn.com/storages/c9b0-audiofreehighqps/D0/0D/GAqh1QQMGwHhAAVTNAPCxcbd.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "肥话连篇",
+      "url": "https://www.ximalaya.com/album/56109512",
+      "author": "肥杰",
+      "description": "肥杰与惠子聊有趣的故事，陪你度过美好时光。",
+      "cover": "https://imagev2.xmcdn.com/storages/a2af-audiofreehighqps/03/22/GKwRINsFrCCoAALUewEKgGXm.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "正经叭叭",
+      "url": "https://www.ximalaya.com/album/50908022",
+      "author": "惊讶喜剧",
+      "description": "有时正经，有时叭叭。单口喜剧演员的闲聊播客。",
+      "cover": "https://imagev2.xmcdn.com/storages/d4a1-audiofreehighqps/DF/F9/GKwRIJIIiv5LAAUWngI5hdMZ.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "三个火呛手 | 挖掘生活的负面情绪",
+      "url": "https://www.ximalaya.com/album/75709968",
+      "author": "三个火呛手",
+      "description": "致力于永远说真话的播客，挖掘生活的负面情绪。",
+      "cover": "https://imagev2.xmcdn.com/storages/ae14-audiofreehighqps/FB/BF/GKwRIUEKEMHpAAdZggLQWvXw.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "大内密谈",
+      "url": "https://www.ximalaya.com/album/8583636",
+      "author": "深夜谈谈",
+      "description": "一个努力脱离低级趣味的电台，深夜谈谈。",
+      "cover": "https://imagev2.xmcdn.com/group77/M01/A1/42/wKgO316T2afwfJxWAADdR30vKNI485.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "怡楽播客",
+      "url": "https://www.ximalaya.com/album/33982028",
+      "author": "怡楽播客",
+      "description": "爆笑、悬疑、时评、灵异，怡楽播客陪你聊天。",
+      "cover": "https://imagev2.xmcdn.com/storages/a4cc-audiofreehighqps/03/5F/GMCoOSMH15TnAAaAdAH-WRiN.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "人间观察局",
+      "url": "https://www.ximalaya.com/album/52579919",
+      "author": "佳期",
+      "description": "一档有温度、有态度的播客节目。",
+      "cover": "https://imagev2.xmcdn.com/storages/f61d-audiofreehighqps/05/10/GKwRIRwO7TdfAAD8qAUI7zDc.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "机核游戏频道",
+      "url": "https://www.ximalaya.com/album/238927",
+      "author": "机核网GADIO",
+      "description": "国内首家以主机游戏玩家为服务对象的广播。",
+      "cover": "https://imagev2.xmcdn.com/storages/dde0-audiofreehighqps/55/8D/GKwRIMAIM79FAAVgtgIa-qWa.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "硬核说",
+      "url": "https://www.ximalaya.com/album/5618761",
+      "author": "硬核班长",
+      "description": "真电影人聊影视，两个真诚且热烈的声音。",
+      "cover": "https://imagev2.xmcdn.com/storages/f4d1-audiofreehighqps/F4/55/GAqhxOkO7TIUAAJz4gUI7RY6.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "左聊右侃",
+      "url": "https://www.ximalaya.com/album/60101630",
+      "author": "吉祥要风",
+      "description": "全球奇案、恐怖灵异、都市传说与娱乐圈秘辛播客。",
+      "cover": "https://imagev2.xmcdn.com/storages/f621-audiofreehighqps/78/99/GKwRIaILAmFdAAKzBwMraKMT.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "生人勿近丨猎奇怪谈、犯罪案件、都市传说、未解之谜",
+      "url": "https://www.ximalaya.com/album/38415596",
+      "author": "春典JARGON",
+      "description": "猎奇、案件、灵异、怪谈，生人勿近。",
+      "cover": "https://imagev2.xmcdn.com/storages/b33c-audiofreehighqps/1E/4C/GAqhhs0O7TnsAAe6mgUI8IYx.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "一千零一笑｜睡着都能笑醒的段子",
+      "url": "https://www.ximalaya.com/album/23742269",
+      "author": "饼干GAN",
+      "description": "萌系主播带你开怀大笑，睡着都能笑醒的段子。",
+      "cover": "https://imagev2.xmcdn.com/group60/M06/40/83/wKgLb1zkHIeglr6VAB-x06KhWJM917.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "非常溜佳期|爆笑吐槽欢乐解压",
+      "url": "https://www.ximalaya.com/album/249020",
+      "author": "佳期",
+      "description": "接地气的东北大妞给你一天好心情，爆笑吐槽。",
+      "cover": "https://imagev2.xmcdn.com/group30/M0B/BE/11/wKgJXlnSZlzhov6rAAGyRtHPJBg254.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "《今晚80后脱口秀》精选",
+      "url": "https://www.ximalaya.com/album/48899025",
+      "author": "东珠影业",
+      "description": "李诞、王自健爆笑脱口秀精选。",
+      "cover": "https://imagev2.xmcdn.com/storages/ef3c-audiofreehighqps/9F/B8/CMCoOSYEVrfSAAO_KAChkth3.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "妙宇连朱│趣闻吐槽 爆笑有料！",
+      "url": "https://www.ximalaya.com/album/270535",
+      "author": "朱宇",
+      "description": "新闻好有趣，热辣槽点一网打尽。",
+      "cover": "https://imagev2.xmcdn.com/group76/M09/06/B4/wKgO3l5GRveBy9PfAAREO-jtWF0047.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "楚老湿大课堂丨爆笑吐槽轻松解压",
+      "url": "https://www.ximalaya.com/album/248475",
+      "author": "是楚漓吖",
+      "description": "爆笑吐槽轻松解压，放松解压神器。",
+      "cover": "https://imagev2.xmcdn.com/group21/M0B/5A/49/wKgJLVhy-3_TX6P2AAGx0JhhHQE083.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "娱乐逗翻天 | 连麦脱口秀",
+      "url": "https://www.ximalaya.com/album/250123",
+      "author": "逗瓣",
+      "description": "私人定制你的快乐生活，连麦脱口秀。",
+      "cover": "https://imagev2.xmcdn.com/storages/ab59-audiofreehighqps/C5/65/GAqhI8INKx6TAAy-zgRQ30vm.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "女王有药丨爆笑段子电台",
+      "url": "https://www.ximalaya.com/album/3545715",
+      "author": "夏春瑶",
+      "description": "爆笑段子与趣味知识集锦，女王有药。",
+      "cover": "https://imagev2.xmcdn.com/storages/ac38-audiofreehighqps/3C/84/GMCoOScIoBiSAAs9BAJCSKf4.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "非常有梗【搞笑流行段子】",
+      "url": "https://www.ximalaya.com/album/14174127",
+      "author": "非常有梗",
+      "description": "男女搭配说梗不累，没心没肺快乐加倍。",
+      "cover": "https://imagev2.xmcdn.com/storages/e742-audiofreehighqps/3E/1F/CKwRIUEEuI51AAM_4gDDPgK6.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "王蓝莓的幸福生活",
+      "url": "https://www.ximalaya.com/album/54786990",
+      "author": "王蓝莓同学",
+      "description": "小心笑出声，王蓝莓的幸福生活日常。",
+      "cover": "https://imagev2.xmcdn.com/storages/58b8-audiofreehighqps/BC/91/GAqhp50MxV_PAAIb5QQi-hlA.jpeg"
     },
     {
       "platform": "ximalaya",
@@ -1998,7 +2398,7 @@
       "url": "https://www.ximalaya.com/album/24447329",
       "author": "喜马拉雅历史",
       "description": "异兽密码-解密上古奇书山海经，用故事讲历史，脉络清晰，适合历史爱好者系统收听。",
-      "cover": "http://imagev2.xmcdn.com/group62/M03/92/15/wKgMcV0UhXnD-nURAAElIVm-rPU509.jpg!op_type=3&columns=640&rows=640"
+      "cover": "https://imagev2.xmcdn.com/group62/M03/92/15/wKgMcV0UhXnD-nURAAElIVm-rPU509.jpg!op_type=3&columns=640&rows=640"
     },
     {
       "platform": "ximalaya",
@@ -2413,6 +2813,206 @@
     {
       "platform": "ximalaya",
       "section": "featured",
+      "category": "历史",
+      "title": "中世纪三部曲+前传|圣殿春秋 无尽世界 永恒火焰 暗夜与黎明|惠天言亮解读版",
+      "url": "https://www.ximalaya.com/album/62740698",
+      "author": "读客熊猫君",
+      "description": "包含《圣殿春秋》《无尽世界》《永恒火焰》《暗夜与黎明》解读。",
+      "cover": "https://imagev2.xmcdn.com/storages/95f5-audiofreehighqps/55/28/GKwRIasGItPOAAU2AQE2Kdhu.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "惠天言亮解读版《世纪三部曲》丨一战、二战、冷战",
+      "url": "https://www.ximalaya.com/album/56289403",
+      "author": "读客熊猫君",
+      "description": "解读《巨人的陨落》《世界的凛冬》《永恒的边缘》，纵贯百年。",
+      "cover": "https://imagev2.xmcdn.com/storages/422d-audiofreehighqps/30/70/GKwRIaIFuuHtAAwLbwEN_DV2.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "精读中国历史|从夏朝到民国，二十四史通史解析，中华上下五千年",
+      "url": "https://www.ximalaya.com/album/56982762",
+      "author": "七言",
+      "description": "从夏朝到民国，二十四史通史解析，精读中国历史。",
+      "cover": "https://imagev2.xmcdn.com/storages/7839-audiofreehighqps/C0/28/GMCoOSIF25dGAAWQgQEV6ONp.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "话说清朝丨大宇茶馆细说清朝三百年历史|从努尔哈赤到末代皇帝溥仪|康熙雍正乾隆",
+      "url": "https://www.ximalaya.com/album/69734701",
+      "author": "大宇茶馆",
+      "description": "大宇茶馆细说清朝三百年，从努尔哈赤到末代皇帝溥仪。",
+      "cover": "https://imagev2.xmcdn.com/storages/6d4b-audiofreehighqps/9D/F4/GKwRIW4GsDBlAANZQQGEzDOJ.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "听谢涛·春秋：再现三百年恢弘争霸史诗|中国历史古代",
+      "url": "https://www.ximalaya.com/album/49361451",
+      "author": "涛哥说历史",
+      "description": "解码春秋五霸的兴与亡，回到中华文明的历史深处。",
+      "cover": "https://imagev2.xmcdn.com/storages/efe7-audiofreehighqps/5C/19/CMCoOR8EbYRUAAVPewCorK_J.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "太平洋战争丨现代战争启示录&第二次世界大战实录",
+      "url": "https://www.ximalaya.com/album/39423189",
+      "author": "现代军吧",
+      "description": "还原战争细节，揭秘历史真相，二战太平洋战场实录。",
+      "cover": "https://imagev2.xmcdn.com/group89/M01/25/4F/wKg5CF9jIlnBusRFAAYqYvkmW8047.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "大唐兴亡三百年 | 血腥的盛唐丨董宇辉、俞敏洪推荐",
+      "url": "https://www.ximalaya.com/album/20207764",
+      "author": "读客熊猫君",
+      "description": "王觉仁经典力作，令人上瘾的大唐全史。",
+      "cover": "https://imagev2.xmcdn.com/group65/M05/17/9C/wKgMdF1foKTRNqBsACeOvFhZLMA310.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "听涛哥 | 两晋南北朝",
+      "url": "https://www.ximalaya.com/album/42128680",
+      "author": "涛哥说历史",
+      "description": "谢涛有声历史剧，讲述两晋南北朝的乱世风云。",
+      "cover": "https://imagev2.xmcdn.com/storages/2609-audiofreehighqps/82/AB/GKwRIJEF68eyAAEUoQEbSHKh.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "话说明朝 | 大宇茶馆演播，明朝那些事儿，嬉笑怒骂说明朝",
+      "url": "https://www.ximalaya.com/album/8649107",
+      "author": "大宇茶馆",
+      "description": "大明王朝兴衰全纪录，嬉笑怒骂说明朝。",
+      "cover": "https://imagev2.xmcdn.com/storages/5310-audiofreehighqps/66/2A/CKwRIDoFYUqHAALaSwD1xavk.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "历史深处的民国丨揭秘那些不为人知的历史故事",
+      "url": "https://www.ximalaya.com/album/46906728",
+      "author": "江湖叨客",
+      "description": "真实再现近代百年风云，揭秘民国那些事儿。",
+      "cover": "https://imagev2.xmcdn.com/storages/2c83-audiofreehighqps/95/DD/CMCoOSMECN20AAQ6nwCKN0bp.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "话说宋朝 | 大宇茶馆全新演绎，趣说大宋三百余年历史|兴衰荣辱，爱恨情仇，还原一个真实的宋朝",
+      "url": "https://www.ximalaya.com/album/4520927",
+      "author": "大宇茶馆",
+      "description": "趣说大宋三百余年历史，拨开迷雾还原真实的宋朝。",
+      "cover": "https://imagev2.xmcdn.com/storages/6db7-audiofreehighqps/53/58/GKwRIaIKQaRlAAMbQQLhgy_g.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "谢涛有声历史剧：三国到明清",
+      "url": "https://www.ximalaya.com/album/19013366",
+      "author": "涛哥说历史",
+      "description": "干货不乏味，爽听十年的历史剧，从三国讲到明清。",
+      "cover": "https://imagev2.xmcdn.com/group50/M06/95/41/wKgKmVvywQvBhwKWAAHYcWj4YUo837.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "柏杨白话版资治通鉴 全集 |曾国藩、康熙的经世之书",
+      "url": "https://www.ximalaya.com/album/39662408",
+      "author": "馋嘴的青蛙",
+      "description": "看成败、鉴得失、知兴替，柏杨白话版《资治通鉴》全集。",
+      "cover": "https://imagev2.xmcdn.com/group87/M05/A9/A5/wKg5J18F0oTR3wo6AAIL0QD_JV8840.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "百家讲坛 王立群读史记之秦始皇",
+      "url": "https://www.ximalaya.com/album/48403382",
+      "author": "百家讲坛",
+      "description": "王立群读《史记》之秦始皇，央视头部文史节目。",
+      "cover": "https://imagev2.xmcdn.com/storages/0c46-audiofreehighqps/0F/C6/GAqhqKwLhHewAAQF5QNmhMW5.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "大宋帝国三百年（王更新播讲）",
+      "url": "https://www.ximalaya.com/album/22509601",
+      "author": "王更新",
+      "description": "全景式解密大宋帝国的诗史巨作，王更新播讲。",
+      "cover": "https://imagev2.xmcdn.com/group60/M06/B8/00/wKgLb1zdN1uhMLXxAAvq4Peu2M4010.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "芮淇讲透《资治通鉴》｜一本让女人更智慧的史书",
+      "url": "https://www.ximalaya.com/album/72363127",
+      "author": "芮淇讲书堂丨国学智慧",
+      "description": "陪你一起读完《资治通鉴》，讲透千年权谋与智慧。",
+      "cover": "https://imagev2.xmcdn.com/storages/1240-audiofreehighqps/68/8D/GKwRIasJYVHwAAODWAKS0n0I.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "明朝那些事儿 | 周建龙播讲 | 当年明月著",
+      "url": "https://www.ximalaya.com/album/81107159",
+      "author": "周建龙本尊",
+      "description": "周建龙通俗讲述大明王朝波澜壮阔三百年。",
+      "cover": "https://imagev2.xmcdn.com/storages/1a02-audiofreehighqps/7B/24/GMCoOR8J3-16AAQTmQLAMwKB.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "细讲中国历史| 从夏到清，完整展现古代中国的发展历程|李学勤、郭志坤联合主编 广电总局推荐",
+      "url": "https://www.ximalaya.com/album/25335412",
+      "author": "文柏讲堂",
+      "description": "从夏到清的全景式历史之旅，完整展现古代中国历程。",
+      "cover": "https://imagev2.xmcdn.com/group61/M08/E3/E5/wKgMZl04KK_RflZyAAImU7SFnCo072.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "人类简史|中信书院出品",
+      "url": "https://www.ximalaya.com/album/9959805",
+      "author": "中信书院",
+      "description": "影响世界的人类历史经典读本，中信书院出品。",
+      "cover": "https://imagev2.xmcdn.com/storages/1700-audiofreehighqps/98/EF/GMCoOScH0kIeAAG_wQH8zCI_.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "万历十五年 | 黄仁宇 著，王更新演播",
+      "url": "https://www.ximalaya.com/album/55583532",
+      "author": "王更新",
+      "description": "一部打开中国人视野的经典之作，黄仁宇著。",
+      "cover": "https://imagev2.xmcdn.com/storages/3916-audiofreehighqps/B4/94/GMCoOSAFjyADAAJzKwECr_8P.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
       "category": "儿童",
       "title": "晚安妈妈睡前故事",
       "url": "https://www.ximalaya.com/album/260744",
@@ -2618,7 +3218,7 @@
       "url": "https://www.ximalaya.com/album/11594109",
       "author": "小猪佩奇",
       "description": "小猪佩奇一至四季全集音频，佩奇一家的日常小故事。",
-      "cover": "http://m.ykimg.com/053500005D5CB8E5ADA7B2A29C098037?x-oss-process=image/resize,w_640/interlace,1/quality,Q_70"
+      "cover": "https://m.ykimg.com/053500005D5CB8E5ADA7B2A29C098037?x-oss-process=image/resize,w_640/interlace,1/quality,Q_70"
     },
     {
       "platform": "ximalaya",
@@ -3213,6 +3813,206 @@
     {
       "platform": "ximalaya",
       "section": "featured",
+      "category": "儿童",
+      "title": "安全警长啦咘啦哆|幼儿日常生活安全科普|宝宝巴士",
+      "url": "https://www.ximalaya.com/album/38446115",
+      "author": "宝宝巴士",
+      "description": "真正的勇敢是保护自己，幼儿日常生活安全科普故事。",
+      "cover": "https://imagev2.xmcdn.com/storages/31f2-audiofreehighqps/A7/7E/GKwRIasMDsVWAANljAO7Kvkx.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "莫西西魔法日记·心之迷途篇·日常篇1-4｜多多罗",
+      "url": "https://www.ximalaya.com/album/40123020",
+      "author": "多多罗",
+      "description": "魔法学校爆笑大冒险，多多罗出品儿童故事。",
+      "cover": "https://imagev2.xmcdn.com/storages/abf0-audiofreehighqps/5C/E8/GKwRIaIO8a8hAAMRhAULmiLv.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "李哪吒上学记｜稀里糊涂一年级&神神气气二年级",
+      "url": "https://www.ximalaya.com/album/73772901",
+      "author": "东海小学广播站",
+      "description": "李哪吒陪你一起解决一百多个小学生经典烦恼。",
+      "cover": "https://imagev2.xmcdn.com/storages/b9b9-audiofreehighqps/B8/D8/GMCoOSYJqd2YAAMyGAKqsnDD.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "闹闹上学记一二年级：闹闹别闹|爆笑校园|宝宝巴士",
+      "url": "https://www.ximalaya.com/album/43418839",
+      "author": "宝宝巴士",
+      "description": "亲子互动爆笑校园趣时光，一二年级上学记。",
+      "cover": "https://imagev2.xmcdn.com/storages/6dde-audiofreehighqps/13/13/GAqh9sAMDs6TAAtdewO7L6AP.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "别笑！这就是历史|闹闹别闹|皮大龙讲历史|宝宝巴士",
+      "url": "https://www.ximalaya.com/album/44194253",
+      "author": "宝宝巴士",
+      "description": "五千岁神龙的爆笑历史脱口秀，让孩子笑着学历史。",
+      "cover": "https://imagev2.xmcdn.com/storages/ee12-audiofreehighqps/58/69/GKwRIW4MDxfkABAAAAO7XymR.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "猫小九历险记丨少儿大型奇幻冒险丨奇喵宇宙",
+      "url": "https://www.ximalaya.com/album/52125191",
+      "author": "奇喵君故事",
+      "description": "我叫猫小九，猫族最强战神。少儿大型奇幻冒险。",
+      "cover": "https://imagev2.xmcdn.com/storages/bceb-audiofreehighqps/08/54/GAqhtYsK8NNjAA5U-gMkUAT1.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "保林叔叔讲《西游记》全集｜儿童畅听版｜免费",
+      "url": "https://www.ximalaya.com/album/11008436",
+      "author": "保林叔叔讲故事",
+      "description": "保林叔叔播讲，孩子听得懂的《西游记》全集。",
+      "cover": "https://imagev2.xmcdn.com/storages/c583-audiofreehighqps/11/CC/GKwRIJENAvppAAPkbwQ_heGU.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "米小圈睡前故事|好听的故事都在这",
+      "url": "https://www.ximalaya.com/album/54954733",
+      "author": "米小圈",
+      "description": "好听的故事都在这，米小圈陪孩子睡前听故事。",
+      "cover": "https://imagev2.xmcdn.com/storages/4c23-audiofreehighqps/02/D2/GKwRIW4MAeoPAAxqfQOzh0RE.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "破坏者联盟篇1·猴子警长科学探案记|宝宝巴士故事",
+      "url": "https://www.ximalaya.com/album/51101489",
+      "author": "宝宝巴士",
+      "description": "全网受欢迎的儿童科普推理故事，猴子警长探案。",
+      "cover": "https://imagev2.xmcdn.com/storages/5365-audiofreehighqps/4E/D3/GKwRIMANC_Z_AARmWwRDLT4z.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "破坏者联盟篇3·猴子警长科学探案记|宝宝巴士故事",
+      "url": "https://www.ximalaya.com/album/53999342",
+      "author": "宝宝巴士",
+      "description": "宝宝巴士大型科学侦探推理故事第三篇。",
+      "cover": "https://imagev2.xmcdn.com/storages/9087-audiofreehighqps/98/30/GAqhntANC_7PAAQrvARDMRUM.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "听相声学成语|《第三季》已经上线",
+      "url": "https://www.ximalaya.com/album/29055950",
+      "author": "嘉庆说故事",
+      "description": "让孩子在捧腹大笑中学成语，听相声学国学。",
+      "cover": "https://imagev2.xmcdn.com/storages/56c0-audiofreehighqps/AF/8B/GKwRIMAJ7FJoABAAAALEesAy.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "安全警长啦咘啦哆·世界宝藏|侦探冒险|宝宝巴士",
+      "url": "https://www.ximalaya.com/album/47995479",
+      "author": "宝宝巴士",
+      "description": "环球寻宝，运用地理文化知识追击罪犯。",
+      "cover": "https://imagev2.xmcdn.com/storages/11a7-audiofreehighqps/CF/4D/GAqh4zIMWJyVAA_DPwPpeo0I.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "保林叔叔讲《三国演义》|免费|单播",
+      "url": "https://www.ximalaya.com/album/25171945",
+      "author": "保林叔叔讲故事",
+      "description": "孩子听得懂，情节更有趣，人物更鲜活的三国故事。",
+      "cover": "https://imagev2.xmcdn.com/group61/M05/5A/BB/wKgMcF0thJvhW6q2AAawNyey9BU108.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "东方幻游记·沙海奇行1｜无光之潮2｜归墟之眼3",
+      "url": "https://www.ximalaya.com/album/79920774",
+      "author": "多多罗",
+      "description": "中华神话加科学幻想的少儿探险故事。",
+      "cover": "https://imagev2.xmcdn.com/storages/a721-audiofreehighqps/2F/EC/GKwRIJEJbXlpAAoUugKXGXKL.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "保林叔叔讲《白蛇传》",
+      "url": "https://www.ximalaya.com/album/72366775",
+      "author": "保林叔叔讲故事",
+      "description": "全新改编经典名著，弘扬中华传统美德。",
+      "cover": "https://imagev2.xmcdn.com/storages/413b-audiofreehighqps/C9/59/GMCoOSYHQlc-AAQUPgHHnPGD.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "安全警长啦咘啦哆·防骗篇|幼儿安全科普|宝宝巴士",
+      "url": "https://www.ximalaya.com/album/76584761",
+      "author": "宝宝巴士",
+      "description": "一听就会的幼儿防骗自救指南，安全科普故事。",
+      "cover": "https://imagev2.xmcdn.com/storages/6b7e-audiofreehighqps/31/A5/GKwRIW4MsPRqAAO6SgQZoRGY.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "猫四月与精灵传说丨魔法少女的传奇征程丨奇喵宇宙",
+      "url": "https://www.ximalaya.com/album/73437750",
+      "author": "奇喵君故事",
+      "description": "伴生精灵，赐予我力量吧。魔法少女的传奇征程。",
+      "cover": "https://imagev2.xmcdn.com/storages/f291-audiofreehighqps/3A/02/GKwRIDoJtKA0AA0NPwKu7BmR.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "晚安妈妈小时候",
+      "url": "https://www.ximalaya.com/album/10829473",
+      "author": "晚安妈妈",
+      "description": "有趣的成长故事，走心的育儿心得。",
+      "cover": "https://imagev2.xmcdn.com/group30/M00/2B/94/wKgJXlnMY4niHU-CAAMy4MbOPuU174.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "白狼星探险队1·探险启航篇｜多多罗",
+      "url": "https://www.ximalaya.com/album/75694938",
+      "author": "多多罗",
+      "description": "世界遗迹的大探险，多多罗口碑新作。",
+      "cover": "https://imagev2.xmcdn.com/storages/6ef2-audiofreehighqps/65/0B/GKwRIRwJKsHIAAgx2AJ92paB.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "少年派1·欢乐上学记篇",
+      "url": "https://www.ximalaya.com/album/35567768",
+      "author": "棒棒老师",
+      "description": "少年派就是正能量，幽默精彩的校园故事。",
+      "cover": "https://imagev2.xmcdn.com/group78/M00/12/04/wKgO1l6ZflvQ1vjlAAFSXoGekac213.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
       "category": "音乐",
       "title": "静心音乐丨宁静舒压丨睡前",
       "url": "https://www.ximalaya.com/album/51704776",
@@ -3348,7 +4148,7 @@
       "url": "https://www.ximalaya.com/album/364178",
       "author": "张羊",
       "description": "张羊的音乐电台，每首歌背后都有一个故事。",
-      "cover": "http://fdfs.xmcdn.com/storages/d9e3-audiofreehighqps/34/C7/CMCoOR8E5HPBAAJqxwDUMEWf.jpeg"
+      "cover": "https://fdfs.xmcdn.com/storages/d9e3-audiofreehighqps/34/C7/CMCoOR8E5HPBAAJqxwDUMEWf.jpeg"
     },
     {
       "platform": "ximalaya",
@@ -3698,7 +4498,7 @@
       "url": "https://www.ximalaya.com/album/230311",
       "author": "小南 老歌情怀",
       "description": "小南 老歌情怀，喜马拉雅热门音乐专辑，放松助眠或日常陪伴都很合适。",
-      "cover": "http://imagev2.xmcdn.com/storages/4f8d-audiofreehighqps/F0/B0/GKwRIasFk4pqAAOwwwEEAxIl.jpeg!op_type=3&columns=640&rows=640"
+      "cover": "https://imagev2.xmcdn.com/storages/4f8d-audiofreehighqps/F0/B0/GKwRIasFk4pqAAOwwwEEAxIl.jpeg!op_type=3&columns=640&rows=640"
     },
     {
       "platform": "ximalaya",
@@ -3928,7 +4728,7 @@
       "url": "https://www.ximalaya.com/album/18460714",
       "author": "宝宝催眠曲轻音乐",
       "description": "宝宝催眠曲轻音乐，喜马拉雅热门音乐专辑，放松助眠或日常陪伴都很合适。",
-      "cover": "http://imagev2.xmcdn.com/storages/cd00-audiofreehighqps/7E/8B/GKwRIasMnZauAAOZzQQQEvV0.png!magick=webp"
+      "cover": "https://imagev2.xmcdn.com/storages/cd00-audiofreehighqps/7E/8B/GKwRIasMnZauAAOZzQQQEvV0.png!magick=webp"
     },
     {
       "platform": "ximalaya",
@@ -4009,6 +4809,206 @@
       "author": "有效催眠曲（婴儿般睡眠）",
       "description": "有效催眠曲（婴儿般睡眠），喜马拉雅热门音乐专辑，放松助眠或日常陪伴都很合适。",
       "cover": "https://imagev2.xmcdn.com/storages/f8f8-audiofreehighqps/DD/06/CMCoOSMDpS5uABMvbQBvQR4a.jpg!quality%3D1%26magick%3Dwebp%26op_type%3D3"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "雨声精选（1小时）纯享大自然助眠催眠-雷雨声，下雨",
+      "url": "https://www.ximalaya.com/album/74234855",
+      "author": "张玎生酮减肥",
+      "description": "精选下雨声，助眠大自然白噪音，纯享一小时。",
+      "cover": "https://imagev2.xmcdn.com/storages/52bd-audiofreehighqps/28/1A/GMCoOSYHuRO-AANjDAH1bW1p.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "五音疗愈Ⅱ五行养生Ⅱ安神静心Ⅱ解郁降燥",
+      "url": "https://www.ximalaya.com/album/56119385",
+      "author": "太音生疗愈",
+      "description": "百病生于气，止于音。五音疗愈安神静心。",
+      "cover": "https://imagev2.xmcdn.com/storages/d777-audiofreehighqps/AA/02/GMCoOSIHjsw_AACOMAHpnrIx.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "大自然疗愈纯音乐 | 深度放松 助眠减压 清除负能量",
+      "url": "https://www.ximalaya.com/album/45963761",
+      "author": "音乐人梦果",
+      "description": "大自然助眠治愈钢琴，一曲清音心归宁静。",
+      "cover": "https://imagev2.xmcdn.com/storages/938c-audiofreehighqps/CD/98/CMCoOR8D4aCNAALVAgB-4Y3U.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "行星钵音疗愈全集|深度催眠 冥想放松 全身心深度按摩",
+      "url": "https://www.ximalaya.com/album/23187843",
+      "author": "声谷",
+      "description": "包含四十一个音疗频率的完整钵音疗愈专辑。",
+      "cover": "https://imagev2.xmcdn.com/group74/M00/D2/F1/wKgO0l6Wc-Ohvoa2AAWSIGq5Kwg65.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "深度睡眠-重度失眠-安眠到天亮",
+      "url": "https://www.ximalaya.com/album/37788438",
+      "author": "你若来_我就在",
+      "description": "催眠静心音乐，改善紧张焦虑，安眠到天亮。",
+      "cover": "https://imagev2.xmcdn.com/group81/M0B/8B/56/wKgPEl65OhuQM-kQAAevroQX3_E338.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "深度睡眠|阿尔法冥想|97%的坚持不到一分钟",
+      "url": "https://www.ximalaya.com/album/71736368",
+      "author": "道源风吟",
+      "description": "阿尔法冥想助深度睡眠，放松身心快速入眠。",
+      "cover": "https://imagev2.xmcdn.com/storages/da7d-audiofreehighqps/A4/08/GKwRIJEHIbkjAAHhvgGycaNW.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "8090经典怀旧老歌",
+      "url": "https://www.ximalaya.com/album/82590487",
+      "author": "神奇之道",
+      "description": "重温八九十年代经典怀旧老歌，感受音乐魅力。",
+      "cover": "https://imagev2.xmcdn.com/storages/98d1-audiofreehighqps/21/B2/GKwRINsKZRVaAAJb0wLvPE5z.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "【世界上最美的钢琴曲】催眠音乐",
+      "url": "https://www.ximalaya.com/album/4050639",
+      "author": "若似晴天绍钧",
+      "description": "在温柔舒缓的钢琴旋律中安然入眠。",
+      "cover": "https://imagev2.xmcdn.com/group13/M00/40/F6/wKgDXVcKCg_C6mIlAAUDrv1fONk145.png"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "催眠音乐[深度睡眠]静心安眠入眠",
+      "url": "https://www.ximalaya.com/album/18600554",
+      "author": "重塑心灵心理训练中心",
+      "description": "冥想催眠音乐，带你进入深度睡眠。",
+      "cover": "https://imagev2.xmcdn.com/group49/M0A/46/2A/wKgKmFuwINazoA7_AATeIa5wdQk013.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "心灵疗愈：焦虑症抑郁症心理音乐",
+      "url": "https://www.ximalaya.com/album/11904910",
+      "author": "重塑心灵心理训练中心",
+      "description": "精选好心情必听心理音乐，心灵疗愈。",
+      "cover": "https://imagev2.xmcdn.com/group2/M01/1E/A9/wKgJRVolEK2juFqHAAFK1zWfTKk621.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "深度睡眠下雨声丨助眠雷雨声",
+      "url": "https://www.ximalaya.com/album/35674317",
+      "author": "Sue苏言",
+      "description": "深度睡眠三部曲之助眠雷雨声，伴你入眠。",
+      "cover": "https://imagev2.xmcdn.com/storages/daa2-audiofreehighqps/21/43/CMCoOSIDoSy3AAH2BgBuOah0.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "2023宇宙行星颂钵音助眠冥想｜催眠音乐 告别失眠",
+      "url": "https://www.ximalaya.com/album/31350164",
+      "author": "徐校长睡眠音乐",
+      "description": "颂钵音助眠冥想，大脑放松按摩告别失眠。",
+      "cover": "https://imagev2.xmcdn.com/storages/a3da-audiofreehighqps/5B/78/GMCoOSMHuVFBAAL9EwH1gkPs.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "8分钟，3D环境减压冥想|音乐疗愈",
+      "url": "https://www.ximalaya.com/album/28246572",
+      "author": "耳界_Earmersion",
+      "description": "八分钟三维环境减压冥想，音乐疗愈。",
+      "cover": "https://imagev2.xmcdn.com/group65/M02/6D/3E/wKgMal1l_CrDd62jAAIVsjylJTs506.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "深度睡眠417HZ脑波音乐",
+      "url": "https://www.ximalaya.com/album/42071401",
+      "author": "子珩要谦虚",
+      "description": "助眠、解压、冥想、专注的脑波音乐。",
+      "cover": "https://imagev2.xmcdn.com/group89/M06/D5/1F/wKg5CF9rDczQAqK1AAB0VvNLGYg628.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "重度失眠 一听就困 8小时深睡",
+      "url": "https://www.ximalaya.com/album/73328339",
+      "author": "陈学长KG",
+      "description": "一听就困，八小时深睡助眠音乐。",
+      "cover": "https://imagev2.xmcdn.com/storages/aa21-audiofreehighqps/B2/FD/GMCoOSYHdxJoAADRlgHisyER.png"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "那些年的单曲循环丨经典老歌丨怀旧金曲丨流行丨民谣",
+      "url": "https://www.ximalaya.com/album/75248374",
+      "author": "九月奶糖",
+      "description": "那些年单曲循环的经典老歌与怀旧金曲。",
+      "cover": "https://imagev2.xmcdn.com/storages/aceb-audiofreehighqps/5D/B4/GKwRIDoH_0KyAABd5QIKFy7W.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "《夜色钢琴曲》最新专辑",
+      "url": "https://www.ximalaya.com/album/35219974",
+      "author": "夜色钢琴曲赵海洋",
+      "description": "赵海洋原创钢琴曲精选，《夜色钢琴曲》升级版。",
+      "cover": "https://imagev2.xmcdn.com/storages/6892-audiofreehighqps/F5/16/GKwRIasFqaoDAAEOtwEJ58RA.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "田艺苗：古典音乐很难吗",
+      "url": "https://www.ximalaya.com/album/4854448",
+      "author": "田艺苗",
+      "description": "每天十分钟，陪你听懂古典音乐。",
+      "cover": "https://imagev2.xmcdn.com/group47/M04/86/CC/wKgKk1t9NdmzTzWuAADZ1mKedqI365.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "音乐记事本|一首歌一个故事",
+      "url": "https://www.ximalaya.com/album/47210030",
+      "author": "柠檬香香FM",
+      "description": "全网热门好歌推荐，一首歌一个故事。",
+      "cover": "https://imagev2.xmcdn.com/storages/923a-audiofreehighqps/9E/8F/GKwRIUEHjDzGAAGGDAHo09MM.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "带着音乐去旅行|缓解焦虑 舒缓心情 寻找生活乐趣",
+      "url": "https://www.ximalaya.com/album/35121055",
+      "author": "唐鸣",
+      "description": "一个人独处、看书、旅行时听的音乐集。",
+      "cover": "https://imagev2.xmcdn.com/group78/M0A/99/AB/wKgO4F5zHqfj483DAAFqCKMcL1o584.jpg"
     },
     {
       "platform": "ximalaya",
@@ -4218,7 +5218,7 @@
       "url": "https://www.ximalaya.com/album/9742774",
       "author": "郭德纲",
       "description": "郭德纲相声经典合集，老郭的代表段子一次听够。",
-      "cover": "http://fdfs.xmcdn.com/group19/M07/6A/01/wKgJK1f7NtzjTRo-AAijQ5rIFzU607.jpg"
+      "cover": "https://fdfs.xmcdn.com/group19/M07/6A/01/wKgJK1f7NtzjTRo-AAijQ5rIFzU607.jpg"
     },
     {
       "platform": "ximalaya",
@@ -4578,7 +5578,7 @@
       "url": "https://www.ximalaya.com/album/12471909",
       "author": "喜马拉雅相声评书",
       "description": "相声大师，经典相声评书合集，包袱密集，适合休闲解闷与伴睡。",
-      "cover": "http://imagev2.xmcdn.com/storages/7680-audiofreehighqps/04/E3/GKwRIJEMlZSOAARoHAQLxwtE.png!magick=webp"
+      "cover": "https://imagev2.xmcdn.com/storages/7680-audiofreehighqps/04/E3/GKwRIJEMlZSOAARoHAQLxwtE.png!magick=webp"
     },
     {
       "platform": "ximalaya",
@@ -4598,7 +5598,7 @@
       "url": "https://www.ximalaya.com/album/14794706",
       "author": "喜马拉雅相声评书",
       "description": "经典相声集，经典相声评书合集，包袱密集，适合休闲解闷与伴睡。",
-      "cover": "http://imagev2.xmcdn.com/storages/07ed-audiofreehighqps/4E/E1/GAqh9TMN40tyABUyHAScDQNa.jpg"
+      "cover": "https://imagev2.xmcdn.com/storages/07ed-audiofreehighqps/4E/E1/GAqh9TMN40tyABUyHAScDQNa.jpg"
     },
     {
       "platform": "ximalaya",
@@ -4809,6 +5809,206 @@
       "author": "喜马拉雅相声评书",
       "description": "水浒传 原著，经典相声评书合集，包袱密集，适合休闲解闷与伴睡。",
       "cover": "https://imagev2.xmcdn.com/storages/af7e-audiofreehighqps/36/2E/GKwRIUENXb0aAAKNPARnucSV.jpeg!magick=webp"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "【已完结】水浒传｜四大名著|李庆丰文化评书",
+      "url": "https://www.ximalaya.com/album/19761617",
+      "author": "华音李庆丰",
+      "description": "梁山聚义，演绎一场忠与义的故事。",
+      "cover": "https://imagev2.xmcdn.com/group57/M08/54/91/wKgLd1yGHhCTSHU3AAYEykG-MS4918.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "郭德纲单口相声精选｜老郭经典单口【免费收听】！",
+      "url": "https://www.ximalaya.com/album/9742745",
+      "author": "德云社郭德纲相声VIP",
+      "description": "郭德纲经典单口相声精选，免费收听。",
+      "cover": "https://imagev2.xmcdn.com/group30/M08/3D/DB/wKgJXlmBizuz1VNoAAA160CiASo604.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "郭德纲超清经典相声集【伴随入眠版】",
+      "url": "https://www.ximalaya.com/album/5932959",
+      "author": "德云社郭德纲相声VIP",
+      "description": "没有杂音的郭德纲相声，今夜做梦也会笑。",
+      "cover": "https://imagev2.xmcdn.com/group23/M02/5D/93/wKgJL1g0SKzTRwU9AAG1LGWoXWg235.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "德云社相声|无唱段伴睡|郭德纲于谦领衔",
+      "url": "https://www.ximalaya.com/album/57440563",
+      "author": "德云社郭德纲相声VIP",
+      "description": "每天一遍德云社，承包你的睡前欢乐。",
+      "cover": "https://imagev2.xmcdn.com/storages/1162-audiofreehighqps/B4/96/GKwRINsGCD3XAARYzQEq6YRA.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "郭德纲30年相声精选【超全过瘾版】",
+      "url": "https://www.ximalaya.com/album/67402361",
+      "author": "德云社郭德纲相声VIP",
+      "description": "江山父老能容我，不使人间造孽钱。三十年精选。",
+      "cover": "https://imagev2.xmcdn.com/storages/c334-audiofreehighqps/C0/BB/GMCoOSEH9OXnAATGGwIG4xk5.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "德云社郭德纲于谦最新相声集（2015-2025）",
+      "url": "https://www.ximalaya.com/album/63797080",
+      "author": "德云社郭德纲相声VIP",
+      "description": "金牌搭档神配合，段子新鲜包袱多。",
+      "cover": "https://imagev2.xmcdn.com/storages/9413-audiofreehighqps/2D/E4/GKwRIJEGLHIuAATOlQE7Nb3i.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "三侠剑 | 单田芳经典",
+      "url": "https://www.ximalaya.com/album/8154162",
+      "author": "单田芳评书",
+      "description": "武林侠士扬善伐恶，行侠仗义，单田芳经典评书。",
+      "cover": "https://imagev2.xmcdn.com/group47/M05/53/60/wKgKk1ufEHXxZnLQAAKdqZFMMEU542.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "郭德纲x于谦：一夜好眠丨解压爆笑合集丨精选无唱段",
+      "url": "https://www.ximalaya.com/album/78055125",
+      "author": "德云社郭德纲相声VIP",
+      "description": "解压相声伴您夜夜好梦，和烦恼说拜拜。",
+      "cover": "https://imagev2.xmcdn.com/storages/5390-audiofreehighqps/C8/85/GKwRIaII1I4zAAQBuAJY6rL9.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "郭德纲·于谦 明天见",
+      "url": "https://www.ximalaya.com/album/19366477",
+      "author": "德云社郭德纲相声VIP",
+      "description": "郭德纲与于谦作品持续更新，经典搭档相声集。",
+      "cover": "https://imagev2.xmcdn.com/storages/c7e4-audiofreehighqps/DF/5E/CKwRIDoEr4b5AAfwNQDAA9OV.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "郭德纲于谦经典“你”字系列",
+      "url": "https://www.ximalaya.com/album/9739820",
+      "author": "德云社郭德纲相声VIP",
+      "description": "郭德纲于谦经典你字系列相声合集。",
+      "cover": "https://imagev2.xmcdn.com/storages/0dd7-audiofreehighqps/6E/9B/GMCoOSUFdMPNAAKMowD7CJ1P.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "苗阜王声高清相声集",
+      "url": "https://www.ximalaya.com/album/35478516",
+      "author": "青曲茶馆",
+      "description": "苗阜、王声高清相声精选集，青曲社作品。",
+      "cover": "https://imagev2.xmcdn.com/group74/M04/90/3E/wKgO3F5x9U_ziqCQAAYFTpme678267.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "【高清】郭德纲单口《丑娘娘》",
+      "url": "https://www.ximalaya.com/album/8287357",
+      "author": "德云社郭德纲相声VIP",
+      "description": "郭德纲倾情演绎一代贤后钟无艳。",
+      "cover": "https://imagev2.xmcdn.com/group43/M07/5B/58/wKgKjVsg55jyfZKgAAICgPt2_yE295.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "童林传 | 单田芳经典",
+      "url": "https://www.ximalaya.com/album/3210",
+      "author": "单田芳评书",
+      "description": "讲述童林别开天地，最终创立无极门。",
+      "cover": "https://imagev2.xmcdn.com/storages/1309-audiofreehighqps/5A/07/CKwRIRwE4Ba1AAk4IQDSc1gP.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "龙虎风云会 | 单田芳经典",
+      "url": "https://www.ximalaya.com/album/8291856",
+      "author": "单田芳评书",
+      "description": "长篇侠义评书《白眉大侠》的继续和补充，可单独成章。",
+      "cover": "https://imagev2.xmcdn.com/storages/7078-audiofreehighqps/6D/8F/GKwRIDoFdLgCAALepwD7BU-I.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "郭德纲30年单口相声精选",
+      "url": "https://www.ximalaya.com/album/67988856",
+      "author": "德云社郭德纲相声VIP",
+      "description": "一句一个笑点，越听越有味儿。",
+      "cover": "https://imagev2.xmcdn.com/storages/5776-audiofreehighqps/B5/55/GKwRINsGXPsDAATa0QFYRrp0.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "小五义 | 单田芳经典",
+      "url": "https://www.ximalaya.com/album/8171922",
+      "author": "单田芳评书",
+      "description": "歌颂行侠仗义精神，单田芳经典评书。",
+      "cover": "https://imagev2.xmcdn.com/storages/2f75-audiofreehighqps/36/AA/GMCoOSYFfkXSABTh4gD9zE1U.png"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "清官册 | 单田芳经典",
+      "url": "https://www.ximalaya.com/album/236374",
+      "author": "单田芳评书",
+      "description": "施世纶办案正直无私，不畏强暴。",
+      "cover": "https://imagev2.xmcdn.com/storages/7a25-audiofreehighqps/6B/A5/CKwRIJEEpihpAAjRDQC8q4IG.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "水浒传|广播版|单田芳评书",
+      "url": "https://www.ximalaya.com/album/71762635",
+      "author": "单田芳评书",
+      "description": "一百单八将啸聚梁山，替天行道。",
+      "cover": "https://imagev2.xmcdn.com/storages/86a0-audiofreehighqps/C4/3E/GMCoOSEHIuL6AALLrAGy56e4.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "郭德纲相声十年经典",
+      "url": "https://www.ximalaya.com/album/2667276",
+      "author": "德云社郭德纲相声VIP",
+      "description": "睡前必听，郭德纲官方定时更新十年经典。",
+      "cover": "https://imagev2.xmcdn.com/storages/18db-audiofreehighqps/F5/56/GMCoOSQFflQrABhLIgD90Xd9.png"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "雍正剑侠图（第一部）之两打杭州擂｜王玥波评书作品",
+      "url": "https://www.ximalaya.com/album/8713505",
+      "author": "王玥波书场",
+      "description": "童林下山学艺、结识南北侠客、杭州擂台大战法禅。",
+      "cover": "https://imagev2.xmcdn.com/group29/M04/30/61/wKgJWVlCKo_D89g_AAOJ3CXbwIw121.jpg"
     }
   ]
 }

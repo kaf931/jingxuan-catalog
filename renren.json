@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T09:15:09+08:00",
+  "updatedAt": "2026-12-30T12:15:49+08:00",
   "categories": [
     "美剧",
     "韩剧",
@@ -813,6 +813,206 @@
     {
       "platform": "renren",
       "section": "featured",
+      "category": "美剧",
+      "title": "希区柯克剧场 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/1",
+      "author": "阿尔弗雷德·希区柯克",
+      "description": "希区柯克主持的经典悬疑短剧集，每集一个独立的惊悚故事，结尾必有反转。",
+      "cover": "https://image.tmdb.org/t/p/w342/1hpYtrlKluJZPivU1HpMjeb0xmA.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "成长的烦恼 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/3",
+      "author": "艾伦·锡克/乔安娜·科恩斯/柯克·卡梅隆",
+      "description": "西弗一家三代同堂的日常喜剧，父亲在家带娃，母亲外出工作。",
+      "cover": "https://image.tmdb.org/t/p/w342/tRKRXRoLg5W1XZel9MUux9K2cnk.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "大西洋底来的人",
+      "url": "https://mh.yichengwlkj.com/drama/6",
+      "author": "帕特里克·杜菲/贝琳达·蒙哥马利",
+      "description": "失忆的神秘男子能在水下呼吸，被科学家招募执行深海任务。",
+      "cover": "https://image.tmdb.org/t/p/w342/f5WOAtEMUdQMVQJKVfMge6GBaBQ.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "火线 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/10",
+      "author": "多米尼克·韦斯特/伊德里斯·艾尔巴",
+      "description": "巴尔的摩警察与毒贩的真实对峙，被誉为史上最佳美剧之一。",
+      "cover": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/26218/season_c/26uJHM7xl8Rbt09szI3cCe9IzSLQFu55uIcjHPmL.webp"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "马可波罗 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/11",
+      "author": "洛伦佐·里凯尔米/朱珠",
+      "description": "年轻的马可·波罗被困忽必烈宫廷，在权谋与战争中求生。",
+      "cover": "https://image.tmdb.org/t/p/w342/syYTHCBvFlobr8eJjQMKAjrn9yV.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "球手们 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/501",
+      "author": "道恩·强森/罗伯·科德里",
+      "description": "退役橄榄球星转行做财务顾问，处理球星们的金钱与麻烦。",
+      "cover": "https://image.tmdb.org/t/p/w342/WyIazPyjmcFMC42nWEpI0jr56x.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "惊声尖叫 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/510",
+      "author": "维拉·菲茨杰拉德/贝克斯·泰勒-克劳斯",
+      "description": "小镇连环杀手戴着鬼脸面具行凶，少女们被迫直面过去。",
+      "cover": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/3694/season_1/9qPnlQZstVkeWA1zuTmgrpCPaAC4TbEHi81jfy5e.webp"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "黑金血泪",
+      "url": "https://mh.yichengwlkj.com/drama/511",
+      "author": "唐·约翰逊/蔡斯·克劳福",
+      "description": "北达科他石油热中，年轻夫妇与石油大亨争夺财富与地盘。",
+      "cover": "https://image.tmdb.org/t/p/w342/7GUnnYuSOUbFBcbmZpjVRWu4pzw.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "喜当爷",
+      "url": "https://mh.yichengwlkj.com/drama/514",
+      "author": "约翰·斯塔莫斯/乔什·佩克",
+      "description": "风流餐厅老板突然发现自己有儿子，还有了孙女。",
+      "cover": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/235229/season_c/lRrcIA5AaCgoq9YjHZM2xVH2C1uFWTJzb6yHW840.webp"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "随性所欲 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/515",
+      "author": "米凯拉·沃特金斯/汤米·杜威",
+      "description": "离婚姐姐搬进弟弟家，两人互相吐槽彼此的约会生活。",
+      "cover": "https://image.tmdb.org/t/p/w342/wWxTA0T98HRaIqP01iQtuY9QlOC.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "暗黑刽子手",
+      "url": "https://mh.yichengwlkj.com/drama/517",
+      "author": "李·琼斯/凯蒂·萨加尔",
+      "description": "14世纪威尔士骑士被迫成为刽子手，在暴政下暗中复仇。",
+      "cover": "https://artworks.thetvdb.com/banners/posters/279227-2.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "我是僵尸 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/519",
+      "author": "萝丝·麦基弗/马尔科姆·古德温",
+      "description": "变成僵尸的法医靠吃死者大脑破案，还会继承死者记忆。",
+      "cover": "https://image.tmdb.org/t/p/w342/q4YzDkKo4p0OISPIfd896vTy28V.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "行尸走肉 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/524",
+      "author": "安德鲁·林肯/诺曼·瑞杜斯",
+      "description": "末日丧尸爆发，警长瑞克带领幸存者在废墟中求生。",
+      "cover": "https://image.tmdb.org/t/p/w342/tbLYPrm58HONn0jdmeff1Q2XmSA.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "最后一个男人 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/530",
+      "author": "威尔·福特/克里斯汀·沙尔",
+      "description": "病毒灭绝人类后，孤独的男人以为自己是地球上最后一人。",
+      "cover": "https://image.tmdb.org/t/p/w342/keT7RbKFsXO8UHjbjK8kSfqOODN.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "始祖家族 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/532",
+      "author": "约瑟夫·摩根/丹尼尔·吉里斯",
+      "description": "吸血鬼始祖家族重返新奥尔良，与女巫狼人争夺地盘。",
+      "cover": "https://image.tmdb.org/t/p/w342/5mRTFdG5HAWSjSQ2XsmRsEH5wmU.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "吉尔莫女孩 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/768",
+      "author": "劳伦·格拉汉姆/阿丽克西斯·布莱德尔",
+      "description": "年轻母亲与女儿如姐妹般相处，在小镇星谷的温暖日常。",
+      "cover": "https://image.tmdb.org/t/p/w342/sg2TPZaDQ6fjzJgSCfzxXidmVQW.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "工作狂 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/1383",
+      "author": "布雷克·安德森/亚当·德文/安德斯·霍尔姆",
+      "description": "三个电话销售员整天摸鱼胡闹的无厘头喜剧。",
+      "cover": "https://image.tmdb.org/t/p/w342/qK42mT2Z23F5SCofoOnAejfkFNV.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "黑霹雳 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/11721",
+      "author": "克里斯·威廉姆斯/娜费莎·威廉姆斯",
+      "description": "退休的超级英雄校长为保护女儿重披战衣打击黑帮。",
+      "cover": "https://image.tmdb.org/t/p/w342/kg0RiJl2xj7yZvXjGQqIqLAsky1.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "沼泽怪物",
+      "url": "https://mh.yichengwlkj.com/drama/14985",
+      "author": "迪伦·雷诺兹/克莉丝托·里德",
+      "description": "科学家在沼泽中变异成怪物，守护小镇的黑暗秘密。",
+      "cover": "https://image.tmdb.org/t/p/w342/p35eDRd1U60gbFPQOAXkFFa8sY2.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "透明家庭 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/851",
+      "author": "杰弗里·坦伯/加比·霍夫曼",
+      "description": "父亲向家人出柜为跨性别女性，全家重新认识彼此。",
+      "cover": "https://artworks.thetvdb.com/banners/posters/278334-1.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
       "category": "韩剧",
       "title": "那年，我们",
       "url": "https://mh.yichengwlkj.com/drama/38217",
@@ -1609,6 +1809,206 @@
       "author": "全度妍/金高银",
       "description": "《认罪之罪》是一部悬疑惊悚剧，讲述了被指控谋杀丈夫的女人允秀和一个被称为女巫的神秘女人暮恩，以及她们之间的种种秘密。",
       "cover": "https://www.66tutup.com/2025/4461.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "心里的声音(网络版)",
+      "url": "https://mh.yichengwlkj.com/drama/11093",
+      "author": "李光洙/郑素敏",
+      "description": "漫画家赵石一家的爆笑日常，改编自人气网络漫画。",
+      "cover": "https://image.tmdb.org/t/p/w342/l2EzNJQNh2onlefGuucboFy8WV8.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "积极的体质",
+      "url": "https://mh.yichengwlkj.com/drama/11097",
+      "author": "都暻秀/蔡书珍",
+      "description": "电影系学生筹拍毕业作品，请前女友出演女主角。",
+      "cover": "https://image.tmdb.org/t/p/w342/hGlnroGLVmTng5UEOjWp696iUju.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "杀了我治愈我",
+      "url": "https://mh.yichengwlkj.com/drama/11182",
+      "author": "池晟/黄正音",
+      "description": "财阀继承人患有多重人格，精神科医生秘密为他治疗。",
+      "cover": "https://image.tmdb.org/t/p/w342/5C8YoyR7WgIofbeYeAah1VrRecc.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "上流社会",
+      "url": "https://mh.yichengwlkj.com/drama/11183",
+      "author": "金宥真/盛骏/朴炯植/林智妍",
+      "description": "财阀千金隐瞒身份打工，与富二代和普通人交错相爱。",
+      "cover": "https://image.tmdb.org/t/p/w342/6ZrXfQSPiSL20a1GW4UXdYRuOk4.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "下女们",
+      "url": "https://mh.yichengwlkj.com/drama/11184",
+      "author": "郑柔美/吴智昊",
+      "description": "贵族小姐家道中落沦为奴婢，在等级森严的朝鲜求生。",
+      "cover": "https://image.tmdb.org/t/p/w342/sD5xCClBjPIvFclXDzvcyO7CfN8.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "摩登农夫",
+      "url": "https://mh.yichengwlkj.com/drama/11190",
+      "author": "李弘基/李荷妮",
+      "description": "摇滚乐队成员下乡种地，闹出一连串乡村笑话。",
+      "cover": "https://image.tmdb.org/t/p/w342/nqM1kx1n8pY5cHXLN2X0V2pYDA8.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "未生",
+      "url": "https://mh.yichengwlkj.com/drama/11191",
+      "author": "任时完/李圣旻",
+      "description": "围棋少年进入大公司当实习生，在职场中艰难成长。",
+      "cover": "https://image.tmdb.org/t/p/w342/7QP03KY6H5z0JcIZMfqZbNBeRzM.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "坏家伙们 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/11192",
+      "author": "金相中/马东锡/朴海镇",
+      "description": "刑警召集重刑犯组成特别小组，以恶制恶追捕连环杀手。",
+      "cover": "https://image.tmdb.org/t/p/w342/dRIMX2AKSgeBmykrtOkkB6mLlqb.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "秘密的门",
+      "url": "https://mh.yichengwlkj.com/drama/11193",
+      "author": "韩石圭/李帝勋",
+      "description": "英祖与世子李愃父子之间关于真相与王权的对峙。",
+      "cover": "https://m.media-amazon.com/images/I/81DEVlrurjL._AC_SL2048_.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "对我而言，可爱的她",
+      "url": "https://mh.yichengwlkj.com/drama/11194",
+      "author": "Rain/郑秀晶",
+      "description": "音乐制作人收留已故恋人的妹妹，帮她追逐歌手梦。",
+      "cover": "https://image.tmdb.org/t/p/w342/5Nc0fVlAZze4l574v1j5GnJNdbC.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "继承者们",
+      "url": "https://mh.yichengwlkj.com/drama/11251",
+      "author": "李敏镐/朴信惠",
+      "description": "财阀继承人与灰姑娘在贵族高中相遇相恋。",
+      "cover": "https://image.tmdb.org/t/p/w342/asVatKAwDD1N5cx3v3GZkzdeVh0.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "主君的太阳",
+      "url": "https://mh.yichengwlkj.com/drama/11252",
+      "author": "苏志燮/孔晓振",
+      "description": "能看见鬼魂的女人，只有触碰冷漠社长时鬼魂才会消失。",
+      "cover": "https://image.tmdb.org/t/p/w342/tN11CoeJE9pi5exrmshGDV5YChD.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "张玉贞，为爱而生",
+      "url": "https://mh.yichengwlkj.com/drama/11256",
+      "author": "金泰熙/刘亚仁",
+      "description": "张玉贞从宫女一步步成为朝鲜王妃的爱恨人生。",
+      "cover": "https://image.tmdb.org/t/p/w342/s88cNH0LriVZI3idz4XV1ONJz8N.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "财阀家的小儿子",
+      "url": "https://mh.yichengwlkj.com/drama/40301",
+      "author": "宋仲基/李星民",
+      "description": "被财阀谋害的秘书重生为财阀小孙子，展开复仇。",
+      "cover": "https://image.tmdb.org/t/p/w342/2QlJoF52aHF2kqIJuBwd9QsaOq4.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "检察官内传",
+      "url": "https://mh.yichengwlkj.com/drama/16705",
+      "author": "李善均/郑丽媛",
+      "description": "地方检察官们的日常，没有大案，只有生活的鸡毛蒜皮。",
+      "cover": "https://image.tmdb.org/t/p/w342/w5B4aKH1UJ3OafVrpyhqi59ccit.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "黑狗",
+      "url": "https://mh.yichengwlkj.com/drama/16706",
+      "author": "徐玄振/罗美兰",
+      "description": "临时教师在私立高中站稳脚跟的现实职场故事。",
+      "cover": "https://image.tmdb.org/t/p/w342/dWssO0oGC6b3PtN5uarGuVp66Uv.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "会读心术的那小子",
+      "url": "https://mh.yichengwlkj.com/drama/14090",
+      "author": "朴珍荣/申睿恩",
+      "description": "能读取物品记忆的少年与女警联手追查纵火案。",
+      "cover": "https://image.tmdb.org/t/p/w342/lCWNdVLOXGFCEP9em00aKA0DLh9.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "杀之",
+      "url": "https://mh.yichengwlkj.com/drama/14091",
+      "author": "张基龙/林珍娜",
+      "description": "顶级杀手与女刑警因连环命案相遇，命运交缠。",
+      "cover": "https://artworks.thetvdb.com/banners/posters/5c89239fd669e.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "优越的一天",
+      "url": "https://mh.yichengwlkj.com/drama/39038",
+      "author": "晋久/河道权",
+      "description": "消防员被迫在一天内找到连环杀手，否则女儿性命不保。",
+      "cover": "https://image.tmdb.org/t/p/w342/7nx9yMmqkKWMzIOWcIQRRtGXn1r.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "钢铁人",
+      "url": "https://mh.yichengwlkj.com/drama/11195",
+      "author": "李栋旭/申世景",
+      "description": "游戏公司CEO身怀超能力，与正义感强的女职员相爱。",
+      "cover": "https://image.tmdb.org/t/p/w342/30k63IJt61j9ix1ZoDzqbmlvb4f.jpg"
     },
     {
       "platform": "renren",
@@ -2413,6 +2813,206 @@
     {
       "platform": "renren",
       "section": "featured",
+      "category": "日剧",
+      "title": "民王",
+      "url": "https://mh.yichengwlkj.com/drama/3554",
+      "author": "远藤宪一/菅田将晖",
+      "description": "首相与废柴儿子灵魂互换，闹出政坛大乌龙。",
+      "cover": "https://artworks.thetvdb.com/banners/series/297461/posters/5f67451dca3eb.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "武士老师",
+      "url": "https://mh.yichengwlkj.com/drama/3556",
+      "author": "锦户亮/森迫永依",
+      "description": "幕末武士穿越到现代当补习班老师，行侠仗义。",
+      "cover": "https://image.tmdb.org/t/p/w342/g27fHa0hvwJc44aJOE2z0C0JYSZ.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "雾之旗",
+      "url": "https://mh.yichengwlkj.com/drama/3558",
+      "author": "堀北真希/椎名桔平",
+      "description": "少女为洗刷哥哥冤屈，向冷血律师展开复仇。",
+      "cover": "https://image.tmdb.org/t/p/w342/tOl2yRrWLnZcbrEGPeHsK9OYMFI.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "血疑",
+      "url": "https://mh.yichengwlkj.com/drama/3560",
+      "author": "山口百惠/三浦友和",
+      "description": "白血病少女与医学生相爱，经典催泪爱情剧。",
+      "cover": "https://m.media-amazon.com/images/I/71TNh8ZAQjL.jpg_BO30,255,255,255_UF900,850_SR1910,1000,0,C_QL100_.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "胜者即是正义(SP 2013)",
+      "url": "https://mh.yichengwlkj.com/drama/3565",
+      "author": "堺雅人/新垣结衣",
+      "description": "毒舌律师古美门为打赢官司不择手段的特别篇。",
+      "cover": "https://image.tmdb.org/t/p/w342/qn9v3ZtTz6AyaC3Pm335AsGiXA.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "浅草福丸旅馆 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/4319",
+      "author": "西田敏行/贺来千香子",
+      "description": "浅草老旅馆老板热心助人，平凡小人物的温情故事。",
+      "cover": "https://image.tmdb.org/t/p/w342/qdZ2weilU2mEQCDISioWKnd7O8Q.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "兽医杜立德",
+      "url": "https://mh.yichengwlkj.com/drama/4320",
+      "author": "小栗旬/井上真央",
+      "description": "毒舌兽医只认钱却医术高明，治愈动物也治愈人心。",
+      "cover": "https://m.media-amazon.com/images/I/71ohAbDU5wL._AC_UF894,1000_QL80_.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "没有玫瑰的花店",
+      "url": "https://mh.yichengwlkj.com/drama/4321",
+      "author": "香取慎吾/竹内结子",
+      "description": "单亲爸爸经营花店，与失明女子相遇相恋。",
+      "cover": "https://artworks.thetvdb.com/banners/seasons/90891-1.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "浪花少年侦探团",
+      "url": "https://mh.yichengwlkj.com/drama/4324",
+      "author": "多部未华子/小池彻平",
+      "description": "小学老师带着学生们破解身边的小小谜团。",
+      "cover": "https://image.tmdb.org/t/p/w342/zvRERCTrT63byjblQNyXjYGGe73.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "昨夜的咖喱 明日的面包",
+      "url": "https://mh.yichengwlkj.com/drama/4327",
+      "author": "仲里依纱/星野源",
+      "description": "丈夫去世后，妻子与公公同住互相治愈的日常。",
+      "cover": "https://image.tmdb.org/t/p/w342/82UVxXT4JUo2qF3Z5tlvjut21IT.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "理想的儿子",
+      "url": "https://mh.yichengwlkj.com/drama/4399",
+      "author": "山田凉介/铃木京香",
+      "description": "母亲极度溺爱儿子，母子关系的爆笑与温情。",
+      "cover": "https://image.tmdb.org/t/p/w342/iOtNvMpxuTo1pPlEwwdeo8dDEbw.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "Q10",
+      "url": "https://mh.yichengwlkj.com/drama/4400",
+      "author": "佐藤健/前田敦子",
+      "description": "高中生捡到机器人少女，展开青涩的校园故事。",
+      "cover": "https://artworks.thetvdb.com/banners/series/207001/posters/5f49f2685373b.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "铁板少女小茜",
+      "url": "https://mh.yichengwlkj.com/drama/4435",
+      "author": "堀北真希/片濑那奈",
+      "description": "少女为重振父亲的铁板烧店四处寻找顶级食材。",
+      "cover": "https://artworks.thetvdb.com/banners/posters/106771-1.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "世界奇妙物语(2018年春季特别篇)",
+      "url": "https://mh.yichengwlkj.com/drama/12176",
+      "author": "塔摩利",
+      "description": "经典奇幻短剧集，每集一个细思极恐的奇妙故事。",
+      "cover": "https://image.tmdb.org/t/p/w342/jUYZpCHpgiXNTy2mJAYF4rQOkwB.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "昭和元禄落语心中",
+      "url": "https://mh.yichengwlkj.com/drama/12920",
+      "author": "冈田将生/山崎育三郎",
+      "description": "落语艺人的师徒传承与昭和时代的爱恨纠葛。",
+      "cover": "https://m.media-amazon.com/images/I/81mJ8JEr9SL._AC_SL1500_.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "大恋爱~和忘了我的你",
+      "url": "https://mh.yichengwlkj.com/drama/12923",
+      "author": "户田惠梨香/室毅",
+      "description": "女医生患上阿尔茨海默症，与小说家丈夫相守相爱。",
+      "cover": "https://image.tmdb.org/t/p/w342/b3gJCdrURKxwTf7gfAkCTDkPh5b.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "SUITS 金装律师 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/12924",
+      "author": "织田裕二/中岛裕翔",
+      "description": "王牌律师与天才青年搭档，在法庭上无往不利。",
+      "cover": "https://m.media-amazon.com/images/M/MV5BZTQ0OGI0MjYtMmY0Ny00YTQyLWIwM2YtZjkyMTExNWVkNjc0XkEyXkFqcGc@._V1_UY1200_CR304,0,630,1200_AL_.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "TALIO 复仇代行的两人",
+      "url": "https://mh.yichengwlkj.com/drama/32943",
+      "author": "滨田岳/冈田将生",
+      "description": "律师与前骗子搭档，替委托人合法复仇。",
+      "cover": "https://image.tmdb.org/t/p/w342/zgyi0CCQCqZO4fPkGeehyBui6M2.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "龙樱 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/12461",
+      "author": "阿部宽/长谷川京子",
+      "description": "暴走族律师带领差生冲刺东京大学的热血故事。",
+      "cover": "https://image.tmdb.org/t/p/w342/6JQZKKs2dfp0M4fQqGc31iBBa7d.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "小小食杂铺",
+      "url": "https://mh.yichengwlkj.com/drama/3559",
+      "author": "小田切让/尾野真千子",
+      "description": "青年与奶奶守着东京下町的粗点心小店，与青梅竹马重逢。",
+      "cover": "https://m.media-amazon.com/images/S/pv-target-images/1992393ad19132fb36a48aa68944d5046e8c7396bdb60281305495d28bcd2f92.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
       "category": "英剧",
       "title": "好兆头 第一季",
       "url": "https://mh.yichengwlkj.com/drama/14984",
@@ -3209,6 +3809,206 @@
       "author": "赫洛·费因斯-提芬/多纳尔·芬恩",
       "description": "故事改编自安德鲁·莱恩的同名畅销小说，讲述年少生涩的夏洛克·福尔摩斯卷入一起牛津大学的谋杀疑案，他的自由因此受到威胁",
       "cover": "https://pbtmdbsvr.b-cdn.net/t/p/original/nt66gATSeIWsdYcN4933p6NBEfr.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "真实的人类 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/502",
+      "author": "嘉玛·陈/威廉·赫特",
+      "description": "仿生机器人进入家庭生活，自我意识逐渐觉醒。",
+      "cover": "https://image.tmdb.org/t/p/w342/iLZmeO0afpBDEELGuP6ZujRlKe7.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "黑暗物质 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/508",
+      "author": "达芙妮·基恩/詹姆斯·麦卡沃伊",
+      "description": "少女莱拉在平行世界寻找失踪朋友，揭开尘之谜。",
+      "cover": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/9729/season_c/iwWHvv2VZyBDSyEj4WrNr7bewqZ70OoJAWarwni9.webp"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "梅林传奇 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/846",
+      "author": "科林·摩根/布莱德利·詹姆斯",
+      "description": "年轻的梅林隐藏魔法，守护未来的亚瑟王。",
+      "cover": "https://image.tmdb.org/t/p/w342/c9QD4c1S8iJWCPlp5Ynh8t716Ca.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "心理追凶 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/852",
+      "author": "罗布森·格林/西蒙娜·拉比布",
+      "description": "临床心理学家协助警方侧写连环杀手。",
+      "cover": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/26219/season_c/c6SHjsDtjo47qEgZLZsslG3H8rw6Daa0yaigZaeW.webp"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "军情五处 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/863",
+      "author": "马修·麦克费登/彼得·弗斯",
+      "description": "英国军情五处特工在伦敦应对恐怖威胁。",
+      "cover": "https://image.tmdb.org/t/p/w342/5kODxCYihuM49oQWke6GfHdsRT6.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "辛巴达",
+      "url": "https://mh.yichengwlkj.com/drama/881",
+      "author": "埃利奥特·奈特/纳文·安德鲁斯",
+      "description": "水手辛巴达被诅咒无法久留陆地，扬帆寻找救赎。",
+      "cover": "https://image.tmdb.org/t/p/w342/9SaLscmXj3cJUKJaLQcA7ONuVWB.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "牧师神探 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/1377",
+      "author": "詹姆斯·诺顿/罗布森·格林",
+      "description": "牧师与警探搭档，破解小镇上的谋杀案。",
+      "cover": "https://image.tmdb.org/t/p/w342/m3CTcGf6pMevmC215YLr2ZfTv9n.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "罗马 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/1380",
+      "author": "凯文·麦克基德/雷·史蒂文森",
+      "description": "两名士兵的命运与罗马共和国覆灭交织在一起。",
+      "cover": "https://image.tmdb.org/t/p/w342/8DRi3zRApy2HgsY2YctYrSZLfCq.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "殊途同归 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/1500",
+      "author": "克里斯托弗·埃克莱斯顿/朱丽叶·斯蒂文森",
+      "description": "每集讲述一名被告如何一步步走上法庭。",
+      "cover": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/163534/season_2/HQlCYqdBxIpOBhHcAtluQvDfyyclMbwA3PMZ4XEh.webp"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "灰马酒店",
+      "url": "https://mh.yichengwlkj.com/drama/17125",
+      "author": "鲁弗斯·塞维尔/卡雅·斯考达里奥",
+      "description": "男子名字出现在死者名单上，追查神秘的灰马酒店。",
+      "cover": "https://image.tmdb.org/t/p/w342/x2wu80dxUAHVmksi33rST1AbkWE.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "屋事生非 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/35605",
+      "author": "西蒙·佩吉/杰西卡·史蒂文森",
+      "description": "假扮情侣合租公寓的两人与怪邻居的日常喜剧。",
+      "cover": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/31989/season_c/u7TQIuVpuViwTnSogrfBy6AucPgqKBtyTT9Q75WA.webp"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "米德镇的春天",
+      "url": "https://mh.yichengwlkj.com/drama/35838",
+      "author": "朱丽叶·奥布里/鲁弗斯·塞维尔",
+      "description": "19世纪小镇上理想主义者的婚姻与人生抉择。",
+      "cover": "https://image.tmdb.org/t/p/w342/othGGgoOWngd4UQpbk3vGrD4QGD.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "恋爱无名氏 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/35839",
+      "author": "约翰尼·弗林/安东尼娅·托马斯",
+      "description": "男子确诊后逐一联系前任，回顾每段恋情。",
+      "cover": "https://image.tmdb.org/t/p/w342/pWXx3zHzIX91VWM0oJGJtisce0Q.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "一位年轻医生的笔记 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/41229",
+      "author": "丹尼尔·雷德克里夫/乔·哈姆",
+      "description": "年轻医生在俄国乡村行医，与年老的自己对话。",
+      "cover": "https://image.tmdb.org/t/p/w342/2kPfYCt7BNfbjWRwA0GR7LVsyLg.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "我欲为人 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/41235",
+      "author": "艾丹·特纳/拉塞尔·托维/莱诺拉·克里奇洛",
+      "description": "吸血鬼、狼人和幽灵合租，努力过正常人生活。",
+      "cover": "https://image.tmdb.org/t/p/w342/rlDefnxVHcXwwm2bxPHknNRl4l.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "辣妈庄园 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/41244",
+      "author": "朱丽娅·萨瓦拉/多恩·弗伦奇",
+      "description": "少女离开乡村去小镇邮局工作，见证时代变迁。",
+      "cover": "https://image.tmdb.org/t/p/w342/c8bFv6bTqW4Jp0H9aWKLhI1g9FL.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "普罗旺斯谋杀案 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/41247",
+      "author": "罗杰·阿拉姆/南希·卡罗尔",
+      "description": "退休法官在普罗旺斯协助警方调查谋杀案。",
+      "cover": "https://image.tmdb.org/t/p/w342/f9BNhfrsCgIp5GuVHJd4ToFx9SY.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "狱警生活 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/41257",
+      "author": "尼娜·索珊娅/杰米-李·奥唐纳",
+      "description": "女子监狱狱警们的工作日常与人性考验。",
+      "cover": "https://m.media-amazon.com/images/M/MV5BNDYzZDY4MTgtZDE4My00Y2NiLThjNmItOGE0ZDY4ZmExMGU2XkEyXkFqcGc@._V1_UY1200_CR112,0,630,1200_AL_.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "天堂岛之外",
+      "url": "https://mh.yichengwlkj.com/drama/41401",
+      "author": "克里斯·马歇尔/莎莉·布雷顿",
+      "description": "警探亨弗里搬到康沃尔小镇，继续破解奇案。",
+      "cover": "https://image.tmdb.org/t/p/w342/7zwbypEzcjOyNuTLSD43fTB9kR8.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "远大前程",
+      "url": "https://mh.yichengwlkj.com/drama/41402",
+      "author": "费昂·怀特海德/奥莉维娅·柯尔曼",
+      "description": "孤儿皮普获得神秘资助，跻身上流社会的成长故事。",
+      "cover": "https://image.tmdb.org/t/p/w342/i4qZ6kJ4GnHuCDFTegcOVmZxipn.jpg"
     },
     {
       "platform": "renren",
@@ -4013,6 +4813,206 @@
     {
       "platform": "renren",
       "section": "featured",
+      "category": "泰剧",
+      "title": "天上的鱼",
+      "url": "https://mh.yichengwlkj.com/drama/34551",
+      "author": "Pond/Phuwin",
+      "description": "牙科学生暗恋学长，请情敌帮忙追求却渐渐心动。",
+      "cover": "https://image.tmdb.org/t/p/w342/rlilzasFpHZIGjfW3DyfdSfzHYQ.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "酒吧大姐大",
+      "url": "https://mh.yichengwlkj.com/drama/34554",
+      "author": "克丽丝·霍旺/韦阿·森恩",
+      "description": "女老板接手男模酒吧，与员工们闹出连串笑话。",
+      "cover": "https://image.tmdb.org/t/p/w342/l8PPdqubUaTxqLF96sUq3KRG7sa.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "幽灵先生帮帮我",
+      "url": "https://mh.yichengwlkj.com/drama/38042",
+      "author": "辰塔维·塔纳西维/黛安娜·芙丽珀",
+      "description": "女子能看见鬼魂，帮幽灵完成心愿也收获爱情。",
+      "cover": "https://image.tmdb.org/t/p/w342/wqrok8LbXc5sOSsJuWwwzPE3RRO.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "我的会长男友",
+      "url": "https://mh.yichengwlkj.com/drama/40298",
+      "author": "Gemini/Fourth",
+      "description": "乐队主唱为保住社团，讨好学生会会长却动了心。",
+      "cover": "https://image.tmdb.org/t/p/w342/uRHmWILH7P3zAhJHkdcUQFvwXd6.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "情根固爱",
+      "url": "https://mh.yichengwlkj.com/drama/40300",
+      "author": "素帕莎·他那差/克丽丝·霍旺",
+      "description": "两名女子因家族恩怨纠缠，在爱与恨之间挣扎。",
+      "cover": "https://image.tmdb.org/t/p/w342/peQ1ZlYZs3kyLxx6Iwxzl9766aE.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "抓爱游戏",
+      "url": "https://mh.yichengwlkj.com/drama/40303",
+      "author": "萨朋·阿萨瓦蒙空/西拉陂普·玛尼提坤",
+      "description": "私家侦探受雇抓出轨，却与委托人擦出火花。",
+      "cover": "https://image.tmdb.org/t/p/w342/zP0xbGRq9t2AOdHoOgbqBTg1LmF.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "血脉相承",
+      "url": "https://mh.yichengwlkj.com/drama/40304",
+      "author": "拉塔鹏·塔纳帕特/伊萨里亚·赛萨南",
+      "description": "豪门家族的血脉秘密与继承之争。",
+      "cover": "https://image.tmdb.org/t/p/w342/mZAEkuo3FeMVZDYAdp0gKzamId3.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "我的ID是江南美人(泰版)",
+      "url": "https://mh.yichengwlkj.com/drama/40677",
+      "author": "帕查彤·塔娜瓦/梅塔文·欧帕西安卡琼",
+      "description": "整容后的女孩进入大学，面对外貌偏见与初恋。",
+      "cover": "https://image.tmdb.org/t/p/w342/9r4fOH6Lika1gtvAQFyWMxGkiTz.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "隐爱议程",
+      "url": "https://mh.yichengwlkj.com/drama/44485",
+      "author": "Joong/Dunk",
+      "description": "学长为追回前女友请学弟帮忙，却假戏真做。",
+      "cover": "https://image.tmdb.org/t/p/w342/iewI8qJdiCe65N4j3ZKF3IMASwu.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "玩火之风",
+      "url": "https://mh.yichengwlkj.com/drama/48270",
+      "author": "肯帕莎·斯莉苏卡化/提拉达·迈特瓦拉育",
+      "description": "女子为报复出轨丈夫，展开精心策划的反击。",
+      "cover": "https://artworks.thetvdb.com/banners/v4/series/444199/posters/66084c253355e.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "我们是",
+      "url": "https://mh.yichengwlkj.com/drama/48273",
+      "author": "Pond/Phuwin",
+      "description": "四对大学好友的青春恋爱群像剧。",
+      "cover": "https://image.tmdb.org/t/p/w342/yw91TLQefN6gdgfOCsxLA8k4kbu.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "魔幻天使",
+      "url": "https://mh.yichengwlkj.com/drama/4933",
+      "author": "婉娜拉·宋提查/普提查·克瑟辛",
+      "description": "傲慢大小姐被诅咒变成小鸟，必须学会善良。",
+      "cover": "https://image.tmdb.org/t/p/w342/tQft2HamXja9f8lWMJHEIlTEXYb.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "情雨霏霏",
+      "url": "https://mh.yichengwlkj.com/drama/4935",
+      "author": "塔宁·门罗恩斯/阿曼娜·古尔",
+      "description": "雨季里相遇的两人，在误会与真情之间兜转。",
+      "cover": "https://image.tmdb.org/t/p/w342/wnznjhUGSvu6ekyolen7ypckJJP.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "秋意在心中：爱是永恒",
+      "url": "https://mh.yichengwlkj.com/drama/4936",
+      "author": "迪·杰西达邦/李海娜",
+      "description": "泰版蓝色生死恋，兄妹错位的人生与凄美爱情。",
+      "cover": "https://image.tmdb.org/t/p/w342/qJNSA5OSxhYGJV9JbvXQQPspWta.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "阿丽娅公主",
+      "url": "https://mh.yichengwlkj.com/drama/4958",
+      "author": "安妮·彤帕拉松/威利·麦景图",
+      "description": "活泼少女与严肃贵族的经典爱情故事。",
+      "cover": "https://artworks.thetvdb.com/banners/posters/336650-1.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "金手镯",
+      "url": "https://mh.yichengwlkj.com/drama/4963",
+      "author": "珍妮·提恩坡苏皖/彭沙功·麦塔立卡侬",
+      "description": "金手镯牵引出前世今生的爱恨纠葛。",
+      "cover": "https://image.tmdb.org/t/p/w342/4y8YfLZvzqo7t0FkTXhf9fAW4ff.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "被拒绝的爱",
+      "url": "https://mh.yichengwlkj.com/drama/53205",
+      "author": "南妮琳·瓦罗功瓦查拉固/提达露·帕鲁彤",
+      "description": "两名女子在拒绝与心动之间拉扯的GL爱情剧。",
+      "cover": "https://image.tmdb.org/t/p/w342/iJV7iAFnyN7FJB0vXGvbHY4wmxW.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "亲朋密友",
+      "url": "https://mh.yichengwlkj.com/drama/35603",
+      "author": "普沙努·翁沙瓦尼查功/塔雷·萨古安迪坤",
+      "description": "六对好友在友情与爱情边界上的心动故事。",
+      "cover": "https://image.tmdb.org/t/p/w342/mSIZWfFVrIwgDwfA3bEaidMJ9IS.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "同居试爱",
+      "url": "https://mh.yichengwlkj.com/drama/38038",
+      "author": "杰萨达功·邦迪特/敦·朗姆帕",
+      "description": "男子找室友合租，两名候选人让他难以抉择。",
+      "cover": "https://artworks.thetvdb.com/banners/v4/episode/11593204/screencap/699b3ddb2de66.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "曼谷危情",
+      "url": "https://mh.yichengwlkj.com/drama/38045",
+      "author": "苏格拉瓦·卡那诺/李海娜",
+      "description": "救援队新人卷入曼谷街头的阴谋与贪腐。",
+      "cover": "https://image.tmdb.org/t/p/w342/oa21R7sySlnKNe1H3SytAHDM2Uq.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
       "category": "电影",
       "title": "关于我和鬼变成家人的那件事",
       "url": "https://mh.yichengwlkj.com/drama/44505",
@@ -4148,7 +5148,7 @@
       "url": "https://mh.yichengwlkj.com/drama/30056",
       "author": "马里奥·毛瑞尔",
       "description": "初中生小水相貌平平，家境一般，所以在学校里并不受重视。但是她心地善良，又有一群死党，日子过得倒也开心。某天，她遇见了",
-      "cover": "http://m.ykimg.com/058400005F462DBE2027EE0AE21C1542"
+      "cover": "https://m.ykimg.com/058400005F462DBE2027EE0AE21C1542"
     },
     {
       "platform": "renren",
@@ -4688,7 +5688,7 @@
       "url": "https://mh.yichengwlkj.com/drama/36691",
       "author": "林庆台/马志翔",
       "description": "改编自1930年台湾“雾社事件”，讲述赛德克族头目莫那·鲁道率领族人反抗日本殖民统治的悲壮故事，赛德克族被迫失去自己",
-      "cover": "http://m.ykimg.com/053400005EFC1F406AEB660D815AFBF6"
+      "cover": "https://m.ykimg.com/053400005EFC1F406AEB660D815AFBF6"
     },
     {
       "platform": "renren",
@@ -4809,6 +5809,206 @@
       "author": "张震",
       "description": "结识小明前，小四是典型的乖仔，是父母的希望和兄妹的骄傲，他有一个喜欢摇滚乐的自称“小猫王”的好友，两人虽会去树林看人",
       "cover": "https://image.tmdb.org/t/p/w500/g5gMOcn0vFUITufKSxxL2WCyBIU.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "乔乔的异想世界",
+      "url": "https://mh.yichengwlkj.com/drama/17126",
+      "author": "罗曼·格里芬·戴维斯/斯嘉丽·约翰逊",
+      "description": "二战德国男孩的幻想朋友是希特勒，直到他发现阁楼里的女孩。",
+      "cover": "https://image.tmdb.org/t/p/w342/cnK3S46akX5fUXtl9erDDouKfrQ.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "利刃出鞘",
+      "url": "https://mh.yichengwlkj.com/drama/17127",
+      "author": "丹尼尔·克雷格/克里斯·埃文斯",
+      "description": "小说家死在庄园，侦探调查每个心怀鬼胎的家人。",
+      "cover": "https://image.tmdb.org/t/p/w342/naKINoBJJtyaKPLMFFkA4vTtxmP.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "婚姻故事",
+      "url": "https://mh.yichengwlkj.com/drama/17128",
+      "author": "斯嘉丽·约翰逊/亚当·德赖弗",
+      "description": "一对夫妻在离婚拉锯中回望曾经的爱。",
+      "cover": "https://image.tmdb.org/t/p/w342/n10zTznYeHm70YBEm2g4rQeEeS9.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "好莱坞往事",
+      "url": "https://mh.yichengwlkj.com/drama/17129",
+      "author": "莱昂纳多·迪卡普里奥/布拉德·皮特",
+      "description": "过气演员与替身在1969年好莱坞寻找出路。",
+      "cover": "https://image.tmdb.org/t/p/w342/nsA5EBnCdyHfIwlsgWD2VCLkGcy.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "爱尔兰人",
+      "url": "https://mh.yichengwlkj.com/drama/17130",
+      "author": "罗伯特·德尼罗/阿尔·帕西诺",
+      "description": "卡车司机成为黑帮杀手，晚年回望血腥一生。",
+      "cover": "https://image.tmdb.org/t/p/w342/dQ3woZA5lyLi3x9Qw1H94nJLg5Q.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "小妇人",
+      "url": "https://mh.yichengwlkj.com/drama/17131",
+      "author": "西尔莎·罗南/艾玛·沃森",
+      "description": "马奇家四姐妹在南北战争年代追寻各自的人生。",
+      "cover": "https://image.tmdb.org/t/p/w342/uAhD0pyBKhjH8HKs4mNxWL5aFBB.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "爆炸新闻",
+      "url": "https://mh.yichengwlkj.com/drama/17133",
+      "author": "查理兹·塞隆/妮可·基德曼",
+      "description": "福克斯新闻女主播们揭露高层性骚扰丑闻。",
+      "cover": "https://image.tmdb.org/t/p/w342/hsr1DHSTObZsOLnMkSglhHiC69D.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "墨攻",
+      "url": "https://mh.yichengwlkj.com/drama/18397",
+      "author": "刘德华/安圣基",
+      "description": "墨家弟子以一人之力守城，抵御十万大军。",
+      "cover": "https://image.tmdb.org/t/p/w342/7GyQ6QvcjoJlT5wPynbMtuIJBIg.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "汉密尔顿",
+      "url": "https://mh.yichengwlkj.com/drama/19780",
+      "author": "林-曼努尔·米兰达/莱斯利·奥多姆",
+      "description": "说唱音乐剧讲述美国开国元勋汉密尔顿的一生。",
+      "cover": "https://image.tmdb.org/t/p/w342/h1B7tW0t399VDjAcWJh8m87469b.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "忌日快乐2",
+      "url": "https://mh.yichengwlkj.com/drama/19813",
+      "author": "杰西卡·罗德/伊斯雷尔·布萨德",
+      "description": "女主再次陷入时间循环，这次要救所有人。",
+      "cover": "https://image.tmdb.org/t/p/w342/aC212bZWxKLpEsXVVuMVOLKiq66.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "升级",
+      "url": "https://mh.yichengwlkj.com/drama/19816",
+      "author": "洛根·马歇尔-格林/贝蒂·加布里埃尔",
+      "description": "瘫痪男子植入AI芯片，借身体复仇却逐渐失控。",
+      "cover": "https://image.tmdb.org/t/p/w342/2T1kuEewYtJLeYOC5DyrhGtK4JU.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "利兹与青鸟",
+      "url": "https://mh.yichengwlkj.com/drama/19887",
+      "author": "种崎敦美/东山奈央",
+      "description": "吹奏部两名少女在毕业前面对友情与未来。",
+      "cover": "https://image.tmdb.org/t/p/w342/7xRIkqWJy4cNpUxPo5aZ24O0Tyx.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "恐怖游轮",
+      "url": "https://mh.yichengwlkj.com/drama/19888",
+      "author": "梅利莎·乔治/利亚姆·海姆斯沃斯",
+      "description": "游艇遇难者登上幽灵船，陷入无尽的时间循环。",
+      "cover": "https://image.tmdb.org/t/p/w342/fMrlaq54DbplXHwQquAVopPqQxd.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "图书馆战争",
+      "url": "https://mh.yichengwlkj.com/drama/20370",
+      "author": "冈田准一/荣仓奈奈",
+      "description": "未来日本图书馆防卫队武装保护书籍与言论自由。",
+      "cover": "https://image.tmdb.org/t/p/w342/un3peHcwNQJcFzoT5ryaIznzK5L.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "拳霸2",
+      "url": "https://mh.yichengwlkj.com/drama/34642",
+      "author": "托尼·贾",
+      "description": "少年被强盗抚养长大，习武后踏上复仇之路。",
+      "cover": "https://image.tmdb.org/t/p/w342/ftGTYdALL91q7kJUsQaWDKR99v3.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "福尔摩斯小姐：失踪的侯爵",
+      "url": "https://mh.yichengwlkj.com/drama/38032",
+      "author": "米莉·波比·布朗/路易斯·帕特里奇",
+      "description": "福尔摩斯的妹妹艾诺拉离家寻母，卷入侯爵失踪案。",
+      "cover": "https://image.tmdb.org/t/p/w342/8STWO9pUTqubPV04iXZ2R6SClME.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "斯宾塞的机密任务",
+      "url": "https://mh.yichengwlkj.com/drama/38033",
+      "author": "马克·沃尔伯格/温斯顿·杜克",
+      "description": "前警察与室友联手调查波士顿警界腐败。",
+      "cover": "https://image.tmdb.org/t/p/w342/fePczipv6ZzDO2uoww4vTAu2Sq3.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "我的野蛮女友",
+      "url": "https://mh.yichengwlkj.com/drama/38040",
+      "author": "车太贤/全智贤",
+      "description": "老实男生遇上野蛮女友，被折腾却深陷爱情。",
+      "cover": "https://image.tmdb.org/t/p/w342/qx4hZvSy2b11KIPBHBFEibgRbk0.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "不要见怪",
+      "url": "https://mh.yichengwlkj.com/drama/44492",
+      "author": "詹妮弗·劳伦斯/安德鲁·巴特·费尔德曼",
+      "description": "女子受雇勾引内向少年，却动了真感情。",
+      "cover": "https://image.tmdb.org/t/p/w342/8Ox0C2kaH7yJlaBLKgq2PbDGLpJ.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "讨债人",
+      "url": "https://mh.yichengwlkj.com/drama/48271",
+      "author": "瓦奇拉维特·奇瓦雷/乌拉萨雅·斯帕邦德",
+      "description": "讨债人与欠债女子在金钱与爱情之间拉扯。",
+      "cover": "https://image.tmdb.org/t/p/w342/dM59nsyDZDY4VvTGuWeNaXQE2p2.jpg"
     }
   ]
 }
