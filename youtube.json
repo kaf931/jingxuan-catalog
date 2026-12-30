@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T12:15:49+08:00",
+  "updatedAt": "2026-12-30T14:58:17+08:00",
   "categories": [
     "科普",
     "数码",
@@ -194,16 +194,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "科普",
-      "title": "Glitter Bomb 1.0 vs Porch Pirates",
-      "url": "https://www.youtube.com/watch?v=xoxhDk-hwuo",
-      "author": "Mark Rober",
-      "description": "Mark Rober的闪粉炸弹整蛊偷包裹贼，解气又好笑。",
-      "cover": "https://i.ytimg.com/vi/xoxhDk-hwuo/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
       "title": "The Power of Vulnerability | Brené Brown | TED",
       "url": "https://www.youtube.com/watch?v=iCvmsMzlF7o",
       "author": "TED",
@@ -274,16 +264,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "科普",
-      "title": "Your Body Language May Shape Who You Are | Amy Cuddy | TED",
-      "url": "https://www.youtube.com/watch?v=Ks-_Mh1QhMc",
-      "author": "TED",
-      "description": "肢体语言如何塑造自信，TED播放量最高的演讲之一。",
-      "cover": "https://i.ytimg.com/vi/Ks-_Mh1QhMc/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
       "title": "How Great Leaders Inspire Action | Simon Sinek | TED",
       "url": "https://www.youtube.com/watch?v=qp0HIF3SfI4",
       "author": "TED",
@@ -319,16 +299,6 @@
       "author": "Kurzgesagt – In a Nutshell",
       "description": "弦理论入门，额外维度与振动讲得通俗易懂。",
       "cover": "https://i.ytimg.com/vi/Da-2h2B4faU/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "The Coronavirus Explained & What You Should Do",
-      "url": "https://www.youtube.com/watch?v=BtN-goy9VOY",
-      "author": "Kurzgesagt – In a Nutshell",
-      "description": "新冠病毒如何传播与防护，动画讲清原理。",
-      "cover": "https://i.ytimg.com/vi/BtN-goy9VOY/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -414,51 +384,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "科普",
-      "title": "First Follower: Leadership Lessons from Dancing Guy",
-      "url": "https://www.youtube.com/watch?v=fW8amMCVAJQ",
-      "author": "Derek Sivers",
-      "description": "如何发起一场运动，领导力的小寓言。",
-      "cover": "https://i.ytimg.com/vi/fW8amMCVAJQ/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
       "title": "Grit: The Power of Passion and Perseverance | Angela Lee Duckworth | TED",
       "url": "https://www.youtube.com/watch?v=H14bBuluwB8",
       "author": "TED",
       "description": "毅力比天赋更重要，教育研究分享。",
       "cover": "https://i.ytimg.com/vi/H14bBuluwB8/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "Linear transformations and matrices | Chapter 3, Essence of linear algebra",
-      "url": "https://www.youtube.com/watch?v=kYB8IZa5AuE",
-      "author": "3Blue1Brown",
-      "description": "线性变换与矩阵，线性代数本质第三章。",
-      "cover": "https://i.ytimg.com/vi/kYB8IZa5AuE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "Matrix multiplication as composition | Chapter 4, Essence of linear algebra",
-      "url": "https://www.youtube.com/watch?v=XkY2DOUCWMU",
-      "author": "3Blue1Brown",
-      "description": "矩阵乘法即变换复合，可视化讲解。",
-      "cover": "https://i.ytimg.com/vi/XkY2DOUCWMU/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "The determinant | Chapter 6, Essence of linear algebra",
-      "url": "https://www.youtube.com/watch?v=Ip3X9LOh2dk",
-      "author": "3Blue1Brown",
-      "description": "行列式是什么，面积缩放的几何意义。",
-      "cover": "https://i.ytimg.com/vi/Ip3X9LOh2dk/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -544,26 +474,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "科普",
-      "title": "Holland vs the Netherlands Explained",
-      "url": "https://www.youtube.com/watch?v=eE_IUPInEuc",
-      "author": "CGP Grey",
-      "description": "荷兰与尼德兰的区别，地理冷知识。",
-      "cover": "https://i.ytimg.com/vi/eE_IUPInEuc/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "ASTOUNDING: 1 + 2 + 3 + 4 + 5 + ... = -1/12",
-      "url": "https://www.youtube.com/watch?v=w-I6XTVZXww",
-      "author": "Numberphile",
-      "description": "1+2+3+…为何等于-1/12，Numberphile经典。",
-      "cover": "https://i.ytimg.com/vi/w-I6XTVZXww/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
       "title": "Riemann Hypothesis - Numberphile",
       "url": "https://www.youtube.com/watch?v=d6c6uIyieoo",
       "author": "Numberphile",
@@ -609,16 +519,6 @@
       "author": "Kurzgesagt – In a Nutshell",
       "description": "恐龙灭绝那一天，小行星撞击复原。",
       "cover": "https://i.ytimg.com/vi/dFCbJmgeHmA/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "Black Hole Comparison",
-      "url": "https://www.youtube.com/watch?v=QgNDao7m41M",
-      "author": "morn1415",
-      "description": "黑洞的真实大小，宇宙尺度对比。",
-      "cover": "https://i.ytimg.com/vi/QgNDao7m41M/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -714,16 +614,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "科普",
-      "title": "How to spot a liar | Pamela Meyer | TED",
-      "url": "https://www.youtube.com/watch?v=P_6vDLq64gE",
-      "author": "TED",
-      "description": "如何识破谎言，测谎技巧分享。",
-      "cover": "https://i.ytimg.com/vi/P_6vDLq64gE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
       "title": "The happy secret to better work | Shawn Achor",
       "url": "https://www.youtube.com/watch?v=fLJsdqxnZb0",
       "author": "TED",
@@ -734,31 +624,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "科普",
-      "title": "The paradox of the derivative | Chapter 2, Essence of calculus",
-      "url": "https://www.youtube.com/watch?v=9vKqVkMQHKk",
-      "author": "3Blue1Brown",
-      "description": "导数的悖论，瞬时变化率的直觉。",
-      "cover": "https://i.ytimg.com/vi/9vKqVkMQHKk/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
       "title": "What's so special about Euler's number e? | Chapter 5, Essence of calculus",
       "url": "https://www.youtube.com/watch?v=m2MIpDrF7Es",
       "author": "3Blue1Brown",
       "description": "欧拉数e为何特殊，指数增长的本质。",
       "cover": "https://i.ytimg.com/vi/m2MIpDrF7Es/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "Taylor series | Chapter 11, Essence of calculus",
-      "url": "https://www.youtube.com/watch?v=3d6DsjIBzJ4",
-      "author": "3Blue1Brown",
-      "description": "泰勒级数，用多项式逼近函数。",
-      "cover": "https://i.ytimg.com/vi/3d6DsjIBzJ4/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -814,16 +684,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "科普",
-      "title": "This is what happens when you reply to spam email | James Veitch | TED",
-      "url": "https://www.youtube.com/watch?v=_QdPW8JrYzQ",
-      "author": "TED",
-      "description": "喜剧演员与垃圾邮件骗子斗智斗勇的爆笑往来邮件实录。",
-      "cover": "https://i.ytimg.com/vi/_QdPW8JrYzQ/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
       "title": "Why people believe they can't draw - and how to prove they can | Graham Shaw | TEDx Talks",
       "url": "https://www.youtube.com/watch?v=7TXEZ4tP06c",
       "author": "TEDx Talks",
@@ -844,71 +704,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "科普",
-      "title": "Why we do what we do | Tony Robbins | TED",
-      "url": "https://www.youtube.com/watch?v=Cpc-t-Uwv1I",
-      "author": "TED",
-      "description": "托尼·罗宾斯剖析驱动人类行为的六大基本需求。",
-      "cover": "https://i.ytimg.com/vi/Cpc-t-Uwv1I/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "Is hypnosis fake? | Albert Nerenberg | TEDx Talks",
-      "url": "https://www.youtube.com/watch?v=1RA2Zy_IZfQ",
-      "author": "TEDx Talks",
-      "description": "催眠到底是真是假？现场演示揭示其心理机制。",
-      "cover": "https://i.ytimg.com/vi/1RA2Zy_IZfQ/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "Programming your mind for success | Carrie Green | TEDx Talks",
-      "url": "https://www.youtube.com/watch?v=MmfikLimeQ8",
-      "author": "TEDx Talks",
-      "description": "如何重新编程思维模式，为成功铺路。",
-      "cover": "https://i.ytimg.com/vi/MmfikLimeQ8/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
       "title": "Questioning the universe | Stephen Hawking | TED",
       "url": "https://www.youtube.com/watch?v=xjBIsp8mS-c",
       "author": "TED",
       "description": "霍金讲述人类如何一步步追问宇宙的起源与命运。",
       "cover": "https://i.ytimg.com/vi/xjBIsp8mS-c/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "Want to sound like a leader? Start by saying your name right | Laura Sicola | TEDx Talks",
-      "url": "https://www.youtube.com/watch?v=02EJ1IdC6tE",
-      "author": "TEDx Talks",
-      "description": "从正确说出自己的名字开始，塑造领导者气场。",
-      "cover": "https://i.ytimg.com/vi/02EJ1IdC6tE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "The skill of humor | Andrew Tarvin | TEDx Talks",
-      "url": "https://www.youtube.com/watch?v=MdZAMSyn_As",
-      "author": "TEDx Talks",
-      "description": "幽默是可以练习的技能，职场中尤其有用。",
-      "cover": "https://i.ytimg.com/vi/MdZAMSyn_As/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "Don't strive to be famous, strive to be talented | Maisie Williams | TEDx Talks",
-      "url": "https://www.youtube.com/watch?v=TTYOpfGvlwc",
-      "author": "TEDx Talks",
-      "description": "艾莉娅扮演者谈不要追逐名气，要打磨才华。",
-      "cover": "https://i.ytimg.com/vi/TTYOpfGvlwc/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1054,26 +854,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "iPhone 13 Pro Max vs 13 Pro / 13 / 13 Mini / 12 / 11 / SE - Battery Life DRAIN TEST",
-      "url": "https://www.youtube.com/watch?v=IQQCoJiZj8w",
-      "author": "Mrwhosetheboss",
-      "description": "多代iPhone续航同场实测，对比直观有参考价值。",
-      "cover": "https://i.ytimg.com/vi/IQQCoJiZj8w/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Introducing iPhone 15 Pro | Apple",
-      "url": "https://www.youtube.com/watch?v=xqyUdNxWazA",
-      "author": "Apple",
-      "description": "苹果官方介绍片，影像质感与产品叙事的标杆。",
-      "cover": "https://i.ytimg.com/vi/xqyUdNxWazA/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "Smartphone Awards 2023!",
       "url": "https://www.youtube.com/watch?v=JkRXhe3KaPE",
       "author": "Marques Brownlee",
@@ -1094,31 +874,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "Meet Google Pixel 8 and Pixel 8 Pro",
-      "url": "https://www.youtube.com/watch?v=otomCbnwsv0",
-      "author": "Made by Google",
-      "description": "谷歌官方介绍Pixel 8系列与AI功能，简洁清晰。",
-      "cover": "https://i.ytimg.com/vi/otomCbnwsv0/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "iPhone 15 Pro & Pro Max: light, camera, action button (and USB-C)",
       "url": "https://www.youtube.com/watch?v=_ZajW9gBzVQ",
       "author": "The Verge",
       "description": "媒体视角的全面评测，相机与细节体验到位。",
       "cover": "https://i.ytimg.com/vi/_ZajW9gBzVQ/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Introducing iPhone 16 Pro | Apple",
-      "url": "https://www.youtube.com/watch?v=eDqfg_LexCQ",
-      "author": "Apple",
-      "description": "苹果官方发布iPhone 16 Pro，钛金属与相机控制亮相。",
-      "cover": "https://i.ytimg.com/vi/eDqfg_LexCQ/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1214,36 +974,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "Steve Jobs introduces iPhone in 2007",
-      "url": "https://www.youtube.com/watch?v=MnrJzXM7a6o",
-      "author": "John Schroter",
-      "description": "2007年乔布斯发布初代iPhone，智能手机时代开启。",
-      "cover": "https://i.ytimg.com/vi/MnrJzXM7a6o/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Apple iPhone 5s Review!",
-      "url": "https://www.youtube.com/watch?v=uBEaG6n0XDs",
-      "author": "Marques Brownlee",
-      "description": "MKBHD评测iPhone 5s，指纹识别时代的旗舰回顾。",
-      "cover": "https://i.ytimg.com/vi/uBEaG6n0XDs/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "iPhone XR Review: No Need to Panic!",
-      "url": "https://www.youtube.com/watch?v=xsiV_-o5488",
-      "author": "Marques Brownlee",
-      "description": "MKBHD评测iPhone XR，多数人最该买的那台。",
-      "cover": "https://i.ytimg.com/vi/xsiV_-o5488/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "Introducing the new iPhone 18 Pro",
       "url": "https://www.youtube.com/watch?v=Q3zwkxqh1t0",
       "author": "Apple",
@@ -1304,16 +1034,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "M1 MacBook Review + Mac Mini",
-      "url": "https://www.youtube.com/watch?v=XQ6vX6nmboU",
-      "author": "Dave2D",
-      "description": "Dave2D评测M1 MacBook与Mac mini，苹果芯首秀。",
-      "cover": "https://i.ytimg.com/vi/XQ6vX6nmboU/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "iPhone 16/16 Pro Review: Times Have Changed!",
       "url": "https://www.youtube.com/watch?v=MRtg6A1f2Ko",
       "author": "Marques Brownlee",
@@ -1344,26 +1064,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "Spot Launch",
-      "url": "https://www.youtube.com/watch?v=wlkCQXHEgjA",
-      "author": "Boston Dynamics",
-      "description": "Spot机器狗发布演示，波士顿动力。",
-      "cover": "https://i.ytimg.com/vi/wlkCQXHEgjA/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "GPT-4 Developer Livestream",
-      "url": "https://www.youtube.com/watch?v=outcGtbnMuQ",
-      "author": "OpenAI",
-      "description": "GPT-4开发者演示，OpenAI直播。",
-      "cover": "https://i.ytimg.com/vi/outcGtbnMuQ/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "The Closest Thing We Have to Alien Technology",
       "url": "https://www.youtube.com/watch?v=MiUHjLxm3V0",
       "author": "Veritasium",
@@ -1379,16 +1079,6 @@
       "author": "Unbox Therapy",
       "description": "iPhone弯曲测试，Unbox Therapy经典。",
       "cover": "https://i.ytimg.com/vi/znK652H6yQM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Will It Blend? - iPhone",
-      "url": "https://www.youtube.com/watch?v=qg1ckCkm8YI",
-      "author": "Blendtec's Will It Blend?",
-      "description": "Will It Blend搅拌iPhone，经典整活。",
-      "cover": "https://i.ytimg.com/vi/qg1ckCkm8YI/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1429,26 +1119,6 @@
       "author": "Apple",
       "description": "WWDC 2023，Vision Pro正式发布。",
       "cover": "https://i.ytimg.com/vi/GYkq9Rgoj8E/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "WWDC 2024 — June 10 | Apple",
-      "url": "https://www.youtube.com/watch?v=RXeOiIDNNek",
-      "author": "Apple",
-      "description": "WWDC 2024，Apple Intelligence发布。",
-      "cover": "https://i.ytimg.com/vi/RXeOiIDNNek/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Apple Event — September 9, 2024",
-      "url": "https://www.youtube.com/watch?v=uarNiSl_uh4",
-      "author": "Apple",
-      "description": "苹果2024秋季发布会，iPhone 16登场。",
-      "cover": "https://i.ytimg.com/vi/uarNiSl_uh4/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1534,16 +1204,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "But what is a convolution?",
-      "url": "https://www.youtube.com/watch?v=KuXjwB4LzSA",
-      "author": "3Blue1Brown",
-      "description": "卷积是什么，图像与信号处理基础。",
-      "cover": "https://i.ytimg.com/vi/KuXjwB4LzSA/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "But how does bitcoin actually work?",
       "url": "https://www.youtube.com/watch?v=bBC-nXj3Ng4",
       "author": "3Blue1Brown",
@@ -1559,16 +1219,6 @@
       "author": "3Blue1Brown",
       "description": "汉明码纠错原理，信息论入门。",
       "cover": "https://i.ytimg.com/vi/X8jsijhllIA/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Hamming codes part 2: The one-line implementation",
-      "url": "https://www.youtube.com/watch?v=b3NxrZOu_CE",
-      "author": "3Blue1Brown",
-      "description": "汉明码第二部分，纠错实操。",
-      "cover": "https://i.ytimg.com/vi/b3NxrZOu_CE/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1624,91 +1274,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "Glitterbomb 3.0 vs. Porch Pirates",
-      "url": "https://www.youtube.com/watch?v=h4T_LlK1VE4",
-      "author": "Mark Rober",
-      "description": "Glitter Bomb 3.0，整蛊快递小偷。",
-      "cover": "https://i.ytimg.com/vi/h4T_LlK1VE4/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "Egg Drop From Space",
       "url": "https://www.youtube.com/watch?v=BYVZh5kqaFg",
       "author": "Mark Rober",
       "description": "从太空坠落鸡蛋实验，Mark Rober。",
       "cover": "https://i.ytimg.com/vi/BYVZh5kqaFg/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Xbox Series X - World Premiere - 4K Trailer",
-      "url": "https://www.youtube.com/watch?v=0tUqIHwHDEc",
-      "author": "XBOX",
-      "description": "Xbox Series X公布预告。",
-      "cover": "https://i.ytimg.com/vi/0tUqIHwHDEc/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Microsoft Flight Simulator - Pre-Order Launch Trailer",
-      "url": "https://www.youtube.com/watch?v=TYqJALPVn0Y",
-      "author": "XBOX",
-      "description": "微软模拟飞行预告，真实地球复刻。",
-      "cover": "https://i.ytimg.com/vi/TYqJALPVn0Y/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Glitter Bomb 2.0 vs Porch Pirates",
-      "url": "https://www.youtube.com/watch?v=a_TSR_v07m0",
-      "author": "Mark Rober",
-      "description": "Glitter Bomb 2.0，整蛊快递小偷。",
-      "cover": "https://i.ytimg.com/vi/a_TSR_v07m0/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "EXPLODING Glitter Bomb 4.0 vs. Package Thieves",
-      "url": "https://www.youtube.com/watch?v=3c584TGG7jQ",
-      "author": "Mark Rober",
-      "description": "Glitter Bomb 4.0，整蛊快递小偷升级版。",
-      "cover": "https://i.ytimg.com/vi/3c584TGG7jQ/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "The Zipf Mystery",
-      "url": "https://www.youtube.com/watch?v=fCn8zs912OE",
-      "author": "Vsauce",
-      "description": "Zipf定律为何无处不在，语言与城市的隐藏规律。",
-      "cover": "https://i.ytimg.com/vi/fCn8zs912OE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Apple Event — September 7, 2022",
-      "url": "https://www.youtube.com/watch?v=ux6zXguiqxM",
-      "author": "Apple",
-      "description": "苹果2022秋季发布会，iPhone 14登场。",
-      "cover": "https://i.ytimg.com/vi/ux6zXguiqxM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Apple Event — October 30, 2023",
-      "url": "https://www.youtube.com/watch?v=ctkW3V0Mh-k",
-      "author": "Apple",
-      "description": "苹果Scary Fast发布会，M3芯片登场。",
-      "cover": "https://i.ytimg.com/vi/ctkW3V0Mh-k/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1724,51 +1294,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "But what is a partial differential equation?  | DE2",
-      "url": "https://www.youtube.com/watch?v=ly4S0oi3Yz8",
-      "author": "3Blue1Brown",
-      "description": "偏微分方程是什么，热传导入门。",
-      "cover": "https://i.ytimg.com/vi/ly4S0oi3Yz8/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "The Chain Fountain",
-      "url": "https://www.youtube.com/watch?v=_dQJBBklpQQ",
-      "author": "Steve Mould",
-      "description": "链式喷泉现象，珠链为何能跃出杯子。",
-      "cover": "https://i.ytimg.com/vi/_dQJBBklpQQ/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "Mystery of Prince Rupert's Drop at 130,000 fps - Smarter Every Day 86",
       "url": "https://www.youtube.com/watch?v=xe-f4gokRBs",
       "author": "SmarterEveryDay",
       "description": "鲁珀特之泪，玻璃滴的惊人强度。",
       "cover": "https://i.ytimg.com/vi/xe-f4gokRBs/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Bullet vs Prince Rupert's Drop at 150,000 fps - Smarter Every Day 165",
-      "url": "https://www.youtube.com/watch?v=24q80ReMyq0",
-      "author": "SmarterEveryDay",
-      "description": "13万帧慢动作拍鲁珀特之泪爆炸。",
-      "cover": "https://i.ytimg.com/vi/24q80ReMyq0/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "The Trouble with Transporters",
-      "url": "https://www.youtube.com/watch?v=nQHBAdShgYI",
-      "author": "CGP Grey",
-      "description": "传送机的问题，星际迷航的哲学。",
-      "cover": "https://i.ytimg.com/vi/nQHBAdShgYI/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1784,16 +1314,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "Google Pixel 8 Pro FULL REVIEW - Should You Buy??",
-      "url": "https://www.youtube.com/watch?v=J6rl76MAo7E",
-      "author": "The Tech Chap",
-      "description": "Pixel 8 Pro完整评测，AI手机代表作。",
-      "cover": "https://i.ytimg.com/vi/J6rl76MAo7E/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "The Galaxy S23 Ultra is Better Than You Think!",
       "url": "https://www.youtube.com/watch?v=zhoTX0RRXPQ",
       "author": "Marques Brownlee",
@@ -1804,51 +1324,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "Galaxy S23 / Ultra Impressions: Cruise Control!",
-      "url": "https://www.youtube.com/watch?v=9kxTOxDGLqs",
-      "author": "Marques Brownlee",
-      "description": "Galaxy S23系列上手，MKBHD初体验。",
-      "cover": "https://i.ytimg.com/vi/9kxTOxDGLqs/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "iPhone 6 Bend Test",
-      "url": "https://www.youtube.com/watch?v=s3QcOSyD38M",
-      "author": "Marques Brownlee",
-      "description": "MKBHD 徒手掰弯 iPhone 6，弯曲门事件经典实测。",
-      "cover": "https://i.ytimg.com/vi/s3QcOSyD38M/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "Blind Smartphone Camera Test!",
       "url": "https://www.youtube.com/watch?v=VRoTOE3FqT0",
       "author": "Marques Brownlee",
       "description": "百万网友盲投选出的最佳手机相机，结果出人意料。",
       "cover": "https://i.ytimg.com/vi/VRoTOE3FqT0/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Tesla Roadster First Look!",
-      "url": "https://www.youtube.com/watch?v=ctx4YBEdOxo",
-      "author": "Marques Brownlee",
-      "description": "MKBHD 近距离上手特斯拉新款 Roadster 跑车。",
-      "cover": "https://i.ytimg.com/vi/ctx4YBEdOxo/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Explaining 8K HDR 120FPS Video!",
-      "url": "https://www.youtube.com/watch?v=gny4B5YOV0s",
-      "author": "Marques Brownlee",
-      "description": "8K HDR 120帧视频到底是什么，一次讲清楚。",
-      "cover": "https://i.ytimg.com/vi/gny4B5YOV0s/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1884,46 +1364,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "Apple Event — September 9, 2025",
-      "url": "https://www.youtube.com/watch?v=H3KnMyojEQU",
-      "author": "Apple",
-      "description": "苹果 2025 年 9 月秋季新品发布会全程回放。",
-      "cover": "https://i.ytimg.com/vi/H3KnMyojEQU/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Cybertruck",
-      "url": "https://www.youtube.com/watch?v=DsonSEllPmU",
-      "author": "Tesla",
-      "description": "特斯拉 Cybertruck 电动皮卡官方宣传片。",
-      "cover": "https://i.ytimg.com/vi/DsonSEllPmU/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Uptown Spot",
-      "url": "https://www.youtube.com/watch?v=kHBcVlqpvZ8",
-      "author": "Boston Dynamics",
-      "description": "波士顿动力机器狗 Spot 随音乐起舞的名场面。",
-      "cover": "https://i.ytimg.com/vi/kHBcVlqpvZ8/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Galaxy Unpacked January 2024: Official Replay | Samsung",
-      "url": "https://www.youtube.com/watch?v=J7x0E0hLaJ8",
-      "author": "Samsung",
-      "description": "三星 2024 年 1 月 Galaxy Unpacked 发布会回放。",
-      "cover": "https://i.ytimg.com/vi/J7x0E0hLaJ8/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "Google Keynote (Google I/O ‘24)",
       "url": "https://www.youtube.com/watch?v=XEzRZ35urlk",
       "author": "Google",
@@ -1944,61 +1384,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "Starship Flight Test",
-      "url": "https://www.youtube.com/watch?v=-1wcilQ58hI",
-      "author": "SpaceX",
-      "description": "SpaceX 星舰首次全集成飞行测试直播回放。",
-      "cover": "https://i.ytimg.com/vi/-1wcilQ58hI/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Meta Connect 2023 | Full Keynote",
-      "url": "https://www.youtube.com/watch?v=-dJu9VyIw64",
-      "author": "Meta",
-      "description": "Meta Connect 2023 发布 Quest 3 与智能眼镜。",
-      "cover": "https://i.ytimg.com/vi/-dJu9VyIw64/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "GTC March 2024 Keynote with NVIDIA CEO Jensen Huang",
       "url": "https://www.youtube.com/watch?v=Y2F8yisiS6E",
       "author": "NVIDIA",
       "description": "黄仁勋 GTC 2024 演讲，发布 Blackwell 平台。",
       "cover": "https://i.ytimg.com/vi/Y2F8yisiS6E/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "#MadeByGoogle '24: Keynote",
-      "url": "https://www.youtube.com/watch?v=N_y2tP9of8A",
-      "author": "Made by Google",
-      "description": "Made by Google 2024 发布 Pixel 9 系列新机。",
-      "cover": "https://i.ytimg.com/vi/N_y2tP9of8A/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Full Keynote: Satya Nadella at Microsoft Build 2024",
-      "url": "https://www.youtube.com/watch?v=8OviTSFqucI",
-      "author": "Microsoft",
-      "description": "纳德拉微软 Build 2024 主题演讲，聚焦 AI。",
-      "cover": "https://i.ytimg.com/vi/8OviTSFqucI/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Galaxy Unpacked July 2024: Official Replay | Samsung",
-      "url": "https://www.youtube.com/watch?v=DzjsdYZQ7ns",
-      "author": "Samsung",
-      "description": "三星巴黎发布会推出折叠屏 Z Fold6 与 Flip6。",
-      "cover": "https://i.ytimg.com/vi/DzjsdYZQ7ns/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -2314,16 +1704,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "音乐",
-      "title": "Baby Shark Dance | #babyshark Most Viewed Video | Animal Songs | PINKFONG Songs for Children",
-      "url": "https://www.youtube.com/watch?v=XqZsoesa55w",
-      "author": "Baby Shark - Pinkfong Kids’ Songs & Stories",
-      "description": "Baby Shark，全球洗脑儿歌神曲。",
-      "cover": "https://i.ytimg.com/vi/XqZsoesa55w/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "音乐",
       "title": "Ed Sheeran - Thinking Out Loud (Official Music Video)",
       "url": "https://www.youtube.com/watch?v=lp-EO5I60KA",
       "author": "Ed Sheeran",
@@ -2449,16 +1829,6 @@
       "author": "EminemVEVO",
       "description": "Eminem语速神作《Rap God》。",
       "cover": "https://i.ytimg.com/vi/XbGs_qK2PQA/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "音乐",
-      "title": "Eminem - Lose Yourself [HD]",
-      "url": "https://www.youtube.com/watch?v=_Yhyp-_hX2s",
-      "author": "msvogue23",
-      "description": "Eminem《Lose Yourself》奥斯卡金曲。",
-      "cover": "https://i.ytimg.com/vi/_Yhyp-_hX2s/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -2734,26 +2104,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "音乐",
-      "title": "Sia - Unstoppable (Official Video - Live from the Nostalgic For The Present Tour)",
-      "url": "https://www.youtube.com/watch?v=YaEG2aWJnZ8",
-      "author": "Sia",
-      "description": "Sia励志金曲《Unstoppable》。",
-      "cover": "https://i.ytimg.com/vi/YaEG2aWJnZ8/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "音乐",
-      "title": "The Chainsmokers - Closer (Lyric) ft. Halsey",
-      "url": "https://www.youtube.com/watch?v=PT2_F-1esPk",
-      "author": "ChainsmokersVEVO",
-      "description": "Chainsmokers与Halsey合作热单。",
-      "cover": "https://i.ytimg.com/vi/PT2_F-1esPk/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "音乐",
       "title": "BLACKPINK - 'Kill This Love' M/V",
       "url": "https://www.youtube.com/watch?v=2S24-y0Ij3Y",
       "author": "BLACKPINK",
@@ -2809,16 +2159,6 @@
       "author": "MileyCyrusVEVO",
       "description": "Miley Cyrus格莱美热单《Flowers》。",
       "cover": "https://i.ytimg.com/vi/G7KNmW9a75Y/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "音乐",
-      "title": "El Chombo, Dancing Green Alien - Dame Tu Cosita feat. Cutty Ranks (Official Video)",
-      "url": "https://www.youtube.com/watch?v=FzG4uDgje3M",
-      "author": "Ultra Records",
-      "description": "绿色外星人魔性起舞，播放量惊人的洗脑神曲。",
-      "cover": "https://i.ytimg.com/vi/FzG4uDgje3M/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -2914,16 +2254,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "音乐",
-      "title": "Pedro Capó, Farruko - Calma (Remix - Official Video)",
-      "url": "https://www.youtube.com/watch?v=1_zgKRBrT0Y",
-      "author": "Pedro Capó",
-      "description": "海滩氛围拉满的拉丁抒情舞曲 Calma。",
-      "cover": "https://i.ytimg.com/vi/1_zgKRBrT0Y/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "音乐",
       "title": "Eminem - Love The Way You Lie ft. Rihanna",
       "url": "https://www.youtube.com/watch?v=uelHwf8o7_U",
       "author": "Eminem",
@@ -2959,16 +2289,6 @@
       "author": "Jennifer Lopez",
       "description": "詹妮弗·洛佩兹的舞池女王回归之作。",
       "cover": "https://i.ytimg.com/vi/t4H_Zoh7G5A/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "音乐",
-      "title": "Natti Natasha ❌ Ozuna - Criminal [Official Video]",
-      "url": "https://www.youtube.com/watch?v=VqEbCxg2bNI",
-      "author": "Natti Natasha",
-      "description": "拉丁男女对唱的性感舞曲 Criminal。",
-      "cover": "https://i.ytimg.com/vi/VqEbCxg2bNI/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -3154,16 +2474,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "游戏",
-      "title": "The Witcher 3: The Wild Hunt - PS4/XB1/PC - The Trail (Opening Cinematic Trailer - English)",
-      "url": "https://www.youtube.com/watch?v=uTj2duVu7hQ",
-      "author": "BANDAI NAMCO Europe",
-      "description": "巫师3开场CG预告，白狼猎魔氛围感十足。",
-      "cover": "https://i.ytimg.com/vi/uTj2duVu7hQ/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
       "title": "Super Mario Odyssey Trailer - Nintendo Switch",
       "url": "https://www.youtube.com/watch?v=u6oPBIVjf8E",
       "author": "Nintendo of America",
@@ -3189,26 +2499,6 @@
       "author": "PlayStation",
       "description": "漫威蜘蛛侠2故事预告，毒液与猎人克莱文登场。",
       "cover": "https://i.ytimg.com/vi/BBUkULPT0TI/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "Version 4.0 \"As Light Rain Falls Without Reason\" Trailer | Genshin Impact",
-      "url": "https://www.youtube.com/watch?v=1hJ5J5QiyIY",
-      "author": "Genshin Impact",
-      "description": "原神4.0枫丹版本预告，水之国与审判开庭。",
-      "cover": "https://i.ytimg.com/vi/1hJ5J5QiyIY/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "Minecraft Caves & Cliffs Update: Part II - Official Trailer",
-      "url": "https://www.youtube.com/watch?v=vdrn4ouZRvQ",
-      "author": "Minecraft",
-      "description": "Minecraft洞穴与悬崖更新官方预告，地底世界大变样。",
-      "cover": "https://i.ytimg.com/vi/vdrn4ouZRvQ/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -3254,16 +2544,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "游戏",
-      "title": "Starfield: Official Teaser Trailer",
-      "url": "https://www.youtube.com/watch?v=pYqyVpCV-3c",
-      "author": "Bethesda Softworks",
-      "description": "Bethesda星空预告，25年首个新IP踏上星辰大海。",
-      "cover": "https://i.ytimg.com/vi/pYqyVpCV-3c/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
       "title": "Mario Kart 8 Deluxe - Nintendo Switch Presentation 2017 Trailer",
       "url": "https://www.youtube.com/watch?v=tKlRN2YpxRE",
       "author": "Nintendo of America",
@@ -3304,36 +2584,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "游戏",
-      "title": "Hogwarts Legacy - Official Reveal Trailer | PS5",
-      "url": "https://www.youtube.com/watch?v=1O6Qstncpnc",
-      "author": "PlayStation",
-      "description": "霍格沃茨之遗公布预告，圆你一个魔法学校梦。",
-      "cover": "https://i.ytimg.com/vi/1O6Qstncpnc/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "Red Dead Redemption 2 Trailer",
-      "url": "https://www.youtube.com/watch?v=gmA6MrX81z4",
-      "author": "Rockstar Games",
-      "description": "荒野大镖客2首支预告，西部史诗开启。",
-      "cover": "https://i.ytimg.com/vi/gmA6MrX81z4/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "Red Dead Redemption 2: Official Gameplay Video",
-      "url": "https://www.youtube.com/watch?v=Dw_oH5oiUSE",
-      "author": "Rockstar Games",
-      "description": "荒野大镖客2玩法预告，开放世界细节。",
-      "cover": "https://i.ytimg.com/vi/Dw_oH5oiUSE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
       "title": "Cyberpunk 2077 – Deep Dive Video",
       "url": "https://www.youtube.com/watch?v=FknHjl7eQ6o",
       "author": "Cyberpunk 2077",
@@ -3369,26 +2619,6 @@
       "author": "PlayStation",
       "description": "血源诅咒预告，哥特魂系经典。",
       "cover": "https://i.ytimg.com/vi/G203e1HhixY/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "The Legend of Zelda: Breath of the Wild - Official Game Trailer - Nintendo E3 2016",
-      "url": "https://www.youtube.com/watch?v=1rPxiXXxftE",
-      "author": "Nintendo of America",
-      "description": "塞尔达荒野之息E3预告，开放世界革命。",
-      "cover": "https://i.ytimg.com/vi/1rPxiXXxftE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "The Legend of Zelda: Tears of the Kingdom – Official Trailer #1",
-      "url": "https://www.youtube.com/watch?v=2SNF4M_v7wc",
-      "author": "Nintendo of America",
-      "description": "塞尔达王国之泪首支预告。",
-      "cover": "https://i.ytimg.com/vi/2SNF4M_v7wc/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -3444,26 +2674,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "游戏",
-      "title": "Warriors (ft. Imagine Dragons) | Worlds 2014 - League of Legends",
-      "url": "https://www.youtube.com/watch?v=fmI_Ndrxy14",
-      "author": "League of Legends",
-      "description": "英雄联盟2014全球总决赛主题曲。",
-      "cover": "https://i.ytimg.com/vi/fmI_Ndrxy14/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "Legends Never Die (ft. Against The Current) | Worlds 2017 - League of Legends",
-      "url": "https://www.youtube.com/watch?v=r6zIGXun57U",
-      "author": "League of Legends",
-      "description": "英雄联盟2017总决赛主题曲。",
-      "cover": "https://i.ytimg.com/vi/r6zIGXun57U/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
       "title": "RISE (ft. The Glitch Mob, Mako, and The Word Alive) | Worlds 2018 - League of Legends",
       "url": "https://www.youtube.com/watch?v=fB8TyLTD7EE",
       "author": "League of Legends",
@@ -3514,16 +2724,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "游戏",
-      "title": "Overwatch 2 Announce Cinematic | “Zero Hour”",
-      "url": "https://www.youtube.com/watch?v=GKXS_YA9s7E",
-      "author": "PlayOverwatch",
-      "description": "守望先锋2预告，团队射击续作。",
-      "cover": "https://i.ytimg.com/vi/GKXS_YA9s7E/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
       "title": "Overwatch Animated Short | “Dragons”",
       "url": "https://www.youtube.com/watch?v=oJ09xdxzIJQ",
       "author": "PlayOverwatch",
@@ -3559,16 +2759,6 @@
       "author": "Valve",
       "description": "军团要塞2《认识重装兵》短片。",
       "cover": "https://i.ytimg.com/vi/jHgZh4GV9G0/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "God of War - E3 2016 Gameplay Trailer | PS4",
-      "url": "https://www.youtube.com/watch?v=CJ_GCPaKywg",
-      "author": "PlayStation",
-      "description": "战神2018 E3玩法演示，系列重生。",
-      "cover": "https://i.ytimg.com/vi/CJ_GCPaKywg/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -3734,16 +2924,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "游戏",
-      "title": "Black Myth: Wukong - Official Unreal Engine 5 Gameplay Trailer",
-      "url": "https://www.youtube.com/watch?v=nOMIwsupy9k",
-      "author": "IGN",
-      "description": "黑神话悟空UE5实机预告，震撼公布。",
-      "cover": "https://i.ytimg.com/vi/nOMIwsupy9k/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
       "title": "Black Myth: Wukong - 13 Minutes Official Gameplay Trailer",
       "url": "https://www.youtube.com/watch?v=oRLhCxC886o",
       "author": "Black Myth",
@@ -3759,16 +2939,6 @@
       "author": "BANDAI NAMCO Europe",
       "description": "装甲核心6预告，机甲动作回归。",
       "cover": "https://i.ytimg.com/vi/kKO1s-CUZvY/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "Assassin's Creed Valhalla - Official Trailer",
-      "url": "https://www.youtube.com/watch?v=ssrNcwxALS4",
-      "author": "IGN",
-      "description": "刺客信条英灵殿CG预告，维京传奇。",
-      "cover": "https://i.ytimg.com/vi/ssrNcwxALS4/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -3794,61 +2964,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "游戏",
-      "title": "ELDEN RING - Story Trailer",
-      "url": "https://www.youtube.com/watch?v=K_03kFqWfqs",
-      "author": "BANDAI NAMCO Europe",
-      "description": "艾尔登法环剧情预告，交界地传说。",
-      "cover": "https://i.ytimg.com/vi/K_03kFqWfqs/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
       "title": "The Witcher 4 — Cinematic Reveal Trailer | The Game Awards 2024",
       "url": "https://www.youtube.com/watch?v=54dabgZJ5YA",
       "author": "The Witcher",
       "description": "巫师4预告，希里成为主角。",
       "cover": "https://i.ytimg.com/vi/54dabgZJ5YA/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "Nintendo Direct 6.18.2024",
-      "url": "https://www.youtube.com/watch?v=kX3BkD5PVUM",
-      "author": "Nintendo of America",
-      "description": "2024 年 6 月任天堂直面会，公布多款 Switch 新作。",
-      "cover": "https://i.ytimg.com/vi/kX3BkD5PVUM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "State of Play | September 24, 2024 [English]",
-      "url": "https://www.youtube.com/watch?v=fVs0suPHAX8",
-      "author": "PlayStation",
-      "description": "索尼 2024 年 9 月 State of Play 发布会全程。",
-      "cover": "https://i.ytimg.com/vi/fVs0suPHAX8/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "Xbox Games Showcase 2024 followed by Call of Duty: Black Ops 6 Direct",
-      "url": "https://www.youtube.com/watch?v=ZZ6gafqCjsY",
-      "author": "Xbox",
-      "description": "Xbox 2024 游戏展示会及使命召唤专场。",
-      "cover": "https://i.ytimg.com/vi/ZZ6gafqCjsY/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "SUMMER GAME FEST 2024 (Official 4K Livestream) - Friday, June 7 2p PT/5p ET/10p BST/11p CEST",
-      "url": "https://www.youtube.com/watch?v=pZzia5NrMuU",
-      "author": "The Game Awards",
-      "description": "夏日游戏节 2024 开幕秀直播全程。",
-      "cover": "https://i.ytimg.com/vi/pZzia5NrMuU/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -3879,16 +2999,6 @@
       "author": "PlayStation",
       "description": "怪物猎人荒野第三支预告，展示新生态与怪物。",
       "cover": "https://i.ytimg.com/vi/0dJpKRWYNkE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "Mario & Luigi: Brothership – Announcement Trailer – Nintendo Switch",
-      "url": "https://www.youtube.com/watch?v=s5I3DcapElQ",
-      "author": "Nintendo of America",
-      "description": "马里奥与路易吉兄弟情新作公布预告。",
-      "cover": "https://i.ytimg.com/vi/s5I3DcapElQ/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -4064,26 +3174,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "生活",
-      "title": "How To... cook steak, with Jamie Oliver's mate Pete",
-      "url": "https://www.youtube.com/watch?v=h5gcJjOSDv4",
-      "author": "Jamie Oliver",
-      "description": "四分钟学会煎一块完美牛排，家常西餐入门必看。",
-      "cover": "https://i.ytimg.com/vi/h5gcJjOSDv4/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "Earth 101 | National Geographic",
-      "url": "https://www.youtube.com/watch?v=HCDVN7DCzYE",
-      "author": "National Geographic",
-      "description": "国家地理带你三分钟认识我们唯一的家园地球。",
-      "cover": "https://i.ytimg.com/vi/HCDVN7DCzYE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
       "title": "Binging with Babish: The Liz Lemon from 30 Rock",
       "url": "https://www.youtube.com/watch?v=XBUq8q1Vwls",
       "author": "Binging with Babish",
@@ -4179,16 +3269,6 @@
       "author": "Jamie Oliver",
       "description": "Jamie Oliver五种烤鸡做法，周日大餐不重样。",
       "cover": "https://i.ytimg.com/vi/0A_EfVEstUY/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "One Strange Rock - Trailer | National Geographic",
-      "url": "https://www.youtube.com/watch?v=XrC4vDcWmxk",
-      "author": "National Geographic",
-      "description": "国家地理《神奇的现实》预告，宇航员讲述地球故事。",
-      "cover": "https://i.ytimg.com/vi/XrC4vDcWmxk/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -4304,16 +3384,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "生活",
-      "title": "Gordon Ramsay Demonstrates How To Make The Perfect Scrambled Eggs | Season 8 Ep. 5 | MASTERCHEF",
-      "url": "https://www.youtube.com/watch?v=eLkgILAkqVI",
-      "author": "MasterChef On FOX",
-      "description": "戈登·拉姆齐示范完美炒蛋，丝滑秘诀全公开。",
-      "cover": "https://i.ytimg.com/vi/eLkgILAkqVI/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
       "title": "SNOWBOARDING WITH THE NYPD",
       "url": "https://www.youtube.com/watch?v=qRv7G7WpOoU",
       "author": "CaseyNeistat",
@@ -4424,26 +3494,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "生活",
-      "title": "The Duck Song",
-      "url": "https://www.youtube.com/watch?v=MtN1YnoL46Q",
-      "author": "forrestfire101",
-      "description": "鸭子歌，洗脑动画短片。",
-      "cover": "https://i.ytimg.com/vi/MtN1YnoL46Q/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "Gummibär - The Gummy Bear Song - Long English Version (Official Video)",
-      "url": "https://www.youtube.com/watch?v=astISOttCQ0",
-      "author": "icanrockyourworld",
-      "description": "小熊软糖歌，洗脑儿歌经典。",
-      "cover": "https://i.ytimg.com/vi/astISOttCQ0/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
       "title": "PIKOTARO - PPAP (Pen Pineapple Apple Pen) (Long Version) (Official Video) [Ultra Records]",
       "url": "https://www.youtube.com/watch?v=Ct6BUPvE2sM",
       "author": "Ultra Records",
@@ -4459,16 +3509,6 @@
       "author": "TVNorge",
       "description": "狐狸怎么叫，病毒神曲MV。",
       "cover": "https://i.ytimg.com/vi/jofNR_WkoCE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "DO THE HARLEM SHAKE (ORIGINAL)",
-      "url": "https://www.youtube.com/watch?v=8vJiSSAMNWw",
-      "author": "DizastaMusic",
-      "description": "哈林摇，病毒舞蹈热潮。",
-      "cover": "https://i.ytimg.com/vi/8vJiSSAMNWw/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -4509,16 +3549,6 @@
       "author": "Don't Hug Me .I'm Scared",
       "description": "别抱我我害怕，诡异木偶短片。",
       "cover": "https://i.ytimg.com/vi/9C_HReR_McQ/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "The Annoying Orange",
-      "url": "https://www.youtube.com/watch?v=ZN5PoW7_kdA",
-      "author": "Dane Boe",
-      "description": "烦人的橙子，经典网络喜剧。",
-      "cover": "https://i.ytimg.com/vi/ZN5PoW7_kdA/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -4574,26 +3604,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "生活",
-      "title": "Husky Dog Talking - \" I love you \"",
-      "url": "https://www.youtube.com/watch?v=qXo3NFqkaRM",
-      "author": "gardea23",
-      "description": "哈士奇说话，经典宠物视频。",
-      "cover": "https://i.ytimg.com/vi/qXo3NFqkaRM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "Gordon Ramsay Cooks Up a Simple Steak Dinner with Fries!",
-      "url": "https://www.youtube.com/watch?v=RmeM7WYB5Os",
-      "author": "Gordon Ramsay",
-      "description": "戈登拉姆齐快速牛排晚餐教程。",
-      "cover": "https://i.ytimg.com/vi/RmeM7WYB5Os/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
       "title": "CHRISTMAS RECIPE: Christmas Beef Wellington",
       "url": "https://www.youtube.com/watch?v=Cyskqnp1j64",
       "author": "Gordon Ramsay",
@@ -4644,16 +3654,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "生活",
-      "title": "Substitute Teacher - Key & Peele",
-      "url": "https://www.youtube.com/watch?v=Dd7FixvoKBw",
-      "author": "Comedy Central",
-      "description": "Key & Peele代课老师，经典喜剧小品。",
-      "cover": "https://i.ytimg.com/vi/Dd7FixvoKBw/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
       "title": "Me at the zoo",
       "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
       "author": "jawed",
@@ -4674,16 +3674,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "生活",
-      "title": "Talking Twin Babies - PART 2 - OFFICIAL VIDEO",
-      "url": "https://www.youtube.com/watch?v=_JmA2ClUvUY",
-      "author": "jayrandall22011",
-      "description": "双胞胎宝宝对话，经典病毒视频。",
-      "cover": "https://i.ytimg.com/vi/_JmA2ClUvUY/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
       "title": "Potter Puppet Pals: The Mysterious Ticking Noise",
       "url": "https://www.youtube.com/watch?v=Tx1XIm6q4r4",
       "author": "Neil Cicierega",
@@ -4699,16 +3689,6 @@
       "author": "Nice Peter",
       "description": "史诗说唱对决，爱因斯坦对霍金。",
       "cover": "https://i.ytimg.com/vi/zn7-fVtT16k/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "Get Abs in 2 WEEKS | Abs Workout Challenge",
-      "url": "https://www.youtube.com/watch?v=2pLT-olgUJs",
-      "author": "Chloe Ting",
-      "description": "Chloe Ting腹肌训练，居家健身。",
-      "cover": "https://i.ytimg.com/vi/2pLT-olgUJs/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -4784,36 +3764,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "生活",
-      "title": "Intro to Psychology: Crash Course Psychology #1",
-      "url": "https://www.youtube.com/watch?v=vo4pMVb0R6M",
-      "author": "CrashCourse",
-      "description": "心理学入门，CrashCourse第一课。",
-      "cover": "https://i.ytimg.com/vi/vo4pMVb0R6M/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "True Facts About The Mantis Shrimp",
-      "url": "https://www.youtube.com/watch?v=F5FEj9U-CJM",
-      "author": "Ze Frank",
-      "description": "螳螂虾的超强拳击与视觉。",
-      "cover": "https://i.ytimg.com/vi/F5FEj9U-CJM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "The power of introverts | Susan Cain | TED",
-      "url": "https://www.youtube.com/watch?v=c0KYU2j0TM4",
-      "author": "TED",
-      "description": "内向者的力量，TED经典演讲。",
-      "cover": "https://i.ytimg.com/vi/c0KYU2j0TM4/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
       "title": "$1 vs $1,000,000 Hotel Room!",
       "url": "https://www.youtube.com/watch?v=iogcY_4xGjo",
       "author": "MrBeast",
@@ -4844,56 +3794,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "生活",
-      "title": "Ages 1 - 100 Fight For $500,000",
-      "url": "https://www.youtube.com/watch?v=FM7Z-Xq8Drc",
-      "author": "MrBeast",
-      "description": "1 岁到 100 岁各一人争夺 50 万美元。",
-      "cover": "https://i.ytimg.com/vi/FM7Z-Xq8Drc/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "Press This Button To Win $100,000!",
-      "url": "https://www.youtube.com/watch?v=GLoeAJUcz38",
-      "author": "MrBeast",
-      "description": "按下按钮就有机会赢走 10 万美元。",
-      "cover": "https://i.ytimg.com/vi/GLoeAJUcz38/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "Would You Sit In Snakes For $10,000?",
-      "url": "https://www.youtube.com/watch?v=fMfipiV_17o",
-      "author": "MrBeast",
-      "description": "为了 1 万美元，你敢坐在蛇堆里吗？",
-      "cover": "https://i.ytimg.com/vi/fMfipiV_17o/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "Anything You Can Fit In The Circle I'll Pay For",
-      "url": "https://www.youtube.com/watch?v=yXWw0_UfSFg",
-      "author": "MrBeast",
-      "description": "能塞进圆圈里的东西，MrBeast 全部买单。",
-      "cover": "https://i.ytimg.com/vi/yXWw0_UfSFg/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "I Put 100 Million Orbeez In My Friend's Backyard",
-      "url": "https://www.youtube.com/watch?v=3TflpIllQHY",
-      "author": "MrBeast",
-      "description": "往朋友后院倒了一亿颗水宝宝的疯狂恶作剧。",
-      "cover": "https://i.ytimg.com/vi/3TflpIllQHY/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
       "title": "Tipping Pizza Delivery Guys $10,000",
       "url": "https://www.youtube.com/watch?v=uotb9ZHnI2g",
       "author": "MrBeast",
@@ -4914,61 +3814,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "生活",
-      "title": "Giant Monopoly Game With Real Money",
-      "url": "https://www.youtube.com/watch?v=2nd73lyvq4w",
-      "author": "MrBeast",
-      "description": "用真钱玩的巨型大富翁游戏。",
-      "cover": "https://i.ytimg.com/vi/2nd73lyvq4w/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "Last Youtuber To Leave Wins $100,000",
-      "url": "https://www.youtube.com/watch?v=71VpdDb8e6U",
-      "author": "MrBeast",
-      "description": "最后离开圆圈的 YouTuber 赢走 10 万美元。",
-      "cover": "https://i.ytimg.com/vi/71VpdDb8e6U/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "World's Hottest Substance vs Coldest Substance",
-      "url": "https://www.youtube.com/watch?v=qrIh-ZHN4-E",
-      "author": "MrBeast",
-      "description": "世界上最热与最冷物质的正面对决。",
-      "cover": "https://i.ytimg.com/vi/qrIh-ZHN4-E/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
       "title": "Last To Remove Hand Wins House",
       "url": "https://www.youtube.com/watch?v=XaxhLbxZ13k",
       "author": "MrBeast",
       "description": "最后把手从房子上拿开的人赢得整套房。",
       "cover": "https://i.ytimg.com/vi/XaxhLbxZ13k/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "Saying PewDiePie 100,000 Times",
-      "url": "https://www.youtube.com/watch?v=mGIpOtncmSM",
-      "author": "MrBeast",
-      "description": "连续说十万次 PewDiePie 的耐力挑战。",
-      "cover": "https://i.ytimg.com/vi/mGIpOtncmSM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "$1 vs $1,000,000,000 Yacht!",
-      "url": "https://www.youtube.com/watch?v=48h57PspBec",
-      "author": "MrBeast",
-      "description": "1 美元游艇与 10 亿美元超级游艇对比。",
-      "cover": "https://i.ytimg.com/vi/48h57PspBec/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -4989,26 +3839,6 @@
       "author": "Gordon Ramsay",
       "description": "拉姆齐教马修·麦康纳做终极牛排配蛋。",
       "cover": "https://i.ytimg.com/vi/2Ubrg8Ri1-M/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "Gordon Ramsay Makes Steak and Eggs in Texas | Scrambled",
-      "url": "https://www.youtube.com/watch?v=W1hd6y2JwUw",
-      "author": "Gordon Ramsay",
-      "description": "拉姆齐在德州现场烹制牛排与炒蛋。",
-      "cover": "https://i.ytimg.com/vi/W1hd6y2JwUw/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "The ONLY Brunch Dishes You Need! | Ultimate Cookery Course | Gordon Ramsay",
-      "url": "https://www.youtube.com/watch?v=PpWhK7_Z4mU",
-      "author": "Gordon Ramsay",
-      "description": "拉姆齐的早午餐必备菜谱教学合集。",
-      "cover": "https://i.ytimg.com/vi/PpWhK7_Z4mU/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -5149,16 +3979,6 @@
       "author": "Lionsgate Movies",
       "description": "疾速追杀4官方预告，基努里维斯与甄子丹对决。",
       "cover": "https://i.ytimg.com/vi/qEVUtrk8_B4/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "Barbie - Main Trailer - Warner Bros. UK & Ireland",
-      "url": "https://www.youtube.com/watch?v=oRzCR5YKWUk",
-      "author": "Warner Bros. UK & Ireland",
-      "description": "芭比真人电影主预告，粉色世界闯入现实。",
-      "cover": "https://i.ytimg.com/vi/oRzCR5YKWUk/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -5314,46 +4134,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "影视",
-      "title": "Marvel's The Avengers- Trailer (OFFICIAL)",
-      "url": "https://www.youtube.com/watch?v=eOrNdBpGMv8",
-      "author": "Marvel Entertainment",
-      "description": "复仇者联盟首支预告，漫威集结。",
-      "cover": "https://i.ytimg.com/vi/eOrNdBpGMv8/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "Marvel's Captain America: Civil War - Trailer 2",
-      "url": "https://www.youtube.com/watch?v=dKrVegVI0Us",
-      "author": "Marvel Entertainment",
-      "description": "美国队长3内战预告，英雄对决。",
-      "cover": "https://i.ytimg.com/vi/dKrVegVI0Us/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "Doctor Strange Official Trailer 2",
-      "url": "https://www.youtube.com/watch?v=HSzx-zryEgM",
-      "author": "Marvel Entertainment",
-      "description": "奇异博士预告，魔法维度视觉盛宴。",
-      "cover": "https://i.ytimg.com/vi/HSzx-zryEgM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "Guardians of the Galaxy Vol. 2 - Trailer 3 (Official)",
-      "url": "https://www.youtube.com/watch?v=wUn05hdkhjM",
-      "author": "Marvel Entertainment",
-      "description": "银河护卫队2预告，星爵小队回归。",
-      "cover": "https://i.ytimg.com/vi/wUn05hdkhjM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
       "title": "SPIDER-MAN: HOMECOMING - Official Trailer #2 (HD)",
       "url": "https://www.youtube.com/watch?v=DiTECkLZ8HM",
       "author": "Sony Pictures Entertainment",
@@ -5439,26 +4219,6 @@
       "author": "Warner Bros.",
       "description": "神奇女侠预告，盖尔加朵主演。",
       "cover": "https://i.ytimg.com/vi/1Q8fG0TtVAY/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "Aquaman - Official Trailer 1 - Now Playing In Theaters",
-      "url": "https://www.youtube.com/watch?v=WDkg3h8PCVU",
-      "author": "Warner Bros.",
-      "description": "海王预告，水下世界奇观。",
-      "cover": "https://i.ytimg.com/vi/WDkg3h8PCVU/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "Star Wars: The Last Jedi Trailer (Official)",
-      "url": "https://www.youtube.com/watch?v=Q0CbN8sfihY",
-      "author": "Star Wars",
-      "description": "星球大战最后的绝地武士预告。",
-      "cover": "https://i.ytimg.com/vi/Q0CbN8sfihY/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -5564,16 +4324,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "影视",
-      "title": "Jurassic Park Trailer",
-      "url": "https://www.youtube.com/watch?v=lc0UehYemQA",
-      "author": "Kenny Moscinski",
-      "description": "侏罗纪公园预告，经典重温。",
-      "cover": "https://i.ytimg.com/vi/lc0UehYemQA/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
       "title": "Furious 7 - Official Trailer (HD)",
       "url": "https://www.youtube.com/watch?v=Skpu5HaVkOc",
       "author": "The Fast Saga",
@@ -5584,31 +4334,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "影视",
-      "title": "Mission: Impossible – Dead Reckoning | Official Trailer (2023 Movie) - Tom Cruise",
-      "url": "https://www.youtube.com/watch?v=avz06PDqDbM",
-      "author": "Paramount Pictures",
-      "description": "碟中谍7致命清算预告。",
-      "cover": "https://i.ytimg.com/vi/avz06PDqDbM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
       "title": "NO TIME TO DIE Trailer – In Cinemas October 2021.",
       "url": "https://www.youtube.com/watch?v=BIhNsAtPbPI",
       "author": "James Bond 007",
       "description": "007无暇赴死预告，丹尼尔克雷格谢幕。",
       "cover": "https://i.ytimg.com/vi/BIhNsAtPbPI/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "John Wick: Chapter 3 - Parabellum (2019 Movie) New Trailer – Keanu Reeves, Halle Berry",
-      "url": "https://www.youtube.com/watch?v=pU8-7BX9uxs",
-      "author": "Lionsgate Movies",
-      "description": "疾速追杀3预告，杀神逃亡。",
-      "cover": "https://i.ytimg.com/vi/pU8-7BX9uxs/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -5714,16 +4444,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "影视",
-      "title": "KUNG FU PANDA 4 | Official Trailer",
-      "url": "https://www.youtube.com/watch?v=_inKs4eeHiI",
-      "author": "Universal Pictures",
-      "description": "功夫熊猫4预告，阿宝回归。",
-      "cover": "https://i.ytimg.com/vi/_inKs4eeHiI/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
       "title": "Your Name - Trailer [English Subtitled]",
       "url": "https://www.youtube.com/watch?v=xU47nhruN-Q",
       "author": "All the Anime",
@@ -5814,26 +4534,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "影视",
-      "title": "SPIDER-MAN: NO WAY HOME - Official Teaser Trailer (HD)",
-      "url": "https://www.youtube.com/watch?v=rt-2cxAiPJk",
-      "author": "Sony Pictures Entertainment",
-      "description": "蜘蛛侠英雄无归先导预告，多元宇宙开启。",
-      "cover": "https://i.ytimg.com/vi/rt-2cxAiPJk/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "The Lion King Official Teaser Trailer",
-      "url": "https://www.youtube.com/watch?v=4CbLXeGSDxg",
-      "author": "Walt Disney Studios",
-      "description": "真狮版狮子王先导预告，辛巴登场。",
-      "cover": "https://i.ytimg.com/vi/4CbLXeGSDxg/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
       "title": "IT - Official Teaser Trailer",
       "url": "https://www.youtube.com/watch?v=FnCdOQsX5kc",
       "author": "Warner Bros. Pictures",
@@ -5854,31 +4554,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "影视",
-      "title": "Mulan | Official Teaser Trailer",
-      "url": "https://www.youtube.com/watch?v=01ON04GCwKs",
-      "author": "Walt Disney Studios",
-      "description": "真人版花木兰先导预告，刘亦菲出演。",
-      "cover": "https://i.ytimg.com/vi/01ON04GCwKs/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
       "title": "The Lion King Official Trailer",
       "url": "https://www.youtube.com/watch?v=7TavVZMewpY",
       "author": "Walt Disney Studios",
       "description": "真狮版狮子王正式预告，荣耀大地再现。",
       "cover": "https://i.ytimg.com/vi/7TavVZMewpY/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "F9 - Official Trailer",
-      "url": "https://www.youtube.com/watch?v=aSiDu3Ywi8E",
-      "author": "The Fast Saga",
-      "description": "速度与激情 9 预告，家人侠大战亲弟弟。",
-      "cover": "https://i.ytimg.com/vi/aSiDu3Ywi8E/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -5899,16 +4579,6 @@
       "author": "Warner Bros. Pictures",
       "description": "芭比主预告，芭比与肯闯入现实世界。",
       "cover": "https://i.ytimg.com/vi/pBk4NYhWNMM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "Top Gun: Maverick - New Official Trailer (2022) - Paramount Pictures",
-      "url": "https://www.youtube.com/watch?v=giXco2jaZ_4",
-      "author": "Paramount Pictures",
-      "description": "壮志凌云 2 新预告，独行侠重返蓝天。",
-      "cover": "https://i.ytimg.com/vi/giXco2jaZ_4/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -5954,31 +4624,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "影视",
-      "title": "Godzilla x Kong: The New Empire | Official Trailer",
-      "url": "https://www.youtube.com/watch?v=lV1OOlGwExM",
-      "author": "Warner Bros. Pictures",
-      "description": "哥斯拉大战金刚 2 预告，双王联手御敌。",
-      "cover": "https://i.ytimg.com/vi/lV1OOlGwExM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
       "title": "BEETLEJUICE BEETLEJUICE | Official Trailer",
       "url": "https://www.youtube.com/watch?v=CoZqL9N6Rx4",
       "author": "Warner Bros. Pictures",
       "description": "蒂姆·波顿阴间大法师续作预告，迈克尔·基顿回归。",
       "cover": "https://i.ytimg.com/vi/CoZqL9N6Rx4/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "Sonic the Hedgehog 3 | Official Trailer (2024 Movie) Ben Schwartz, Jim Carrey, Keanu Reeves",
-      "url": "https://www.youtube.com/watch?v=qSu6i2iFMO0",
-      "author": "Paramount Pictures",
-      "description": "刺猬索尼克 3 预告，夏特由基努里维斯配音。",
-      "cover": "https://i.ytimg.com/vi/qSu6i2iFMO0/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -5999,16 +4649,6 @@
       "author": "A24",
       "description": "A24 内战预告，战地记者穿越崩裂的美国。",
       "cover": "https://i.ytimg.com/vi/aDyQxtg0V2w/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "Joker: Folie À Deux | Official Trailer",
-      "url": "https://www.youtube.com/watch?v=_OKAwz2MsJs",
-      "author": "Warner Bros. Pictures",
-      "description": "小丑 2 预告，华金与 Lady Gaga 共舞。",
-      "cover": "https://i.ytimg.com/vi/_OKAwz2MsJs/hqdefault.jpg"
     }
   ]
 }
