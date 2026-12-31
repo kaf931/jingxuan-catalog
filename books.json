@@ -6351,6 +6351,26 @@
       "cover": "https://cdn.weread.qq.com/weread/cover/77/cpPlatform_9Ui7BMj4DytYxipCSPdSqZ/t6_cpPlatform_9Ui7BMj4DytYxipCSPdSqZ.jpg"
     },
     {
+      "author": "黄宗智",
+      "category": "历史",
+      "cover": "https://cdn.weread.qq.com/weread/cover/83/3300024983/t6_3300024983.jpg",
+      "description": "从社会经济史出发，揭示中国国家与社会二元合一的治理逻辑。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "国家与社会的二元合一：中国历史回顾与前瞻",
+      "url": "https://weread.qq.com/web/bookDetail/0e232dd0813ab7042g013c00"
+    },
+    {
+      "author": "孙立天",
+      "category": "历史",
+      "cover": "https://cdn.weread.qq.com/weread/cover/47/cpplatform_fyscvzknds8k3c9sx6m5aq/t6_cpplatform_fyscvzknds8k3c9sx6m5aq1784866093.jpg",
+      "description": "以一纸红票切入，讲述清初皇室与来华传教士的深度接触。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "康熙的红票：全球化中的清朝",
+      "url": "https://weread.qq.com/web/bookDetail/8d2321e0813abbc92g012963"
+    },
+    {
       "platform": "books",
       "section": "featured",
       "category": "心理",
@@ -6359,6 +6379,36 @@
       "author": "刘嘉",
       "description": "北大心理学者以32个概念与20个实验，系统介绍自我、专念与幸福研究。",
       "cover": "https://cdn.weread.qq.com/weread/cover/12/YueWen_33298119/t6_YueWen_33298119.jpg"
+    },
+    {
+      "author": "安德鲁·所罗门",
+      "category": "心理",
+      "cover": "https://cdn.weread.qq.com/weread/cover/28/YueWen_34535893/t6_YueWen_34535893.jpg",
+      "description": "亲历与访谈交织，深入探讨抑郁的成因、治疗与社会面貌。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "正午之魔：抑郁是你我共有的秘密",
+      "url": "https://weread.qq.com/web/bookDetail/83632e40720ef9d58369519"
+    },
+    {
+      "author": "朱迪思·S·贝克",
+      "category": "心理",
+      "cover": "https://cdn.weread.qq.com/outpic/481/3000943481.jpg",
+      "description": "认知疗法权威入门教材，系统讲解评估、概念化与治疗技术。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "认知疗法基础与应用（第2版）",
+      "url": "https://weread.qq.com/web/bookDetail/3c4327a0811e3138cg011f60"
+    },
+    {
+      "author": "约翰·戈特曼、娜恩·西尔弗",
+      "category": "心理",
+      "cover": "https://cdn.weread.qq.com/weread/cover/82/cpplatform_daek8xeypunfvfphiturlg/t6_cpplatform_daek8xeypunfvfphiturlg1705482658.jpg",
+      "description": "基于40多年婚姻研究，总结塑造坚韧亲密关系的7个法则。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "幸福的婚姻（全新升级版）",
+      "url": "https://weread.qq.com/web/bookDetail/0c732220813ab8784g019cc4"
     },
     {
       "author": "吴军",
@@ -6389,6 +6439,26 @@
       "section": "featured",
       "title": "TCP/IP详解（套装共3册）",
       "url": "https://weread.qq.com/web/bookDetail/3ae324e0811e35a4bg014b26"
+    },
+    {
+      "author": "斯图尔特·罗素",
+      "category": "计算机",
+      "cover": "https://cdn.weread.qq.com/weread/cover/33/cpplatform_8rthznqfhsjuz5fswwn6kx/t6_cpplatform_8rthznqfhsjuz5fswwn6kx1675928213.jpg",
+      "description": "人工智能领域权威教材，系统覆盖搜索、学习与智能体等核心主题。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "人工智能：现代方法（第4版）（上下册）",
+      "url": "https://weread.qq.com/web/bookDetail/fc332020813ab7942g0102ad"
+    },
+    {
+      "author": "Tom Stuart",
+      "category": "计算机",
+      "cover": "https://cdn.weread.qq.com/outpic/681/3002830681.jpg",
+      "description": "用可运行的Ruby代码讲清形式语义、自动机与计算理论。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "图灵程序设计丛书·计算的本质：深入剖析程序和计算机(图灵出品）",
+      "url": "https://weread.qq.com/web/bookDetail/bb932bc0811e5f4bcg011081"
     },
     {
       "author": "[美]德隆·阿西莫格鲁 [美]詹姆斯·A.罗宾逊",
@@ -6431,6 +6501,36 @@
       "url": "https://weread.qq.com/web/bookDetail/f8e322b0813ab8db0g01952e"
     },
     {
+      "author": "唐纳德·A·诺曼",
+      "category": "经济管理",
+      "cover": "https://cdn.weread.qq.com/weread/cover/39/YueWen_857353/t6_YueWen_857353.jpg",
+      "description": "设计思维经典四册，从日常物品讲透以人为中心的设计。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "设计心理学（1-4册）",
+      "url": "https://weread.qq.com/web/bookDetail/ad932ca05d1509ad998f4ff"
+    },
+    {
+      "author": "陆铭",
+      "category": "经济管理",
+      "cover": "https://cdn.weread.qq.com/weread/cover/98/YueWen_854364/t6_YueWen_854364.jpg",
+      "description": "以空间经济学论证：在集聚中走向平衡，大城市应更大。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "大国大城：当代中国的统一、发展与平衡",
+      "url": "https://weread.qq.com/web/bookDetail/480328505d095c4808beaf4"
+    },
+    {
+      "author": "周飞舟",
+      "category": "经济管理",
+      "cover": "https://cdn.weread.qq.com/weread/cover/91/cpplatform_3jkncpe1hdx7zhwmqkf3yx/t6_cpplatform_3jkncpe1hdx7zhwmqkf3yx1679453379.jpg",
+      "description": "从财政包干到分税制，解析财政关系如何塑造地方政府行为。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "以利为利：财政关系与地方政府行为",
+      "url": "https://weread.qq.com/web/bookDetail/1e7326a0813ab7b45g014524"
+    },
+    {
       "author": "斯特凡·茨威格",
       "category": "传记",
       "cover": "https://cdn.weread.qq.com/weread/cover/58/YueWen_23796324/t6_YueWen_23796324.jpg",
@@ -6469,8 +6569,48 @@
       "author": "詹姆斯·E.米勒",
       "description": "米勒写福柯：生活与思想交织的哲学生活传记。",
       "cover": "https://cdn.weread.qq.com/weread/cover/25/YueWen_33642027/t6_YueWen_33642027.jpg"
+    },
+    {
+      "author": "西蒙娜·德·波伏瓦",
+      "category": "传记",
+      "cover": "https://cdn.weread.qq.com/weread/cover/85/cpplatform_aeadwyzdkvsbhkuashe48f/t6_cpplatform_aeadwyzdkvsbhkuashe48f1738918192.jpg",
+      "description": "波伏瓦暮年回望人生与时代的自传终卷，坦诚而清醒。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "清算已毕：波伏瓦自传",
+      "url": "https://weread.qq.com/web/bookDetail/bbe32070813ab9a6ag011bc1"
+    },
+    {
+      "author": "王汎森",
+      "category": "传记",
+      "cover": "https://cdn.weread.qq.com/outpic/821/3000029821.jpg",
+      "description": "以傅斯年一生透视中国近代历史与政治中的个体生命。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "傅斯年",
+      "url": "https://weread.qq.com/web/bookDetail/d1632b60811e1aea6g011bb1"
+    },
+    {
+      "author": "慧立、彦悰",
+      "category": "传记",
+      "cover": "https://cdn.weread.qq.com/weread/cover/79/YueWen_25720063/t6_YueWen_25720063.jpg",
+      "description": "玄奘弟子所撰最早最详细的玄奘传，与《大唐西域记》互为经纬。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "大慈恩寺三藏法师传",
+      "url": "https://weread.qq.com/web/bookDetail/2aa321b0718874ff2aa9beb"
+    },
+    {
+      "author": "安德里亚斯·古斯基",
+      "category": "传记",
+      "cover": "https://cdn.weread.qq.com/weread/cover/41/cpplatform_cq917quzv4ktxxhg4psb73/t6_cpplatform_cq917quzv4ktxxhg4psb731754301900.jpg",
+      "description": "德语学界25年来首部陀氏传记，写尽其坎坷一生与思想变迁。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "陀思妥耶夫斯基传",
+      "url": "https://weread.qq.com/web/bookDetail/36532b50813ab757ag010916"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:11:45+08:00"
+  "updatedAt": "2026-12-31T11:23:40+08:00"
 }
