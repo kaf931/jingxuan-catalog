@@ -8,9 +8,11 @@
 
 每个文件包含四个顶层字段：`schemaVersion`（固定为 `1`）、`updatedAt`（带时区的 ISO 8601 更新时间）、`categories`（分类名数组，按展示顺序排列）、`items`（作品数组）。
 
-**作品在数组中的先后顺序就是展示顺序**，调整排名只需移动整条记录，不另填名次。每条记录必填 `platform`、`section`、`category`、`title`、`url`；选填 `author`、`description`、`cover`、`duration`。`section` 取 `featured`（人工精选）、`ranking`（维护者编排的推荐榜，不标成平台官方热榜）或 `drama`（仅哔哩哔哩短剧精选）；`category` 必须与 `categories` 中的一项完全一致。同一平台、同一栏目内的同一作品只保留一次。
+**作品在数组中的先后顺序就是展示顺序**，调整排名只需移动整条记录，不另填名次。每条记录必填 `platform`、`section`、`category`、`title`、`url`；选填 `author`、`description`、`cover`、`duration`，哔哩哔哩多集作品另可选填 `episodeCount` 或 `episodes`（见下）。`section` 取 `featured`（人工精选）、`ranking`（维护者编排的推荐榜，不标成平台官方热榜）或 `drama`（仅哔哩哔哩短剧精选）；`category` 必须与 `categories` 中的一项完全一致。同一平台、同一栏目内的同一作品只保留一次。
 
 链接使用打开原作的完整 HTTPS 详情页，删除跟踪参数、登录信息和临时签名；封面只填外部图片地址，没有稳定地址就省略。不提交短链接、播放流、下载地址、代理地址、Cookie、令牌、私人收藏或观看记录。
+
+哔哩哔哩多集作品可选填选集字段，放在 `url` 旁边，普通单集作品不填，文件版本仍为 `1`。同一视频连续分 P 只填 `"episodeCount": N`（N 为已发布的分 P 总数，2 至 9999），默认选中 P1，主链接加 `?p=3` 可默认选中 P3。自定义标题或每集有独立链接时填 `episodes` 数组（第一集也写入），每项只填 `part`（1 至 9999，仅主链接为 BV/av 视频时）或 `url`（哔哩哔哩 HTTPS 的 BV、av 或 EP 详情页）其中一个，可选填 80 字以内的纯文本 `title`。同一作品只写一种配置；写了 `episodes` 就只使用该数组。播放仍走哔哩哔哩官方嵌入，播放权限由平台决定。
 
 ## 维护原则
 
