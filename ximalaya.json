@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:11:13+08:00",
+  "updatedAt": "2026-12-31T11:30:12+08:00",
   "categories": [
     "有声书",
     "播客",
@@ -2703,6 +2703,76 @@
     {
       "platform": "ximalaya",
       "section": "featured",
+      "category": "播客",
+      "title": "黑猫侦探社",
+      "url": "https://www.ximalaya.com/album/50331103",
+      "author": "咪仔",
+      "description": "双女主播讲述真实罪案，新闻媒体人视角还原案件始末。",
+      "cover": "https://fdfs.xmcdn.com/storages/4692-audiofreehighqps/9B/0E/CMCoOR8E1EmQAAL0IADN3UvP.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "嘻谈录",
+      "url": "https://www.ximalaya.com/album/43044571",
+      "author": "贤鱼、Storm小徐",
+      "description": "喜剧联盒国出品，单口喜剧演员的闲聊与段子播客。",
+      "cover": "https://fdfs.xmcdn.com/storages/d208-audiofreehighqps/26/DD/CMCoOSQED90CAANJoQCMdQaR.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "贝望录",
+      "url": "https://www.ximalaya.com/album/42715423",
+      "author": "李倩玲",
+      "description": "Withinlink出品，访谈商业与科技人物，观察中国创新。",
+      "cover": "https://fdfs.xmcdn.com/storages/79a9-audiofreehighqps/A2/C0/CMCoOSUDecaKAADqJQBkEUkQ.png"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "一言不合",
+      "url": "https://www.ximalaya.com/album/5971303",
+      "author": "单立人喜剧",
+      "description": "单立人喜剧脱口秀播客，现场录制，笑谈社会百态。",
+      "cover": "https://fdfs.xmcdn.com/storages/bfe3-audiofreehighqps/92/0F/GAqh9TMN5IS4AANK3AScecn5.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "人文清华播客：对话清华学者",
+      "url": "https://www.ximalaya.com/album/54649472",
+      "author": "张小琴、张琳",
+      "description": "清华大学官方播客，对话清华学者，聊学术与人生。",
+      "cover": "https://fdfs.xmcdn.com/storages/251b-audiofreehighqps/E7/4E/GMCoOR8HbFw3AAL02QHfe4eW.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "电影巨辩",
+      "url": "https://www.ximalaya.com/album/76473718",
+      "author": "老马、阿吴",
+      "description": "两位中年影评人深聊电影史与中国电影，观点犀利。",
+      "cover": "https://fdfs.xmcdn.com/storages/ce38-audiofreehighqps/B3/5B/GKwRIDoIsmreAARSSgJJ-4dq.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "播客",
+      "title": "三言两语 | 脱口秀演员闲谈录",
+      "url": "https://www.ximalaya.com/album/51231816",
+      "author": "Jump、沈清",
+      "description": "贰叁叁脱口秀出品，单口演员与听众现场笑谈社会百态。",
+      "cover": "https://fdfs.xmcdn.com/storages/5b7c-audiofreehighqps/02/E8/GMCoOSMGrD7zAAcfrAGCb-DD.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
       "category": "有声书",
       "title": "比尔·布莱森：人体简史【正版有声书+汪诘独家解读】",
       "url": "https://www.ximalaya.com/album/41346092",
@@ -2953,6 +3023,36 @@
     {
       "platform": "ximalaya",
       "section": "featured",
+      "category": "儿童",
+      "title": "婷婷唱古文·唐诗宋词",
+      "url": "https://www.ximalaya.com/album/3533672",
+      "author": "婷婷姐姐",
+      "description": "把唐诗宋词谱成歌唱给孩子听，儿童诗教经典IP。",
+      "cover": "https://fdfs.xmcdn.com/storages/b8cd-audiofreehighqps/21/D2/CKwRIaIEzpPfAAHH9wDLzn8G.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "365天成语童话故事",
+      "url": "https://www.ximalaya.com/album/12316396",
+      "author": "钱儿爸",
+      "description": "钱儿爸用童话故事讲成语，一天一个，启蒙国学。",
+      "cover": "https://fdfs.xmcdn.com/group36/M07/2C/FE/wKgJUlpF5QSA7VFlAAEaympF3s0899.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "儿童",
+      "title": "小泼猴妙趣百科丨十万个科普百科大全丨睡前故事",
+      "url": "https://www.ximalaya.com/album/29672080",
+      "author": "小泼猴故事",
+      "description": "原创少儿科普故事，把十万个为什么讲成睡前童话。",
+      "cover": "https://fdfs.xmcdn.com/storages/e249-audiofreehighqps/4C/7B/CMCoOSEEDPiXAAfeSgCLoSiI.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
       "category": "有声书",
       "title": "霍乱时期的爱情 | 马尔克斯代表作，杨晨吴凌云演播",
       "url": "https://www.ximalaya.com/album/35535482",
@@ -2999,6 +3099,56 @@
       "author": "周建龙本尊",
       "description": "周建龙演播二月河帝王三部曲，康熙雍正乾隆三朝权谋。",
       "cover": "https://imagev2.xmcdn.com/storages/213c-audiofreehighqps/59/C5/GKwRIDoMV6RQAAOGPgPpAJRz.jpeg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "明末清初那些事儿|最真实完整的明末历史画卷",
+      "url": "https://www.ximalaya.com/album/10043902",
+      "author": "严知有理",
+      "description": "从萨尔浒到康熙登基，严锴撰稿演播，完整讲述明末清初兴亡。",
+      "cover": "https://fdfs.xmcdn.com/group81/M03/32/ED/wKgPEl6s3fryjKmtAAb-233154g181.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "秘史趣谈丨趣谈中国史",
+      "url": "https://www.ximalaya.com/album/4661218",
+      "author": "十里铺人民广播频道",
+      "description": "老牌历史段子节目，以趣谈方式讲中国史上的秘闻轶事。",
+      "cover": "https://fdfs.xmcdn.com/group34/M04/EA/C5/wKgJYFnpec_DkmJ5AAKEegJCGpg511.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "大锤说史",
+      "url": "https://www.ximalaya.com/album/8291530",
+      "author": "大锤说史",
+      "description": "309集通俗说史，故事化讲述历史人物与重大事件。",
+      "cover": "https://fdfs.xmcdn.com/group28/M05/62/A0/wKgJSFkn-2TDJDTmAAPtFtS38Pk707.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "《三国演义》解密",
+      "url": "https://www.ximalaya.com/album/12260119",
+      "author": "大锤说史",
+      "description": "逐回解密《三国演义》背后的真实历史与人物命运。",
+      "cover": "https://fdfs.xmcdn.com/group36/M00/BF/27/wKgJUlpA4IShd7SIAAEoVOVUaFo017.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "历史",
+      "title": "中国通史|吕思勉|换个角度看历史",
+      "url": "https://www.ximalaya.com/album/91748812",
+      "author": "琥珀悠然",
+      "description": "吕思勉《中国通史》有声版，200集换个角度看中国历史。",
+      "cover": "https://imagev2.xmcdn.com/storages/d25d-audiofreehighqps/80/51/GAqh9sAMZjVIAAfO5wPwu-z1.jpg"
     },
     {
       "platform": "ximalaya",
@@ -3349,6 +3499,16 @@
       "author": "李祥霆",
       "description": "中央音乐学院教授李祥霆古琴演奏，《流水》《梅花三弄》《阳关三叠》等名曲。",
       "cover": "https://imagev2.xmcdn.com/storages/77e5-audiofreehighqps/62/9A/CMCoOSUDm6LlAADm7wBsr8Fe.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "音乐",
+      "title": "潮音乐",
+      "url": "https://www.ximalaya.com/album/225568",
+      "author": "潮音乐Tidemusic",
+      "description": "2013年开播的音乐分享节目，每期八首歌讲一段音乐史。",
+      "cover": "https://fdfs.xmcdn.com/storages/669d-audiofreehighqps/BD/64/GAqhxOkO9vQtAAYmQgUN2Xe0.jpeg"
     },
     {
       "platform": "ximalaya",
