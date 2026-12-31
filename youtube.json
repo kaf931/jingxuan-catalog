@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:13:05+08:00",
+  "updatedAt": "2026-12-31T11:20:12+08:00",
   "categories": [
     "科普",
     "数码",
@@ -4943,6 +4943,46 @@
     {
       "platform": "youtube",
       "section": "featured",
+      "category": "游戏",
+      "title": "Factorio 1.0 Launch Trailer",
+      "url": "https://www.youtube.com/watch?v=BqaAjgpsoW8",
+      "author": "Factorio",
+      "description": "异星工厂正式版预告：采矿、自动化流水线与虫群防御的循环魅力。",
+      "cover": "https://i.ytimg.com/vi/BqaAjgpsoW8/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "Baba Is You - release date trailer",
+      "url": "https://www.youtube.com/watch?v=U7MJljsoUSo",
+      "author": "Hempuli",
+      "description": "推着词块改写游戏规则，墙变通道、水浮空中，解谜设计里程碑。",
+      "cover": "https://i.ytimg.com/vi/U7MJljsoUSo/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "How Supergiant Secretly Launched Hades - Developing Hell #01",
+      "url": "https://www.youtube.com/watch?v=JzyE9hi912c",
+      "author": "/noclip",
+      "description": "纪录片跟拍Supergiant秘密筹备《哈迪斯》抢先体验首发的全过程。",
+      "cover": "https://i.ytimg.com/vi/JzyE9hi912c/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "游戏",
+      "title": "What Makes a Good Puzzle?",
+      "url": "https://www.youtube.com/watch?v=zsjC6fa_YBg",
+      "author": "Game Maker's Toolkit",
+      "description": "拆解《传送门》《时空幻境》等名作，提炼好谜题的机制与顿悟设计。",
+      "cover": "https://i.ytimg.com/vi/zsjC6fa_YBg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
       "category": "生活",
       "title": "Your dishwasher is better than you think (tips, tricks, and how they work)",
       "url": "https://www.youtube.com/watch?v=jHP942Livy0",
@@ -5123,6 +5163,46 @@
     {
       "platform": "youtube",
       "section": "featured",
+      "category": "生活",
+      "title": "Bob Ross - Forest Hills (Season 9 Episode 7)",
+      "url": "https://www.youtube.com/watch?v=E3XW_Zp238U",
+      "author": "Bob Ross",
+      "description": "鲍勃·罗斯完整一集：半小时油画出山丘森林，治愈系绘画经典。",
+      "cover": "https://i.ytimg.com/vi/E3XW_Zp238U/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "😊 Dad's ADDICTIVE Beef Chow Fun (乾炒牛河)!",
+      "url": "https://www.youtube.com/watch?v=VIOVBR0h12c",
+      "author": "Made With Lau",
+      "description": "刘爸爸手把手教干炒牛河：牛肉腌制、河粉处理与镬气火候全公开。",
+      "cover": "https://i.ytimg.com/vi/VIOVBR0h12c/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "Discover How to Make Cappelletti | Pasta Grannies",
+      "url": "https://www.youtube.com/watch?v=cHO9vCCGqBE",
+      "author": "Pasta Grannies",
+      "description": "意大利奶奶手工包小帽饺，从揉面调馅到捏褶的传统手艺记录。",
+      "cover": "https://i.ytimg.com/vi/cHO9vCCGqBE/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "生活",
+      "title": "A Gentleman Revealed",
+      "url": "https://www.youtube.com/watch?v=ok-R2Sy-hAI",
+      "author": "Baumgartner Restoration",
+      "description": "油画修复师清理发黄光油与补绘，让肖像绅士重现原貌的解压过程。",
+      "cover": "https://i.ytimg.com/vi/ok-R2Sy-hAI/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
       "category": "影视",
       "title": "SPIDER-MAN: INTO THE SPIDER-VERSE - Official Trailer (HD)",
       "url": "https://www.youtube.com/watch?v=g4Hbz2jLxvQ",
@@ -5289,6 +5369,86 @@
       "author": "Technology Connections",
       "description": "录像机旋转磁头如何以斜扫解决磁带速度难题，模拟时代的巧思。",
       "cover": "https://i.ytimg.com/vi/KfuARMCyTvg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "The world's worst video card?",
+      "url": "https://www.youtube.com/watch?v=l7rce6IQDWs",
+      "author": "Ben Eater",
+      "description": "从零搭电路驱动VGA显示器，讲清同步信号时序与像素生成的底层原理。",
+      "cover": "https://i.ytimg.com/vi/l7rce6IQDWs/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "1968 \"Mother of All Demos\" with Doug Engelbart & Team (1/3)  [re-mastered]",
+      "url": "https://www.youtube.com/watch?v=UhpTiWyVa6k",
+      "author": "Doug Engelbart Institute",
+      "description": "1968年传奇演示修复版：鼠标、超文本与实时协作的首次公开亮相。",
+      "cover": "https://i.ytimg.com/vi/UhpTiWyVa6k/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "AT&T Archives: The UNIX Operating System",
+      "url": "https://www.youtube.com/watch?v=tc4ROCJYbm0",
+      "author": "AT&T Tech Channel",
+      "description": "贝尔实验室1982年纪录片，汤普森与里奇亲述UNIX的诞生与设计哲学。",
+      "cover": "https://i.ytimg.com/vi/tc4ROCJYbm0/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Coding Adventure: Ray Tracing",
+      "url": "https://www.youtube.com/watch?v=Qz0KTGYJtUk",
+      "author": "Sebastian Lague",
+      "description": "亲手写一个光线追踪渲染器，从相机射线到景深抗锯齿步步拆解。",
+      "cover": "https://i.ytimg.com/vi/Qz0KTGYJtUk/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "AC MOTORS",
+      "url": "https://www.youtube.com/watch?v=lV8iPKY-3ms",
+      "author": "ElectroBOOM",
+      "description": "感应与永磁交流电机原理实测，电动车与无人机动力核心一次讲透。",
+      "cover": "https://i.ytimg.com/vi/lV8iPKY-3ms/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Building a 486 DOS PC! The LGR Woodgrain 486",
+      "url": "https://www.youtube.com/watch?v=fbjYkPKRm-8",
+      "author": "LGR",
+      "description": "用散件复刻1994年木纹486电脑，复古装机与DOS时代的完整巡礼。",
+      "cover": "https://i.ytimg.com/vi/fbjYkPKRm-8/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Apollo Guidance Computer Part 1: Restoring the computer that put man on the Moon",
+      "url": "https://www.youtube.com/watch?v=2KSahAoOLdU",
+      "author": "CuriousMarc",
+      "description": "修复登月用的阿波罗制导计算机，打开MIT设计的传奇硬件内部。",
+      "cover": "https://i.ytimg.com/vi/2KSahAoOLdU/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Build a DIY screen out of recycled parts for cheap",
+      "url": "https://www.youtube.com/watch?v=CfirQC99xPc",
+      "author": "DIY Perks",
+      "description": "回收笔记本屏幕加驱动板，低成本自制便携副屏的经典教程。",
+      "cover": "https://i.ytimg.com/vi/CfirQC99xPc/hqdefault.jpg"
     },
     {
       "platform": "youtube",
