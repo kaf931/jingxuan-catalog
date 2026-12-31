@@ -6969,8 +6969,148 @@
       "author": "刘嘉",
       "description": "北大心理学者以32个概念与20个实验，系统介绍自我、专念与幸福研究。",
       "cover": "https://cdn.weread.qq.com/weread/cover/12/YueWen_33298119/t6_YueWen_33298119.jpg"
+    },
+    {
+      "author": "吴军",
+      "category": "计算机",
+      "cover": "https://cdn.weread.qq.com/outpic/556/3003872556.jpg",
+      "description": "吴军从计算思维出发，讲清算法、数据与智能背后的基本原理。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "计算之魂 （《数学之美》《浪潮之巅》等畅销书作者吴军博士新作）",
+      "url": "https://weread.qq.com/web/bookDetail/9a832420811e78bb7g016245"
+    },
+    {
+      "author": "布雷特·斯拉特金",
+      "category": "计算机",
+      "cover": "https://cdn.weread.qq.com/weread/cover/79/YueWen_39980417/t6_YueWen_39980417.jpg",
+      "description": "90个Python实战要点，帮你写出更清晰、更地道的代码。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "Effective Python：编写高质量Python代码的90个有效方法（原书第2版）",
+      "url": "https://weread.qq.com/web/bookDetail/c2932f9072620d81c29c1ed"
+    },
+    {
+      "author": "Kevin R.Fall W.Richard Stevens",
+      "category": "计算机",
+      "cover": "https://cdn.weread.qq.com/outpic/594/3001124594.jpg",
+      "description": "网络协议圣经三卷本，系统讲透TCP/IP协议族与实现。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "TCP/IP详解（套装共3册）",
+      "url": "https://weread.qq.com/web/bookDetail/3ae324e0811e35a4bg014b26"
+    },
+    {
+      "author": "诸葛越 葫芦娃",
+      "category": "计算机",
+      "cover": "https://cdn.weread.qq.com/outpic/613/3001186613.jpg",
+      "description": "以面试题串起机器学习知识体系，兼顾原理与工程实践。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "百面机器学习 算法工程师带你去面试",
+      "url": "https://weread.qq.com/web/bookDetail/52b328f0811e37285g0136e7"
+    },
+    {
+      "author": "[美]德隆·阿西莫格鲁 [美]詹姆斯·A.罗宾逊",
+      "category": "经济管理",
+      "cover": "https://cdn.weread.qq.com/outpic/32/3000010032.jpg",
+      "description": "制度决定兴衰：包容性与攫取性制度如何塑造国家命运。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "国家为什么会失败",
+      "url": "https://weread.qq.com/web/bookDetail/fd532550811e1a6ebg012992"
+    },
+    {
+      "author": "布赖恩·伯勒 约翰·希利亚尔",
+      "category": "经济管理",
+      "cover": "https://cdn.weread.qq.com/weread/cover/36/yuewen_39130602/t6_yuewen_391306021698050402.jpg",
+      "description": "华尔街商战纪实经典，还原RJR纳贝斯克杠杆收购全程。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "门口的野蛮人Ⅰ：史上最强悍的资本收购（珍藏版）",
+      "url": "https://weread.qq.com/web/bookDetail/66232140725515ea662f31b"
+    },
+    {
+      "author": "约翰·博格",
+      "category": "经济管理",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/352/23691352/t6_23691352.jpg",
+      "description": "先锋集团创始人博格讲指数基金与低成本投资的常识。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "共同基金常识（10周年纪念版）",
+      "url": "https://weread.qq.com/web/bookDetail/20c32e30811e76041g018b2f"
+    },
+    {
+      "author": "[美]摩根·豪泽尔",
+      "category": "经济管理",
+      "cover": "https://cdn.weread.qq.com/weread/cover/50/cpplatform_as7g6cvino4zuhsxnu9hxd/t6_cpplatform_as7g6cvino4zuhsxnu9hxd1715913190.jpg",
+      "description": "豪泽尔谈不变的人性：贪婪、恐惧与长期主义的常识。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "一如既往：不变的人性与致富心态",
+      "url": "https://weread.qq.com/web/bookDetail/f8e322b0813ab8db0g01952e"
+    },
+    {
+      "author": "斯特凡·茨威格",
+      "category": "传记",
+      "cover": "https://cdn.weread.qq.com/weread/cover/58/YueWen_23796324/t6_YueWen_23796324.jpg",
+      "description": "茨威格自传体回忆录，记录欧洲黄金时代的消逝。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "昨日的世界",
+      "url": "https://weread.qq.com/web/bookDetail/80a324f0716b1a6480af682"
+    },
+    {
+      "author": "梅耶·马斯克",
+      "category": "传记",
+      "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/7/31934007/t6_31934007.jpg",
+      "description": "梅耶·马斯克自述：跨越困境、重塑人生的真实经历。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "人生由我",
+      "url": "https://weread.qq.com/web/bookDetail/f3e32eb071e74637f3e8311"
+    },
+    {
+      "author": "悉达多·穆克吉",
+      "category": "科普",
+      "cover": "https://cdn.weread.qq.com/weread/cover/92/YueWen_635969/t6_YueWen_635969.jpg",
+      "description": "普利策奖作品：癌症的传记，医学与人文的交汇。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "众病之王：癌症传",
+      "url": "https://weread.qq.com/web/bookDetail/352324c059b441352e0936c"
+    },
+    {
+      "author": "[美]莉迪亚·康 内特·彼得森",
+      "category": "科普",
+      "cover": "https://cdn.weread.qq.com/weread/cover/48/cpplatform_a1t1prq8wnteephfs7qjav/t6_cpplatform_a1t1prq8wnteephfs7qjav1713853011.jpg",
+      "description": "趣味医学史：那些曾经被认真对待的荒诞疗法。",
+      "platform": "weread",
+      "section": "featured",
+      "title": "荒诞医学史",
+      "url": "https://weread.qq.com/web/bookDetail/71032700813ab8b60g0152ca"
+    },
+    {
+      "platform": "weread",
+      "section": "featured",
+      "category": "科普",
+      "title": "几何原本",
+      "url": "https://weread.qq.com/web/bookDetail/03d325f071a0ff4a03d86b6",
+      "author": "欧几里得",
+      "description": "欧几里得几何学巨著，公理化演绎体系的源头。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/72/YueWen_27328330/t6_YueWen_27328330.jpg"
+    },
+    {
+      "platform": "weread",
+      "section": "featured",
+      "category": "传记",
+      "title": "福柯的生死爱欲",
+      "url": "https://weread.qq.com/web/bookDetail/afd327b07201562bafd4460",
+      "author": "詹姆斯·E.米勒",
+      "description": "米勒写福柯：生活与思想交织的哲学生活传记。",
+      "cover": "https://cdn.weread.qq.com/weread/cover/25/YueWen_33642027/t6_YueWen_33642027.jpg"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:03:06+08:00"
+  "updatedAt": "2026-12-31T10:50:03+08:00"
 }
