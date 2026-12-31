@@ -3156,8 +3156,178 @@
       "author": "读书",
       "description": "马瑞芳与张一南两部新著，带读者走进《红楼梦》世界。",
       "cover": "https://p2.img.cctvpic.com/fmspic/2026/02/27/cc57b20110304573acbb892e15415e01-59541107-2.jpg"
+    },
+    {
+      "author": "天下足球",
+      "category": "体育",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2023/02/06/e8100b1b6e914372bc033b7412efd531-41513515-2.jpg",
+      "description": "梅西捧起大力神杯后分享世界杯细节，梦想成真的卡塔尔记忆。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[天下足球]20230206 梅西的卡塔尔记忆",
+      "url": "https://tv.cctv.com/2023/02/06/VIDEYmFtI6q7RvKKjPi9yEIk230206.shtml"
+    },
+    {
+      "author": "天下足球",
+      "category": "体育",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2020/12/02/715e6ebd8cc74bd68a9f9600319bda87-1.jpg",
+      "description": "传奇球王马拉多纳的一生与经典画面，1960至永恒的告别专题。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[天下足球]20201202 迭戈不朽",
+      "url": "https://tv.cctv.com/2020/12/02/VIDEnZXjfTHmHDKWa6xSv79F201202.shtml"
+    },
+    {
+      "author": "天下足球",
+      "category": "体育",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2018/03/26/d096e50679c84b049b9395ba6c5a6185-1330.jpg",
+      "description": "外星人罗纳尔多的世界杯传奇，足够传奇也足够励志。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[天下足球]世界杯往事之罗纳尔多：你是唯一",
+      "url": "https://tv.cctv.com/2018/03/26/VIDEfGP61elLj0oWDHvNUx92180326.shtml"
+    },
+    {
+      "author": "篮球公园",
+      "category": "体育",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2025/10/31/fcf3263dbe364c688c68c5a97ba15165-56666611-2.jpg",
+      "description": "从顶级中锋到中国篮球管理者，姚明讲述篮球生涯的青春30年。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[篮球公园]青春30年：姚明（下）",
+      "url": "https://tv.cctv.com/2025/10/31/VIDExzxSXIpsQogJYEZFFchU251031.shtml"
+    },
+    {
+      "author": "中国女足",
+      "category": "体育",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2019/09/06/a3c51a2385f54393987d26379e1f1d09-130.jpg",
+      "description": "世界足球小姐孙雯，1999年带领中国女足杀入世界杯决赛。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[中国女足]新中国体育记忆——孙雯：绿茵女王",
+      "url": "https://tv.cctv.com/2019/09/06/VIDE8pvjl97WNaqbYkMwoWX5190906.shtml"
+    },
+    {
+      "author": "体坛零距离",
+      "category": "体育",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2025/01/16/fb9f26c1e3434bf1bf48ef8dcaea0523-52641085-2.jpg",
+      "description": "谷爱凌的人物专题，谈选择、热爱与自由式滑雪之路。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[体坛零距离]20250102 选择 谷爱凌",
+      "url": "https://tv.cctv.com/2025/01/16/VIDEPuH4ZhRbq4hvMl69HneI250116.shtml"
+    },
+    {
+      "author": "面对面",
+      "category": "新闻",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2019/07/07/ca5662cd571245c395778409a2f964d7-671.jpg",
+      "description": "近90岁仍为杂交水稻梦想忙碌，专访袁隆平把稻种向全世界。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[面对面]袁隆平：梦想不息",
+      "url": "https://tv.cctv.com/2019/07/07/VIDEvEvSPLlJItOb9P47KypH190707.shtml"
+    },
+    {
+      "author": "面对面",
+      "category": "新闻",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2019/11/03/9d5fb7345acb471c8e8a030fdcde395a-2420.jpg",
+      "description": "川航备降奇迹背后的中国机长刘传健，面对面讲述抉择瞬间。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[面对面]刘传健：中国机长",
+      "url": "https://tv.cctv.com/2019/11/03/VIDEQBQ6UtdKKxaMfYVrrRaP191103.shtml"
+    },
+    {
+      "author": "面对面",
+      "category": "新闻",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2025/12/08/a0dd74c0bdee4cd7be779d8b8adff6cd-57777975-2.jpg",
+      "description": "铁榔头传奇，两度带领中国女排走出低谷，专访郎平。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[面对面]郎平：与排球相伴",
+      "url": "https://tv.cctv.com/2025/12/08/VIDE0QxEC2uy2rhnH6jD08pa251208.shtml"
+    },
+    {
+      "author": "面对面",
+      "category": "新闻",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2021/08/15/257b511e1434435492dc7c45d093dc8c-1.jpg",
+      "description": "9秒83打破亚洲纪录，苏炳添谈中国百米的速度极限。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[面对面]苏炳添：百米极限",
+      "url": "https://tv.cctv.com/2021/08/15/VIDEM9yWvaYVo6bmvDGlC9Vy210815.shtml"
+    },
+    {
+      "author": "朗读者",
+      "category": "综艺",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2017/04/15/9189a3142a5d4eedaa4be3309e6fcb30-2650.jpg",
+      "description": "以家为主题，梁晓声、毕飞宇等嘉宾分享故事并朗读文字。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "《朗读者》 20170415 家",
+      "url": "https://tv.cctv.com/2017/04/15/VIDEQiN48IKtUoRsCRh6EG1v170415.shtml"
+    },
+    {
+      "author": "你好生活",
+      "category": "综艺",
+      "cover": "https://p2.img.cctvpic.com/fmspic/2019/12/17/52665cb2694544bd9ef8e676d94844fd-2049.jpg",
+      "description": "首期你好少年，撒贝宁与尼格买提在山水间探寻少年感。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "《你好生活》 20191217 你好少年（网络加长版）",
+      "url": "https://tv.cctv.com/2019/12/17/VIDEGGTKVk5FpoyQYWmq5mX8191217.shtml"
+    },
+    {
+      "author": "国家宝藏",
+      "category": "综艺",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2023/06/12/474aa38b00754a4b96072d1cd5b71415-1.jpg",
+      "description": "青绿山水巅峰之作千里江山图，李晨还原其前世今生。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[国家宝藏]王希孟《千里江山图》卷 国宝守护人：李晨",
+      "url": "https://tv.cctv.com/2023/06/12/VIDEjoinZVPFCjE3C7U5nLOF230612.shtml"
+    },
+    {
+      "author": "经典咏流传",
+      "category": "综艺",
+      "cover": "https://p5.img.cctvpic.com/fmspic/2018/04/21/cfe6de308b28408d98a22c3fbb98d32e-190.jpg",
+      "description": "龚琳娜演唱经典《离骚》，古诗词配现代音乐的代表作。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[经典咏流传]龚琳娜为你唱经典《离骚》",
+      "url": "https://tv.cctv.com/2018/04/21/VIDEUe6ZW700VGDsQt7GxFb9180421.shtml"
+    },
+    {
+      "author": "中国诗词大会",
+      "category": "综艺",
+      "cover": "https://p3.img.cctvpic.com/fmspic/2017/02/07/db1f7b0b73244989a9eb8264f6ef00cb-578.jpg",
+      "description": "第二季总决赛擂主争霸，武亦姝击败彭敏夺得冠军。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "[中国诗词大会]擂主争霸赛 武亦姝VS彭敏",
+      "url": "https://tv.cctv.com/2017/02/07/VIDEzi6RYHDT2MBxO3PhVLNi170207.shtml"
+    },
+    {
+      "author": "大国崛起",
+      "category": "纪录片",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2017/07/04/7b0563f0997c41d78e247860be2451fa_300.jpg",
+      "description": "葡萄牙西班牙开启大航海，地理大发现连接成完整世界。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "《大国崛起》 第一集 海洋时代",
+      "url": "https://tv.cctv.com/2017/07/04/VIDESiZ5OCY9hwSwF7SY7fiA170704.shtml"
+    },
+    {
+      "author": "茶，一片树叶的故事",
+      "category": "纪录片",
+      "cover": "https://p1.img.cctvpic.com/fmspic/2014/09/29/a00a1bb5bb48485a8823ace76ad0344d-2866.jpg",
+      "description": "一片树叶的故事开篇，从土地与手掌温度讲中国茶。",
+      "platform": "cctv",
+      "section": "featured",
+      "title": "《万象》 20140929 茶·一片树叶的故事 第一集 土地和手掌的温度",
+      "url": "https://tv.cctv.com/2014/09/29/VIDE1414468268881526.shtml"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:03:06+08:00"
+  "updatedAt": "2026-12-31T10:41:19+08:00"
 }
