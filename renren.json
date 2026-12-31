@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:12:49+08:00",
+  "updatedAt": "2026-12-31T11:36:52+08:00",
   "categories": [
     "美剧",
     "韩剧",
@@ -5173,6 +5173,46 @@
     {
       "platform": "renren",
       "section": "featured",
+      "category": "韩剧",
+      "title": "旧案寻凶",
+      "url": "https://mh.yichengwlkj.com/drama/40310",
+      "author": "李星民/晋久",
+      "description": "临退休刑警被匿名恐吓者设局诬陷，被迫重翻自己经办的旧案自证清白。",
+      "cover": "https://image.tmdb.org/t/p/w342/m3KQhoSTksp1ly0FRVDTRE946tZ.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "明天",
+      "url": "https://mh.yichengwlkj.com/drama/39039",
+      "author": "金喜善/路云",
+      "description": "阴间使者组成的危机管理组专救想轻生的人，漫改奇幻治愈剧。",
+      "cover": "https://image.tmdb.org/t/p/w342/ucqzXu2WchcuqCiT7cVQ30WRiGk.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "原声带 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/39042",
+      "author": "朴炯植/韩韶禧",
+      "description": "青梅竹马同住两周为歌词取材，友情与爱情界限渐渐模糊的短篇爱情剧。",
+      "cover": "https://m.media-amazon.com/images/M/MV5BNjk0Y2M3MmItNmQzMy00MDZkLTllZjYtNGQ5ZWZkZjViM2RmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "Black：看见恶魔",
+      "url": "https://mh.yichengwlkj.com/drama/39045",
+      "author": "宋承宪/高雅拉",
+      "description": "附身刑警的死神与能看见死亡阴影的女子联手，追查二十年前的连环案。",
+      "cover": "https://image.tmdb.org/t/p/w342/wbvBbtjwEDVBTTLqs4Hw8I8uoDV.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
       "category": "日剧",
       "title": "白色巨塔",
       "url": "https://mh.yichengwlkj.com/drama/12120",
@@ -5203,6 +5243,36 @@
     {
       "platform": "renren",
       "section": "featured",
+      "category": "日剧",
+      "title": "幻夜",
+      "url": "https://mh.yichengwlkj.com/drama/4332",
+      "author": "深田恭子/塚本高史",
+      "description": "东野圭吾《白夜行》姐妹篇：震灾后相遇的男女以罪与欲望彼此纠缠。",
+      "cover": "https://m.media-amazon.com/images/S/pv-target-images/e8a39c0e70c74b4aaa3322ad54c190ba2565c0b8b3d51ea7b01ebf2a779b62f4.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "自恋刑警",
+      "url": "https://mh.yichengwlkj.com/drama/4690",
+      "author": "长濑智也/生田斗真",
+      "description": "宫藤官九郎编剧：总对女嫌疑人一见钟情并求婚的刑警，荒诞喜剧名作。",
+      "cover": "https://image.tmdb.org/t/p/w342/n9xxfP2V8Ou3K1DfSj1As2udbVM.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "侦探的侦探",
+      "url": "https://mh.yichengwlkj.com/drama/4665",
+      "author": "北川景子/井浦新",
+      "description": "专查恶德侦探的女侦探为妹妹复仇，北川景子硬派动作悬疑剧。",
+      "cover": "https://m.media-amazon.com/images/S/pv-target-images/45d853aa01bf39fb7d73ead08eac78de96fc66f3956c4123d809e769501e4f93.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
       "category": "英剧",
       "title": "白教堂血案 第四季",
       "url": "https://mh.yichengwlkj.com/drama/41390",
@@ -5223,12 +5293,62 @@
     {
       "platform": "renren",
       "section": "featured",
+      "category": "英剧",
+      "title": "临时演员 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/41275",
+      "author": "瑞奇·热维斯/阿什莉·詹森",
+      "description": "瑞奇·热维斯自编自演，群演安迪在片场与名流之间挣扎，尴尬喜剧经典。",
+      "cover": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/15499/season_c/hlLBX3Qzkd9lRBix3YnjFZcAiJ6rqgT8fUAp1Fln.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "呼啸山庄",
+      "url": "https://mh.yichengwlkj.com/drama/35610",
+      "author": "汤姆·哈迪/夏洛特·莱利",
+      "description": "2009年ITV两集迷你剧，汤姆·哈迪饰希斯克利夫，荒原上的爱与复仇。",
+      "cover": "https://image.tmdb.org/t/p/w342/tKXXoVHTY7ie7LJvZtNqr0PGZ2j.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
       "category": "泰剧",
       "title": "你是我的心跳",
       "url": "https://mh.yichengwlkj.com/drama/39046",
       "author": "普提查·克瑟辛/黛薇卡·霍内",
       "description": "洁癖富二代与邋遢女孩因家族生意被迫共事，欢喜冤家渐生情愫。",
       "cover": "https://image.tmdb.org/t/p/w342/wRXRcIbIlbFmlQnU68Kl7tDDVof.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "他不是我",
+      "url": "https://mh.yichengwlkj.com/drama/34560",
+      "author": "阿塔潘·葐沙瓦/钟朋·阿卢迪吉朋",
+      "description": "双胞胎弟弟冒充哥哥潜入抗议团体追查真凶，牵出社会不公与身份认同的拷问。",
+      "cover": "https://image.tmdb.org/t/p/w342/aIkQnUsDEKRr3gS1TuYZ1b8mDxC.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "记得你",
+      "url": "https://mh.yichengwlkj.com/drama/38044",
+      "author": "帕奥佩茨·查伦舒克/葵咪莎拉·普碟",
+      "description": "天才侧写师与女刑警联手追查连环案，韩剧《记得你》泰版改编，悬疑扎实。",
+      "cover": "https://artworks.thetvdb.com/banners/v4/series/408087/posters/610ac380085ed_t.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "拜金人生",
+      "url": "https://mh.yichengwlkj.com/drama/44480",
+      "author": "芬蒂拉·皮皮亚克隆/奔弘·奔提维此弓",
+      "description": "贫困少女进入贵族学校后被金钱与阶级裹挟，校园题材直面拜金与不平等。",
+      "cover": "https://image.tmdb.org/t/p/w342/vYCpCf8t6ERgfhNjJvOJ9gcDVF2.jpg"
     },
     {
       "platform": "renren",
