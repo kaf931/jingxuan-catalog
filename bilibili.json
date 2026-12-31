@@ -8746,8 +8746,211 @@
       "description": "河森堡讲青铜利簋：1976年出土的铭文如何帮学界定准牧野之战的年份。",
       "cover": "https://i2.hdslb.com/bfs/archive/48ca162848e1c30bfd2e0bca3826a58e6685f5f5.jpg",
       "duration": 731
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "【官方双语】直观解释注意力机制，Transformer的核心 | 【深度学习第6章】",
+      "url": "https://www.bilibili.com/video/BV1TZ421j7Ke",
+      "author": "3Blue1Brown",
+      "description": "3Blue1Brown直观拆解Transformer注意力机制，多头与自注意一次讲清。",
+      "cover": "https://i1.hdslb.com/bfs/archive/407cdaf692b36679f8820713f574c62ca293279b.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "报告地球，这里是中国空间站！",
+      "url": "https://www.bilibili.com/video/BV1MZ4y1F7Cq",
+      "author": "星球研究所",
+      "description": "星球研究所讲述中国空间站建成之路，影像与文案俱佳的航天科普。",
+      "cover": "https://i0.hdslb.com/bfs/archive/ec95645bc9ef9bcab606ab06eb6407afba21dc2a.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "科普",
+      "title": "《高等数学》同济版 2024年更新|宋浩老师",
+      "url": "https://www.bilibili.com/video/BV1Eb411u7Fw",
+      "author": "宋浩老师官方",
+      "description": "宋浩同济版高等数学全程教学，195P系统讲解，大学生救命课。",
+      "cover": "https://i2.hdslb.com/bfs/archive/db56877bf758e92f813c25705b6d5fc0eed20512.jpg",
+      "episodeCount": 195
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "【自制】我把自行车做成了 自 动 驾 驶 ！！【硬核】",
+      "url": "https://www.bilibili.com/video/BV1fV411x72a",
+      "author": "稚晖君",
+      "description": "四个月自研自动驾驶自行车，平衡、转向与避障全靠自己造，硬核开源项目。",
+      "cover": "https://i2.hdslb.com/bfs/archive/ffc49d25827443f438d86de3a4fb41dc259cc142.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "数码",
+      "title": "【自制】我造了一台钢铁侠的迷你机械臂 ！【硬核】",
+      "url": "https://www.bilibili.com/video/BV12341117rG",
+      "author": "稚晖君",
+      "description": "自研六轴迷你机械臂Dummy，精度高到能给葡萄缝针，附上位机DLC。",
+      "cover": "https://i0.hdslb.com/bfs/archive/5136993f2b338e5a936ba6bb649237a476a083c1.jpg",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "【正片】"
+        },
+        {
+          "part": 2,
+          "title": "【DLC】-上位机DummyStudio"
+        }
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "当我来到世界尽头",
+      "url": "https://www.bilibili.com/video/BV1Vx4y1a7VB",
+      "author": "Linksphotograph",
+      "description": "Links赴世界尽头拍4K HDR风光，荒原、海岸与孤独感拉满的治愈之旅。",
+      "cover": "https://i0.hdslb.com/bfs/archive/0ea6e751ccaa3a5311261f3081922a48874ffe8c.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "摄影",
+      "title": "【4K HDR】原来动漫里的世界真实存在！｜Links 杜比视界",
+      "url": "https://www.bilibili.com/video/BV1uZ4y1U7h8",
+      "author": "Linksphotograph",
+      "description": "京都樱花如动漫场景成真，Links 4K杜比视界治愈风光短片。",
+      "cover": "https://i2.hdslb.com/bfs/archive/455f2ea21eeb98b9947446c23182212a978e3928.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "动画",
+      "title": "【独家】中国奇谭 第1集 小妖怪的夏天【1月国创】",
+      "url": "https://www.bilibili.com/video/BV1cK411q77z",
+      "author": "哔哩哔哩国创",
+      "description": "小野猪妖的打工夏天，中式想象力动画短片，浪浪山故事源头。",
+      "cover": "https://i2.hdslb.com/bfs/archive/fc2535980694b0ba45573c0bd47d63bacc67e1b6.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "美食",
+      "title": "耗时4小时，国宴大厨展示真正的技术，上汤芝士焗龙虾",
+      "url": "https://www.bilibili.com/video/BV1oQ4y167re",
+      "author": "林述巍JACKLIN",
+      "description": "国宴大厨耗时四小时做上汤芝士焗龙虾，火候与刀工尽显真功夫。",
+      "cover": "https://i0.hdslb.com/bfs/archive/33684c229e492113349d2c4697c327ef33485568.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "游戏",
+      "title": "【散人】国产恐怖温情游戏《烟火》 残酷美而绚烂（完结共4P）",
+      "url": "https://www.bilibili.com/video/BV15U4y1x7YS",
+      "author": "逍遥散人",
+      "description": "散人实况国产恐怖温情游戏《烟火》，探案寻真相，四P完结如看电影。",
+      "cover": "https://i1.hdslb.com/bfs/archive/a8f01cf2015893fbabdcafb09f0dde587b7e3a61.jpg",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "探案！"
+        },
+        {
+          "part": 2,
+          "title": "闺女~"
+        },
+        {
+          "part": 3,
+          "title": "真相？"
+        },
+        {
+          "part": 4,
+          "title": "烟火✿"
+        }
+      ]
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "生活",
+      "title": "中国还有多少好东西是你没见过的？",
+      "url": "https://www.bilibili.com/video/BV11u4y1c75p",
+      "author": "南翔",
+      "description": "南翔探访大漆非遗，太耐用反致失传，中国好东西值得被看见。",
+      "cover": "https://i1.hdslb.com/bfs/archive/21afb44ac3e2f1d9bf6523e68aff107f9181b98b.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "【半佛】如何被消费主义毒打",
+      "url": "https://www.bilibili.com/video/BV1if4y1y7vK",
+      "author": "硬核的半佛仙人",
+      "description": "半佛拆解消费主义如何无声收割钱包，购物季前必看的清醒剂。",
+      "cover": "https://i2.hdslb.com/bfs/archive/8e555e550fb67a73782aabbb18142015be9803d4.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "featured",
+      "category": "人文历史",
+      "title": "【半佛】为什么公司要对员工工资进行保密？",
+      "url": "https://www.bilibili.com/video/BV12Z4y1p7Xs",
+      "author": "硬核的半佛仙人",
+      "description": "半佛讲透工资保密背后的利益算盘，打工人必懂的职场真相。",
+      "cover": "https://i1.hdslb.com/bfs/archive/b8b30bc1cf19927a7563b6a6d621ae1ac64fd695.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "drama",
+      "category": "短剧",
+      "title": "【牌子】当世界过分“诚实”，我们要如何保持好奇与勇气【B站AI创作大赛-开放赛道】",
+      "url": "https://www.bilibili.com/video/BV11mFLziEyP",
+      "author": "DiDi_OK",
+      "description": "AI短片：离谱路牌说到做到，当世界过分诚实，好奇与勇气何存。",
+      "cover": "https://i0.hdslb.com/bfs/archive/0e4958db1618d69d05cbf269dd7e9dd615f5821d.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "drama",
+      "category": "短剧",
+      "title": "【箭头】如果世界真的是程序，你会继续当个NPC吗",
+      "url": "https://www.bilibili.com/video/BV1RW27BXEL8",
+      "author": "DiDi_OK",
+      "description": "AI短片：天上出现鼠标箭头，若世界是程序，你还当NPC吗。",
+      "cover": "https://i2.hdslb.com/bfs/archive/df2e3675eec96d536e305026c5b2460767257682.jpg"
+    },
+    {
+      "platform": "bilibili",
+      "section": "drama",
+      "category": "短剧",
+      "title": "【朱一旦】71 每年的这一天，都会变身潮男，祭奠爱情",
+      "url": "https://www.bilibili.com/video/BV1JJ411g7N2",
+      "author": "朱一旦的枯燥生活",
+      "description": "朱一旦每年变身潮男祭奠爱情，三段式反转，枯燥生活代表作。",
+      "cover": "https://i1.hdslb.com/bfs/archive/79cc7fc91580b74c2da8427deaec6089fd74c2a5.jpg",
+      "episodes": [
+        {
+          "part": 1,
+          "title": "滑稽的现实"
+        },
+        {
+          "part": 2,
+          "title": "美好的幻想"
+        },
+        {
+          "part": 3,
+          "title": "扑灭的希望"
+        }
+      ]
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:00:50+08:00"
+  "updatedAt": "2026-12-31T10:43:04+08:00"
 }
