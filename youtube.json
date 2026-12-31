@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T10:38:45+08:00",
+  "updatedAt": "2026-12-31T11:13:05+08:00",
   "categories": [
     "科普",
     "数码",
@@ -494,16 +494,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "科普",
-      "title": "How To See Germs Spread Experiment (Coronavirus)",
-      "url": "https://www.youtube.com/watch?v=I5-dI74zxPg",
-      "author": "Mark Rober",
-      "description": "细菌如何传播，荧光实验直观展示。",
-      "cover": "https://i.ytimg.com/vi/I5-dI74zxPg/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
       "title": "What Is Light?",
       "url": "https://www.youtube.com/watch?v=IXxZRZxafEQ",
       "author": "Kurzgesagt – In a Nutshell",
@@ -559,16 +549,6 @@
       "author": "Vsauce",
       "description": "数到无穷之外，超限数入门。",
       "cover": "https://i.ytimg.com/vi/SrU9YDoXE88/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "The art of asking | Amanda Palmer",
-      "url": "https://www.youtube.com/watch?v=xMj_P_6H69g",
-      "author": "TED",
-      "description": "寻求帮助的艺术，Amanda Palmer演讲。",
-      "cover": "https://i.ytimg.com/vi/xMj_P_6H69g/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -689,16 +669,6 @@
       "author": "TEDx Talks",
       "description": "现场证明人人都能画画，打破我不会画的心理障碍。",
       "cover": "https://i.ytimg.com/vi/7TXEZ4tP06c/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "科普",
-      "title": "How to stop screwing yourself over | Mel Robbins | TEDx Talks",
-      "url": "https://www.youtube.com/watch?v=Lp7E973zozc",
-      "author": "TEDx Talks",
-      "description": "梅尔·罗宾斯谈如何停止自我设限，立刻行动起来。",
-      "cover": "https://i.ytimg.com/vi/Lp7E973zozc/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -834,16 +804,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "M2 MacBook Air Review - Needs More Air",
-      "url": "https://www.youtube.com/watch?v=gqYaqBVT5vM",
-      "author": "Dave2D",
-      "description": "简洁务实的笔记本评测，散热与性能取舍讲得清楚。",
-      "cover": "https://i.ytimg.com/vi/gqYaqBVT5vM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "We Found Apple’s Secret iPhone 14 Redesign - iPhone 14 Teardown",
       "url": "https://www.youtube.com/watch?v=ZQErjW5uR0k",
       "author": "iFixit",
@@ -854,31 +814,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "Smartphone Awards 2023!",
-      "url": "https://www.youtube.com/watch?v=JkRXhe3KaPE",
-      "author": "Marques Brownlee",
-      "description": "年度手机大奖盘点，选机思路值得借鉴。",
-      "cover": "https://i.ytimg.com/vi/JkRXhe3KaPE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "How to build a PC, the last guide you'll ever need!",
       "url": "https://www.youtube.com/watch?v=BL4DCEp7blY",
       "author": "Linus Tech Tips",
       "description": "从选件到装机的完整指南，新手装机照着做即可。",
       "cover": "https://i.ytimg.com/vi/BL4DCEp7blY/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "iPhone 15 Pro & Pro Max: light, camera, action button (and USB-C)",
-      "url": "https://www.youtube.com/watch?v=_ZajW9gBzVQ",
-      "author": "The Verge",
-      "description": "媒体视角的全面评测，相机与细节体验到位。",
-      "cover": "https://i.ytimg.com/vi/_ZajW9gBzVQ/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -939,16 +879,6 @@
       "author": "Linus Tech Tips",
       "description": "Linus评测Bigscreen Beyond 2，VR头显的未来形态。",
       "cover": "https://i.ytimg.com/vi/2dcXE9j8abc/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Meet Google Pixel 9 and Pixel 9 Pro With Gemini | The Best of Google AI",
-      "url": "https://www.youtube.com/watch?v=MsAPm8TCFhU",
-      "author": "Made by Google",
-      "description": "谷歌官方介绍Pixel 9系列与Gemini AI功能。",
-      "cover": "https://i.ytimg.com/vi/MsAPm8TCFhU/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1154,16 +1084,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "Linux HATES Me – Daily Driver Challenge Pt.1",
-      "url": "https://www.youtube.com/watch?v=0506yDSgU7M",
-      "author": "Linus Tech Tips",
-      "description": "Linus挑战Linux一个月，装机翻车记。",
-      "cover": "https://i.ytimg.com/vi/0506yDSgU7M/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "Falcon Heavy Test Flight",
       "url": "https://www.youtube.com/watch?v=wbSwFU6tY1c",
       "author": "SpaceX",
@@ -1274,41 +1194,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "Egg Drop From Space",
-      "url": "https://www.youtube.com/watch?v=BYVZh5kqaFg",
-      "author": "Mark Rober",
-      "description": "从太空坠落鸡蛋实验，Mark Rober。",
-      "cover": "https://i.ytimg.com/vi/BYVZh5kqaFg/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "Backpropagation calculus | Deep Learning Chapter 4",
       "url": "https://www.youtube.com/watch?v=tIeHLnjs5U8",
       "author": "3Blue1Brown",
       "description": "反向传播微积分，链式法则应用。",
       "cover": "https://i.ytimg.com/vi/tIeHLnjs5U8/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Mystery of Prince Rupert's Drop at 130,000 fps - Smarter Every Day 86",
-      "url": "https://www.youtube.com/watch?v=xe-f4gokRBs",
-      "author": "SmarterEveryDay",
-      "description": "鲁珀特之泪，玻璃滴的惊人强度。",
-      "cover": "https://i.ytimg.com/vi/xe-f4gokRBs/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "The Bizarre Behavior of Rotating Bodies",
-      "url": "https://www.youtube.com/watch?v=1VPfZ_XzisU",
-      "author": "Veritasium",
-      "description": "旋转刚体的怪异翻转，太空中的物理奇观。",
-      "cover": "https://i.ytimg.com/vi/1VPfZ_XzisU/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1344,31 +1234,11 @@
       "platform": "youtube",
       "section": "featured",
       "category": "数码",
-      "title": "WWDC 2025 — June 9 | Apple",
-      "url": "https://www.youtube.com/watch?v=0_DjDdfqtUE",
-      "author": "Apple",
-      "description": "苹果 WWDC 2025 全球开发者大会主题演讲全程。",
-      "cover": "https://i.ytimg.com/vi/0_DjDdfqtUE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
       "title": "Introducing iPhone 17 Pro | Apple",
       "url": "https://www.youtube.com/watch?v=_-AS5DtDeqs",
       "author": "Apple",
       "description": "苹果官方介绍 iPhone 17 Pro 的设计与性能。",
       "cover": "https://i.ytimg.com/vi/_-AS5DtDeqs/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Google Keynote (Google I/O ‘24)",
-      "url": "https://www.youtube.com/watch?v=XEzRZ35urlk",
-      "author": "Google",
-      "description": "Google I/O 2024 主题演讲，Gemini 全面登场。",
-      "cover": "https://i.ytimg.com/vi/XEzRZ35urlk/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1549,16 +1419,6 @@
       "author": "Ed Sheeran",
       "description": "Ed Sheeran婚礼必备情歌Perfect，温柔到骨子里。",
       "cover": "https://i.ytimg.com/vi/2Vv-BfVoq4g/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "音乐",
-      "title": "Justin Bieber - Sorry (PURPOSE : The Movement)",
-      "url": "https://www.youtube.com/watch?v=fRh_vgS2dFE",
-      "author": "JustinBieberVEVO",
-      "description": "Justin Bieber Sorry舞蹈版MV，刷爆播放量纪录。",
-      "cover": "https://i.ytimg.com/vi/fRh_vgS2dFE/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -1869,16 +1729,6 @@
       "author": "Coldplay",
       "description": "Coldplay治愈经典《Fix You》。",
       "cover": "https://i.ytimg.com/vi/k4V3Mo61fJM/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "音乐",
-      "title": "The Chainsmokers & Coldplay - Something Just Like This (Official Lyric Video)",
-      "url": "https://www.youtube.com/watch?v=FM7MFYoylVs",
-      "author": "ChainsmokersVEVO",
-      "description": "Coldplay与Chainsmokers合作曲。",
-      "cover": "https://i.ytimg.com/vi/FM7MFYoylVs/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -2424,16 +2274,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "游戏",
-      "title": "Elden Ring Review",
-      "url": "https://www.youtube.com/watch?v=0uav6zQKiMQ",
-      "author": "IGN",
-      "description": "IGN满分评测，87小时交界地之旅为何令人难忘。",
-      "cover": "https://i.ytimg.com/vi/0uav6zQKiMQ/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
       "title": "Grand Theft Auto V Trailer",
       "url": "https://www.youtube.com/watch?v=QkkoHAzjnUs",
       "author": "Rockstar Games",
@@ -2579,16 +2419,6 @@
       "author": "Apex Legends",
       "description": "Apex英雄发布预告，大逃杀新王登场。",
       "cover": "https://i.ytimg.com/vi/innmNewjkuk/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "Cyberpunk 2077 – Deep Dive Video",
-      "url": "https://www.youtube.com/watch?v=FknHjl7eQ6o",
-      "author": "Cyberpunk 2077",
-      "description": "赛博朋克2077深度解析演示，夜之城细节。",
-      "cover": "https://i.ytimg.com/vi/FknHjl7eQ6o/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -2919,16 +2749,6 @@
       "author": "Nintendo of America",
       "description": "空洞骑士丝之歌预告，万众期待。",
       "cover": "https://i.ytimg.com/vi/yQxwbZsL14Y/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "游戏",
-      "title": "Black Myth: Wukong - 13 Minutes Official Gameplay Trailer",
-      "url": "https://www.youtube.com/watch?v=oRLhCxC886o",
-      "author": "Black Myth",
-      "description": "黑神话悟空13分钟实机演示。",
-      "cover": "https://i.ytimg.com/vi/oRLhCxC886o/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -3644,16 +3464,6 @@
       "platform": "youtube",
       "section": "featured",
       "category": "生活",
-      "title": "Free Solo - Trailer | National Geographic",
-      "url": "https://www.youtube.com/watch?v=urRVZ4SW7WU",
-      "author": "National Geographic",
-      "description": "徒手攀岩纪录片预告，Alex Honnold。",
-      "cover": "https://i.ytimg.com/vi/urRVZ4SW7WU/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
       "title": "Me at the zoo",
       "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
       "author": "jawed",
@@ -3779,26 +3589,6 @@
       "author": "MrBeast",
       "description": "在单独禁闭室里坚持 50 小时的挑战。",
       "cover": "https://i.ytimg.com/vi/r7zJ8srwwjk/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "$1 vs $500,000 Plane Ticket!",
-      "url": "https://www.youtube.com/watch?v=1WEAJ-DFkHE",
-      "author": "MrBeast",
-      "description": "1 美元机票与 50 万美元机票的体验差距。",
-      "cover": "https://i.ytimg.com/vi/1WEAJ-DFkHE/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "生活",
-      "title": "Tipping Pizza Delivery Guys $10,000",
-      "url": "https://www.youtube.com/watch?v=uotb9ZHnI2g",
-      "author": "MrBeast",
-      "description": "给披萨外卖员 1 万美元小费的暖心实验。",
-      "cover": "https://i.ytimg.com/vi/uotb9ZHnI2g/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -4259,16 +4049,6 @@
       "author": "Warner Bros.",
       "description": "哈利波特死亡圣器下预告，终章。",
       "cover": "https://i.ytimg.com/vi/mObK5XD8udk/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "影视",
-      "title": "The Lord of the Rings: The Fellowship of the Ring Official Trailer #1 - (2001) HD",
-      "url": "https://www.youtube.com/watch?v=V75dMMIW2B4",
-      "author": "Movieclips",
-      "description": "指环王护戒使者预告，史诗开启。",
-      "cover": "https://i.ytimg.com/vi/V75dMMIW2B4/hqdefault.jpg"
     },
     {
       "platform": "youtube",
@@ -4979,16 +4759,6 @@
       "author": "Asianometry",
       "description": "ASML如何击败尼康佳能，垄断光刻机市场。",
       "cover": "https://i.ytimg.com/vi/SB8qIO6Ti_M/hqdefault.jpg"
-    },
-    {
-      "platform": "youtube",
-      "section": "featured",
-      "category": "数码",
-      "title": "Heat Pumps: the Future of Home Heating",
-      "url": "https://www.youtube.com/watch?v=7J52mDjZzto",
-      "author": "Technology Connections",
-      "description": "热泵为何比电暖省电数倍，制冷循环的逆向妙用。",
-      "cover": "https://i.ytimg.com/vi/7J52mDjZzto/hqdefault.jpg"
     },
     {
       "platform": "youtube",
