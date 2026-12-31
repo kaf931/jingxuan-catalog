@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:03:06+08:00",
+  "updatedAt": "2026-12-31T10:57:02+08:00",
   "categories": [
     "美剧",
     "韩剧",
@@ -5409,6 +5409,176 @@
       "section": "featured",
       "title": "蝴蝶梦",
       "url": "https://mh.yichengwlkj.com/drama/33820"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "兄弟连",
+      "url": "https://mh.yichengwlkj.com/drama/37",
+      "author": "戴米恩·刘易斯/罗恩·里维斯顿",
+      "description": "101空降师E连从训练到诺曼底、突出部战役，普通士兵在二战欧洲战场结成生死兄弟。",
+      "cover": "https://image.tmdb.org/t/p/w342/4asGkkGy5Mg1owxkkZ52REYK4Ae.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "广告狂人 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/95",
+      "author": "乔·哈姆/詹纽瑞·琼斯",
+      "description": "1960年麦迪逊大道广告业黄金时代，唐·德雷珀光鲜外表下藏着身份与婚姻的裂缝。",
+      "cover": "https://image.tmdb.org/t/p/w342/is3veM5J5nr2sv5lbAyROZvm5Ul.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "24小时 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/39",
+      "author": "基弗·萨瑟兰/丹尼斯·海斯伯特",
+      "description": "反恐特工杰克·鲍尔在24小时实时叙事中阻止暗杀，同时家人也被卷入阴谋。",
+      "cover": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/7322/season_1/s73aMGmhVmpq9OMLRmc1Ezjcaez3qOcFEhe4Ew86.webp"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "越狱 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/49",
+      "author": "温特沃斯·米勒/多米尼克·珀塞尔",
+      "description": "工程师迈克尔把监狱蓝图纹满全身，主动入狱只为救出被判死刑的哥哥林肯。",
+      "cover": "https://image.tmdb.org/t/p/w342/bp2ZuaxdNwVlCuTGVOEwEnnkRcf.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "美剧",
+      "title": "办公室 第四季",
+      "url": "https://mh.yichengwlkj.com/drama/41403",
+      "author": "史蒂夫·卡瑞尔/约翰·卡拉辛斯基",
+      "description": "斯克兰顿分公司伪纪录片式日常：迈克尔的闹剧、吉姆与帕姆终于走到一起。",
+      "cover": "https://image.tmdb.org/t/p/w342/mQZcSSdsI0cC6JICvjGViE9C62W.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "耀眼",
+      "url": "https://mh.yichengwlkj.com/drama/14000",
+      "author": "金惠子/韩志旼/南柱赫",
+      "description": "能让时间倒流的手表让25岁女孩一夜变老，关于青春、衰老与亲情的催泪之作。",
+      "cover": "https://artworks.thetvdb.com/banners/posters/662ca467b06a3.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "韩剧",
+      "title": "劳务师卢武镇",
+      "url": "https://mh.yichengwlkj.com/drama/53206",
+      "author": "郑敬淏/薛仁雅",
+      "description": "能看见鬼魂的劳务师为亡者劳动者讨公道，在劳动纠纷里笑中带泪。",
+      "cover": "https://image.tmdb.org/t/p/w342/ttJ2Wqvh22RQdMjLoVouSgdaDBW.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "白色巨塔",
+      "url": "https://mh.yichengwlkj.com/drama/12120",
+      "author": "唐泽寿明/江口洋介",
+      "description": "浪速大学医院里财前与里见两种医者人生交锋，权力、野心与良知的经典医疗剧。",
+      "cover": "https://image.tmdb.org/t/p/w342/w36gY0OmQCekasRuQH02IRFEDx0.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "赛文奥特曼",
+      "url": "https://mh.yichengwlkj.com/drama/11600",
+      "author": "森次晃嗣/菱见百合子",
+      "description": "诸星团与奥特警备队迎战宇宙侵略者，特摄经典中更偏科幻与人性的代表作。",
+      "cover": "https://image.tmdb.org/t/p/w342/funIiTVQrC2qGxmYRq7SQvAJcvB.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "日剧",
+      "title": "老子的裙子去哪儿了？",
+      "url": "https://mh.yichengwlkj.com/drama/14430",
+      "author": "古田新太/松下奈绪",
+      "description": "女装大佬原田信男空降高中当班主任，用毒舌与真心收服问题班级。",
+      "cover": "https://artworks.thetvdb.com/banners/posters/5da4a2fc2857b.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "白教堂血案 第四季",
+      "url": "https://mh.yichengwlkj.com/drama/41390",
+      "author": "鲁伯特·彭利-琼斯/菲尔·戴维斯",
+      "description": "伦敦白教堂区连环命案再起，钱德勒探长与迈尔斯警长在历史阴影中追凶。",
+      "cover": "https://image.tmdb.org/t/p/w342/vl6uRWQw0lB0bxLxHWlsgqCx9wP.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "英剧",
+      "title": "养育者 第一季",
+      "url": "https://mh.yichengwlkj.com/drama/17198",
+      "author": "马丁·弗瑞曼/黛西·海格德",
+      "description": "一对伦敦父母在育儿、睡眠不足与中年焦虑中崩溃又和解，黑色幽默喜剧。",
+      "cover": "https://images.theposterdb.com/prod/public/images/posters/optimized/shows/488435/season_1/AUZ6kfnuoFvG7gCP4RB7v8MyCCz5yaSpWwJVOA3k.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "泰剧",
+      "title": "你是我的心跳",
+      "url": "https://mh.yichengwlkj.com/drama/39046",
+      "author": "普提查·克瑟辛/黛薇卡·霍内",
+      "description": "洁癖富二代与邋遢女孩因家族生意被迫共事，欢喜冤家渐生情愫。",
+      "cover": "https://image.tmdb.org/t/p/w342/wRXRcIbIlbFmlQnU68Kl7tDDVof.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "乱世佳人",
+      "url": "https://mh.yichengwlkj.com/drama/33805",
+      "author": "费雯·丽/克拉克·盖博",
+      "description": "南北战争与战后重建中，斯嘉丽在塔拉庄园的兴衰里挣扎求生、爱而不得。",
+      "cover": "https://image.tmdb.org/t/p/w342/incymEnWF1LjWJ2Exfr8bzI8p4W.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "火车怪客",
+      "url": "https://mh.yichengwlkj.com/drama/33815",
+      "author": "法利·格兰杰/罗伯特·沃克",
+      "description": "希区柯克经典：火车上陌生人提出交换杀人，玩笑般的约定滑向失控。",
+      "cover": "https://image.tmdb.org/t/p/w342/aMjRuK5LXKKd7EXT7Yq7ghVnlsM.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "仙履奇缘",
+      "url": "https://mh.yichengwlkj.com/drama/33830",
+      "author": "伊琳·伍兹/詹姆斯·麦克唐纳",
+      "description": "迪士尼1950年动画经典，灰姑娘在仙女教母帮助下赴舞会，午夜钟声将至。",
+      "cover": "https://image.tmdb.org/t/p/w342/ug3ndicuPM1V07vhVFGLMsd4AZl.jpg"
+    },
+    {
+      "platform": "renren",
+      "section": "featured",
+      "category": "电影",
+      "title": "地球上的星星",
+      "url": "https://mh.yichengwlkj.com/drama/20000",
+      "author": "阿米尔·汗/达席尔·萨法瑞",
+      "description": "阅读障碍男孩被误解为笨小孩，新老师发现他的天赋，温柔而有力的教育片。",
+      "cover": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2Ff%2Fgracenote%2Ff7245a32dac378be19f8a6c5dd76e42b.jpg"
     }
   ]
 }
