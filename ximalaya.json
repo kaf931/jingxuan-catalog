@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:03:06+08:00",
+  "updatedAt": "2026-12-31T10:47:42+08:00",
   "categories": [
     "有声书",
     "播客",
@@ -5269,6 +5269,26 @@
       "author": "评书相声大全",
       "description": "相声演员陈鸣志作品专辑。",
       "cover": "https://imagev2.xmcdn.com/group22/M00/17/EB/wKgJM1hnRWGTnPbqAACmiznRvTg543.jpg"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "连环套 | 单田芳经典",
+      "url": "https://www.ximalaya.com/album/236370",
+      "author": "单田芳",
+      "description": "单田芳经典评书，讲窦尔敦盗御马、连环套中套的江湖故事。",
+      "cover": "https://imagev2.xmcdn.com/storages/e805-audiofreehighqps/7E/E7/GKwRIasFfkYoABWJwQD9zHjL.png"
+    },
+    {
+      "platform": "ximalaya",
+      "section": "featured",
+      "category": "相声评书",
+      "title": "王玥波评书——蒸骨记",
+      "url": "https://www.ximalaya.com/album/9202116",
+      "author": "王玥波书场",
+      "description": "王玥波评书《蒸骨记》，70期讲述一段离奇公案故事。",
+      "cover": "https://imagev2.xmcdn.com/storages/e901-audiofreehighqps/07/2D/GKwRIJIFiJCMABK50gEAoUCJ.png"
     }
   ]
 }
