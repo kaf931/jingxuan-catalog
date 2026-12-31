@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:03:06+08:00",
+  "updatedAt": "2026-12-31T10:38:45+08:00",
   "categories": [
     "科普",
     "数码",
@@ -5439,6 +5439,186 @@
       "author": "Searchlight Pictures",
       "description": "贝拉的奇幻进化，兰斯莫斯与艾玛·斯通的可怜的东西。",
       "cover": "https://i.ytimg.com/vi/RlbR5N6veqw/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "Powers of Ten™ (1977)",
+      "url": "https://www.youtube.com/watch?v=0fKBhvDjuy0",
+      "author": "Eames Office",
+      "description": "伊姆斯夫妇经典短片，每十秒放大十倍，从野餐地毯一路到星系再深入原子。",
+      "cover": "https://i.ytimg.com/vi/0fKBhvDjuy0/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "The Map of Mathematics",
+      "url": "https://www.youtube.com/watch?v=OmJ-4B-mS-Y",
+      "author": "Domain of Science",
+      "description": "一张地图讲清纯数学与应用数学的版图与彼此关联，学科全景入门。",
+      "cover": "https://i.ytimg.com/vi/OmJ-4B-mS-Y/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "Hans Rosling's 200 Countries, 200 Years, 4 Minutes - The Joy of Stats - BBC",
+      "url": "https://www.youtube.com/watch?v=jbkSRLYSojo",
+      "author": "BBC",
+      "description": "汉斯·罗斯林用动态图表四分钟讲完两百年全球收入与寿命变迁。",
+      "cover": "https://i.ytimg.com/vi/jbkSRLYSojo/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "科普",
+      "title": "Why Laminar Flow is AWESOME - Smarter Every Day 208",
+      "url": "https://www.youtube.com/watch?v=y7Hyc3MRKno",
+      "author": "SmarterEveryDay",
+      "description": "实拍如玻璃般静止的水流，讲清层流、湍流与雷诺数。",
+      "cover": "https://i.ytimg.com/vi/y7Hyc3MRKno/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Thin underwater cables hold the internet. See a map of them all.",
+      "url": "https://www.youtube.com/watch?v=Ve810FHZ1CQ",
+      "author": "Vox",
+      "description": "互联网不在云端在海底：细如易拉罐的海底光缆如何承载全球数据。",
+      "cover": "https://i.ytimg.com/vi/Ve810FHZ1CQ/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "158,962,555,217,826,360,000 (Enigma Machine) - Numberphile",
+      "url": "https://www.youtube.com/watch?v=G2_Q9FoD-oQ",
+      "author": "Numberphile",
+      "description": "实物演示恩尼格玛密码机，算清其天文数字般的密钥空间。",
+      "cover": "https://i.ytimg.com/vi/G2_Q9FoD-oQ/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "Characters, Symbols and the Unicode Miracle - Computerphile",
+      "url": "https://www.youtube.com/watch?v=MijmeoH9LT4",
+      "author": "Computerphile",
+      "description": "汤姆·斯科特讲 Unicode 与 UTF-8 如何让全世界文字共用一套编码。",
+      "cover": "https://i.ytimg.com/vi/MijmeoH9LT4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "数码",
+      "title": "The Impossible Feat inside Your VCR",
+      "url": "https://www.youtube.com/watch?v=KfuARMCyTvg",
+      "author": "Technology Connections",
+      "description": "录像机旋转磁头如何以斜扫解决磁带速度难题，模拟时代的巧思。",
+      "cover": "https://i.ytimg.com/vi/KfuARMCyTvg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "Peter Gabriel - Sledgehammer (HD version)",
+      "url": "https://www.youtube.com/watch?v=OJWJE0x7T4Q",
+      "author": "Peter Gabriel",
+      "description": "定格与黏土动画的 MV 里程碑，阿德曼动画参与的逐帧奇观。",
+      "cover": "https://i.ytimg.com/vi/OJWJE0x7T4Q/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "OK Go - Here It Goes Again (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=dTAAsCNK7RA",
+      "author": "OK Go",
+      "description": "八台跑步机一镜到底的编舞，低成本创意 MV 的教科书。",
+      "cover": "https://i.ytimg.com/vi/dTAAsCNK7RA/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "Johnny Cash - Hurt",
+      "url": "https://www.youtube.com/watch?v=8AHCfZTRGiI",
+      "author": "JohnnyCashVEVO",
+      "description": "晚年约翰尼·卡什翻唱九寸钉，MV 如一封回望一生的自白。",
+      "cover": "https://i.ytimg.com/vi/8AHCfZTRGiI/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "Childish Gambino - This Is America (Official Video)",
+      "url": "https://www.youtube.com/watch?v=VYOjWnS4cMY",
+      "author": "Donald Glover",
+      "description": "一镜调度里藏满隐喻，2010年代最具讨论度的音乐录影带之一。",
+      "cover": "https://i.ytimg.com/vi/VYOjWnS4cMY/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "周杰倫 Jay Chou【青花瓷 Blue and White Porcelain】-Official Music Video",
+      "url": "https://www.youtube.com/watch?v=Z8Mqw0b9ADs",
+      "author": "周杰倫 Jay Chou",
+      "description": "方文山词、周杰伦曲，中国风代表作，天青色等烟雨。",
+      "cover": "https://i.ytimg.com/vi/Z8Mqw0b9ADs/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "音乐",
+      "title": "米津玄師 Kenshi Yonezu - Lemon",
+      "url": "https://www.youtube.com/watch?v=SX_ViT4Ra7k",
+      "author": "Kenshi Yonezu 米津玄師",
+      "description": "日剧《非自然死亡》主题曲，写给逝者的柠檬香气与不舍。",
+      "cover": "https://i.ytimg.com/vi/SX_ViT4Ra7k/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Hair Love | Oscar®-Winning Short Film (Full) | Sony Pictures Animation",
+      "url": "https://www.youtube.com/watch?v=kNw8V_Fkw28",
+      "author": "Sony Pictures Animation",
+      "description": "奥斯卡最佳动画短片：父亲第一次为女儿梳头，无对白而动人。",
+      "cover": "https://i.ytimg.com/vi/kNw8V_Fkw28/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Jackie Chan - How to Do Action Comedy",
+      "url": "https://www.youtube.com/watch?v=Z1PCtIaM_GQ",
+      "author": "Every Frame a Painting",
+      "description": "九条原则拆解成龙动作喜剧：劣势开局、借环境、动作反应同框。",
+      "cover": "https://i.ytimg.com/vi/Z1PCtIaM_GQ/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Whiplash vs. Black Swan — The Anatomy of the Obsessed Artist",
+      "url": "https://www.youtube.com/watch?v=ba-CB6wVuvQ",
+      "author": "Lessons from the Screenplay",
+      "description": "对比《爆裂鼓手》与《黑天鹅》，解析偏执艺术家故事的剧作结构。",
+      "cover": "https://i.ytimg.com/vi/ba-CB6wVuvQ/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "section": "featured",
+      "category": "影视",
+      "title": "Sintel - Open Movie by Blender Foundation",
+      "url": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
+      "author": "Blender",
+      "description": "Blender 基金会开源电影：少女寻龙的十五分钟奇幻短片。",
+      "cover": "https://i.ytimg.com/vi/eRsGyueVLvQ/hqdefault.jpg"
     }
   ]
 }
